@@ -129,3 +129,12 @@
 2026-11-28T13:56:08Z	batch 10 committed; push ok
 2026-11-28T13:56:10Z	batch 11 committed; push ok
 2026-11-28T13:56:12Z	batch 12 committed; push ok
+2026-11-28T13:56:14Z	batch 13 committed; push ok
+2026-11-28T14:00:27Z	L48-32028 done 253s starts 64/64
+2026-11-28T14:00:34Z	L48-32027 done 260s starts 64/64
+2026-11-28T14:01:59Z	L32-32027 done 92s starts 64/64
+2026-11-28T14:02:19Z	L32-32028 done 105s starts 64/64
+2026-11-28T14:02:50Z	L24-32027 done 51s starts 0/0
+2026-11-28T14:03:19Z	L24-32028 done 59s starts 64/64
+2026-11-28T14:05:08Z	L64-32027 done 532s starts 64/64
+2026-11-28T14:05:20Z	L64-32028 done 544s starts 64/64
