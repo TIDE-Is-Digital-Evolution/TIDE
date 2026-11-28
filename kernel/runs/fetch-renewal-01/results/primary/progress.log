@@ -114,3 +114,6 @@
 2026-11-28T13:53:39Z	L24-32026 done 61s starts 64/64
 2026-11-28T13:55:04Z	L64-32026 done 505s starts 64/64
 2026-11-28T13:55:37Z	L64-32025 done 538s starts 64/64
+2026-11-28T13:55:40Z	batch 13 committed; push ok
+2026-11-28T13:55:40Z	deadline: stopping before batch 14
+2026-11-28T13:55:40Z	104/128 worlds complete
