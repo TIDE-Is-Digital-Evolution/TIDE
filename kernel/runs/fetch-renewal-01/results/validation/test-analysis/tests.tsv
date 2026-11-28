@@ -1,0 +1,4 @@
+endpoint	worlds	rho	p	rho_A	rho_B	L64_minus_L24	eq_lo90	eq_hi90	eq_margin	equivalent	n_L24	mean_L24	n_L32	mean_L32	n_L48	mean_L48	n_L64	mean_L64	p_holm	outcome	unreached_rule
+F1	15	-0.2383	0.39	-0.2716	-0.3241	-0.03776	nan	nan	0.02769	0	3	0.151	4	0.1406	4	0.1523	4	0.1133	1	inconclusive	0
+F2	15	0.002828	0.997	0	-0.1154	-0.01432	nan	nan	0.009544	0	3	0.04167	4	0.02344	4	0.0625	4	0.02734	1	inconclusive	0
+F3	15	0.2248	0.419	0.244	0.01836	0.009468	nan	nan	0.01035	0	3	0.03861	4	0.04267	4	0.04385	4	0.04808	1	inconclusive	0
