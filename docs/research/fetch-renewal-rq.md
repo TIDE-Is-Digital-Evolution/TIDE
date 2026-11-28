@@ -1,6 +1,6 @@
 # Does the fetch relationship renew where the fetch-requiring genotype persists?
 
-**Draft for discussion, 2026-11-28. Not agreed.** Nothing here is a decision until the user agrees to it. The items under [decisions to settle](#decisions-to-settle) carry a recommendation each.
+**Agreed 2026-11-28.** The user agreed to the recommended answer for each item under [decisions](#decisions). The [protocol](../../kernel/runs/fetch-renewal-01/protocol.md) fixes the definitions and records the details settled in implementation. Where the two differ, the protocol governs. The runs are recorded in [fetch-renewal-01](../../kernel/runs/fetch-renewal-01/README.md).
 
 **Question.** In the read_fetch-retain worlds of [lattice-size-01](../../kernel/runs/lattice-size-01/README.md), does the relationship between a fetch-requiring executor and the living neighbor it fetches from get renewed across turnover of both roles, by descendants of both? Does renewal differ between the sizes where `RCCCJD` persists (64 × 64) and where it is lost (24 × 24)?
 
@@ -17,7 +17,7 @@
 - **No kernel change.** Every `Event` already carries `fetch_site`, `fetch_contact` (site, birth tick, bank kind, bytes) and `pc`. Provider identity is therefore observable without new state. The observer is analysis-only.
 - **Replay check.** In every world, the observed run's end hash and event digest must equal lattice-size-01's committed values.
 
-## Definitions (candidate)
+## Definitions
 
 - **Executor.** A living carrier of `RCCCJD`, the genotype assayed as fetch-requiring in lattice-size-01.
 - **Gestation.** An executor's interval from its birth, or its previous successful `D`, to the `D` that produces a birth.
@@ -37,7 +37,7 @@
 - **Executor-only continuation (handoff).** An FDB that meets conditions 1, 2, 3 for E₁ and 5, with a provider that does not descend from P₀.
 - **Kin provision.** A provider of genotype `RCCCJD` that shares a same-genotype material ancestor with its executor within the follow horizon.
 
-## Endpoints (candidate)
+## Endpoints
 
 Each world is one unit. Conditional endpoints use worlds with at least one start, and the number of worlds with no start is reported.
 
@@ -78,12 +78,12 @@ These patterns can overlap. Each is reported with its interval.
 
 A lattice-size-01 64 × 64 world reached Ḡ 16,384 near tick 704,000 of 4,194,304, and the full run took 2,126 s. Two passes to Ḡ 16,384, plus forks, should take roughly 15–25 minutes per 64 × 64 world, and much less at smaller sizes. With four workers, all 128 worlds should take about three to five hours. Storage covers only FDBs, sampled starts and their families.
 
-## Decisions to settle
+## Decisions
 
-1. **Executor set.** Recommended: `RCCCJD` only, for continuity with lattice-size-01. Other genotypes assayed as fetch-requiring would be recorded descriptively.
-2. **Provider descent.** Recommended: same-genotype material descent, as in the copying rule. Any-genotype descent would be descriptive only, because over long times almost everything descends from the founder.
-3. **Follow horizon.** Recommended: 1,296 ticks (16 lifetimes), so that depth ≥ 2 is reachable. Natural-renewal used 324 ticks.
-4. **Sizes.** Recommended: all four, so that Spearman tests match lattice-size-01. The alternative is 24 and 64 only, which roughly halves the 48 × 48 cost but cannot show shape.
-5. **Confirmation.** Recommended: individual fetch-denial forks for E₀ and every candidate E₁. Providers are not confirmed, since the question is about the executor's dependence.
-6. **Sample size.** Recommended: up to 64 starts per world.
+1. **Executor set.** Agreed: `RCCCJD` only, for continuity with lattice-size-01. Other genotypes assayed as fetch-requiring would be recorded descriptively.
+2. **Provider descent.** Agreed: same-genotype material descent, as in the copying rule. Any-genotype descent would be descriptive only, because over long times almost everything descends from the founder.
+3. **Follow horizon.** Agreed: 1,296 ticks (16 lifetimes), so that depth ≥ 2 is reachable. Natural-renewal used 324 ticks.
+4. **Sizes.** Agreed: all four, so that Spearman tests match lattice-size-01. The alternative is 24 and 64 only, which roughly halves the 48 × 48 cost but cannot show shape.
+5. **Confirmation.** Agreed: individual fetch-denial forks for E₀ and every candidate E₁. Providers are not confirmed, since the question is about the executor's dependence.
+6. **Sample size.** Agreed: up to 64 starts per world.
 7. **Out of scope.** Whether dependence is on the provider's bytes or on its execution (a frozen-provider fork) is out of scope for this question. It would be a follow-up if renewal is found.
