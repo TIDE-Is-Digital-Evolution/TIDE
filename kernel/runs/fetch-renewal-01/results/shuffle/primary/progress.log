@@ -69,3 +69,6 @@
 2026-11-30T12:20:02Z	L24-32016 done 16s null starts 64
 2026-11-30T12:22:32Z	L64-32016 done 212s null starts 64
 2026-11-30T12:23:09Z	L64-32015 done 224s null starts 64
+2026-11-30T12:23:12Z	batch 8 committed; push ok
+2026-11-30T12:23:12Z	deadline: stopping before batch 9
+2026-11-30T12:23:12Z	64/128 worlds complete
