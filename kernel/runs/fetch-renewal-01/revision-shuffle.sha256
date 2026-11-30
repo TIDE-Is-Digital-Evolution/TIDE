@@ -1,0 +1,9 @@
+7549325e8bf556611d77fbb36ac8e26a15af5e06f046ac52c6f976914d5780e1  kernel/runs/fetch-renewal-01/shuffle.cpp
+458b52085b428610fa67710ac7eb88bff8af89be82f357f57f704ae1aa43d4f6  kernel/runs/fetch-renewal-01/shuffle.py
+a67a501aada71da90ad1b94ee6a1aade8333fabeb815b543ca1d6497a987125c  kernel/runs/fetch-renewal-01/analyze_shuffle.py
+ea88d298a7e835c784bcfccdc76ce2ad09313ad8b1a3ad23cd273c36fa89a985  kernel/runs/fetch-renewal-01/protocol-shuffle.md
+2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc  kernel/runs/fetch-renewal-01/study.cpp
+a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5  kernel/runs/fetch-renewal-01/run.py
+4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4  kernel/runs/fetch-renewal-01/analyze.py
+269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147  kernel/src/vm.cpp
+8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c  kernel/src/vm.hpp
