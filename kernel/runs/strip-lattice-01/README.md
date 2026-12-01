@@ -201,6 +201,13 @@ Notes on the table:
 - **Renewal endpoints.** F1 was 0.12–0.15 on every shape, so renewal per start did not follow persistence. On 96 × 24 and 128 × 32, F2–F4, the handoff share and the maximum depth were close to the same-N square's values. At 48 × 12, F3, F4 and the maximum depth were higher than at 24 × 24, which had few starts. On 24 × 96, F4 was 0.60, against 0.69 at 48 × 48.
 - **Providers.** `RCCCJD` itself was the provider in 77%, 86% and 87% of confirmed sampled starts at 48 × 12, 96 × 24 and 128 × 32, and in 72% at 24 × 96. [Providers](results/analysis/providers.tsv)
 
+## Relation to the earlier studies
+
+- **Lattice-size-01.** Its README left open whether size acted through the number of sites or the side length. Here, the number of sites alone did not predict persistence. Shape at a fixed N moved it in both directions.
+- **Fetch-renewal-01.** F1 stayed at 0.12–0.15, within the range of the squares. The loss check again found no renewal.
+- **Geometry-01** ([README](../geometry-01/README.md); its own executed runs). An earlier study in this repository changed the shape of a 64-site torus for a reader genotype that reads its east neighbor. Only the wide 16 × 4 fields produced encounters with a compatible living eastern reader: three in 256 seeds, against none in 8 × 8 and 4 × 16. Its report judged them too scarce for inference. That study used a different genotype, channel and endpoint, but the same kernel asymmetry. The strip brief did not cite it.
+- **Spatial-transport-01 and bearing-handoff-01.** These studies randomized newborn or read bearing through study-local forks of the kernel, which left the reference kernel unchanged. They are precedents for separating the directional rules, not results about `RCCCJD`.
+
 ## Interpretation and limits
 
 - **The account as stated fails.** Composition by N did not predict persistence on strips. At a fixed N, shape moved E2 from 0.03 to 0.76. Carrier number still went with persistence: shapes with more carriers kept `RCCCJD` longer. But shape changed how many carriers a given N supported.
@@ -208,12 +215,12 @@ Notes on the table:
 - **Renewal.** F1 had too little resolution to place any strip between references, as the brief expected. The loss check again found no renewal after a global loss.
 - **Orientation.** Only one transposed shape was run, on half the seeds. The two other wide strips have no tall counterpart. Which kernel asymmetry matters is untested.
 - **Scope.** One cell, one founder, one substitution rate and N up to 4,096. The six-byte genome caps complexity, so nothing here bears on open-ended growth.
-- **Literature.** As agreed (brief decision 10), no search on habitat shape at a fixed area was made before freezing. That gap matters more now that shape had an effect. A search would be a useful step before designing the next test.
+- **Literature.** As agreed (brief decision 10), no search on habitat shape at a fixed area was made before freezing. That gap matters more now that shape had an effect. A search would be a useful step before designing the next test. Geometry-01, above, is the only shape comparison found in this repository.
 
 **What this means for stage 3.** The brief requires the account to be revised or narrowed before any further stage 3 run. Options for discussion (none agreed):
 1. **Narrow it.** N predicts persistence among squares only.
 2. **Revise it.** Persistence depends on extent along the kernel's fetch or placement axis, in addition to N. Test the revision with shapes that change W at a fixed H, and H at a fixed W, including transposes of every strip.
-3. **Separate the asymmetries.** Use supplied-program assays or a fork that changes one directional rule, such as placement order. This needs its own agreed rule.
+3. **Separate the asymmetries.** Use supplied-program assays or a study-local fork that changes one directional rule, such as newborn bearing or placement order, as spatial-transport-01 and bearing-handoff-01 did for readers. This needs its own agreed rule.
 
 ## Validation
 
