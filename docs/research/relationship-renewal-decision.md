@@ -6,7 +6,7 @@ How to read it:
 - Each number restates a committed record linked beside it.
 - Numbers marked *derived* are arithmetic done here on recorded counts.
 - Statements marked *assessment* are judgments made here, not results.
-- The verdicts and the options under [decision needed](#decision-needed) are proposals. None is agreed.
+- **Agreed 2026-12-01.** The user agreed to close stage 2 with these verdicts and to hold the [strategic review](strategic-review.md) next. The other options under [decision needed](#decision-needed) remain proposals.
 
 ## The gate
 
@@ -18,9 +18,9 @@ Its decision gate asks for a report on two points:
 
 For each point, the report must say whether nothing was observed or the evidence is inconclusive.
 
-## Proposed verdicts
+## Verdicts
 
-| Point | Proposed verdict | Basis |
+| Point | Verdict | Basis |
 | --- | --- | --- |
 | 1. Copying relationship, untreated | **Not observed** | 0 of 1,024 worlds. In a fixed follow-up, 0 of 29 worlds with a start (one-sided 95% upper bound 9.8%). |
 | 1. Copying relationship, with a supplied partner | **Observed once, not sustained** | One renewal at depth one in seed 20349. The pedigree then ended. |
@@ -120,7 +120,7 @@ Stage 3 asks whether an explanation predicts both where relationships persist an
 
 ## Decision needed
 
-These are proposals; none is agreed.
+Options 1 and 2 were agreed on 2026-12-01. The choices inside the review remain proposals.
 
 1. **Close stage 2 with the verdicts above** (recommended).
    - Point 1: renewal observed for the fetch relationship, sometimes repeated, mostly kin composition; not observed for copying without a supplied partner.
