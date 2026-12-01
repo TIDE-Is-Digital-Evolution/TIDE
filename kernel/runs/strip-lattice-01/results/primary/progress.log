@@ -135,3 +135,9 @@
 2026-12-01T10:20:55Z	window end: 108/112 complete
 2026-12-01T10:20:58Z	committed 6 worlds; push ok
 2026-12-01T10:21:08Z	window start: 108/112 complete, deadline 6900.0
+2026-12-01T10:59:35Z	world S128x32-32032: 2306 s
+2026-12-01T10:59:44Z	world S128x32-32029: 2316 s
+2026-12-01T10:59:59Z	world S128x32-32030: 2330 s
+2026-12-01T11:00:17Z	world S128x32-32031: 2348 s
+2026-12-01T11:00:17Z	window end: 112/112 complete
+2026-12-01T11:00:17Z	primary complete
