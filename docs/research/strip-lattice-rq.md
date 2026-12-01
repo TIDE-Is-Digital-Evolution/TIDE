@@ -1,6 +1,6 @@
 # Does the composition account predict persistence on strip lattices?
 
-**Draft, not agreed (2026-12-01).** This brief proposes the stage 3 test named in the [strategic review](strategic-review.md#s3-stage-3-strip-lattice-prediction-test). Every choice under [decisions](#decisions) is a proposal. No world has been run for it. Reference values below are *derived* from the committed per-world tables of [lattice-size-01](../../kernel/runs/lattice-size-01/README.md) and [fetch-renewal-01](../../kernel/runs/fetch-renewal-01/README.md).
+**Agreed 2026-12-01.** This brief sets out the stage 3 test named in the [strategic review](strategic-review.md#s3-stage-3-strip-lattice-prediction-test). The user agreed to the recommended answer for each item under [decisions](#decisions). The [protocol](../../kernel/runs/strip-lattice-01/protocol.md) fixes the implementation; where the two differ, the protocol governs. Reference values below are *derived* from the committed per-world tables of [lattice-size-01](../../kernel/runs/lattice-size-01/README.md) and [fetch-renewal-01](../../kernel/runs/fetch-renewal-01/README.md).
 
 **Question.** Start from the lattice-size-01 cell: `R..CLD` founder, neighbor reads plus instruction fetch, retained dead code. Hold the number of sites N fixed and change only the torus shape, from a square to a strip. Do the fetch-requiring genotype `RCCCJD` and its fetch relationship persist as in the square with the same N, as the composition account predicts? Or do they follow the strip's short side or long side?
 
@@ -251,9 +251,9 @@ Option A with the orientation check is about 11–12 hours, or about 44 CPU-hour
 
 ## Decisions
 
-All are proposals.
+All were agreed as recommended on 2026-12-01.
 
-| # | Decision | Recommended |
+| # | Decision | Agreed |
 | --- | --- | --- |
 | 1 | Adopt this as the stage 3 test, with composition as the tested account and the short-side and long-side accounts as rivals | Adopt |
 | 2 | Shapes | Option A: 48 × 12, 96 × 24, 128 × 32 |

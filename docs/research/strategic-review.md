@@ -90,7 +90,7 @@ Open questions recorded in [AGENTS.md](../../AGENTS.md#current-stage) that the r
 
 **Risk** (*assessment*): low. Each account predicts a different count, and an intermediate result would be reported as inconclusive under rules written beforehand.
 
-**Draft brief.** The [strip-lattice brief](strip-lattice-rq.md), not yet agreed, proposes 48 × 12, 96 × 24 and 128 × 32 instead. Each of those strips has two measured reference squares, and 48 × 12 adds a condition where the account predicts failure.
+**Agreed brief.** The [strip-lattice brief](strip-lattice-rq.md), agreed on 2026-12-01, uses 48 × 12, 96 × 24 and 128 × 32 instead. Each of those strips has two measured reference squares, and 48 × 12 adds a condition where the account predicts failure.
 
 ### F. Frozen-provider fork
 
@@ -161,6 +161,8 @@ Scheduling, placement and boundary have not been varied in the long-run populati
 **Alternative.** If growth of complexity matters more than closing the current direction, go to W and then K, and skip S3. This leaves stage 3 untested and needs the agreed order changed.
 
 ## Decisions needed
+
+**Status, 2026-12-01.** The user agreed to the [strip-lattice brief](strip-lattice-rq.md) as recommended, which settles decision 1 for its first step (S3 first) and decision 5. Decisions 2–4 remain open; the brief leaves the frozen-provider fork out of scope.
 
 1. **Path.** S3, then W, then a decision on K (recommended), or another order.
 2. **Agreed order.** Keep "test predictions before kernel expansion", or revise it.
