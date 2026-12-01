@@ -1,0 +1,5 @@
+command	study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --reverse
+exit	0
+hash_stop	753c32a78c47065a
+seconds	318.4
+stderr	

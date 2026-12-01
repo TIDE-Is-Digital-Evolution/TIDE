@@ -1,0 +1,254 @@
+check	item	expected	observed	status
+frozen_source	kernel/runs/lattice-size-01/Makefile	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	pass
+frozen_source	kernel/runs/lattice-size-01/analyze.py	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	pass
+frozen_source	kernel/runs/lattice-size-01/protocol.md	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	pass
+frozen_source	kernel/runs/lattice-size-01/run.py	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	pass
+frozen_source	kernel/runs/lattice-size-01/study.cpp	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	pass
+frozen_source	kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	docs/research/lattice-size-rq.md	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	pass
+frozen_source	kernel/runs/fetch-renewal-01/Makefile	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	pass
+frozen_source	kernel/runs/fetch-renewal-01/analyze.py	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	pass
+frozen_source	kernel/runs/fetch-renewal-01/protocol.md	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	pass
+frozen_source	kernel/runs/fetch-renewal-01/run.py	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	pass
+frozen_source	kernel/runs/fetch-renewal-01/study.cpp	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	pass
+frozen_source	kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	docs/research/fetch-renewal-rq.md	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	pass
+population_controls_as_committed	controls.tsv	identical	identical	pass
+renewal_fixtures_as_committed	fixtures.tsv	identical	identical	pass
+rectangular_spatial_fixture	wrap_pairs_and_single	12 4 5 3 2 4 1 0 0.1070,-0.1163	12 4 5 3 2 4 1 0 0.1070,-0.1163	pass
+rectangular_spatial_fixture	stripes_x	16 8 64 4 16 192 2 0 0.5000,0.0000,0.5000,1.0000	16 8 64 4 16 192 2 0 0.5000,0.0000,0.5000,1.0000	pass
+rectangular_spatial_fixture	stripes_y	16 8 64 2 32 192 2 0 0.5000,0.0000,0.5000,1.0000	16 8 64 2 32 192 2 0 0.5000,0.0000,0.5000,1.0000	pass
+rectangular_spatial_fixture	stripes_x_tall	8 16 64 2 32 192 2 0 0.5000,0.0000,0.5000,1.0000	8 16 64 2 32 192 2 0 0.5000,0.0000,0.5000,1.0000	pass
+rectangular_spatial_fixture	row	16 8 16 1 16 32 4 1 0.4286,0.4286,0.4286,0.4286	16 8 16 1 16 32 4 1 0.4286,0.4286,0.4286,0.4286	pass
+rectangular_spatial_fixture	column	16 8 8 1 8 16 4 1 0.4667,0.4667,0.4667,0.4667	16 8 8 1 8 16 4 1 0.4667,0.4667,0.4667,0.4667	pass
+rectangular_spatial_fixture	column_tall	8 16 16 1 16 32 4 1 0.4286,0.4286,0.4286,0.4286	8 16 16 1 16 32 4 1 0.4286,0.4286,0.4286,0.4286	pass
+regression_command	population	command study --size 24 24 --filter 36 16 1024 --sensitivity 64,144,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941	command study --size 24 24 --filter 36 16 1024 --sensitivity 64,144,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941	pass
+regression_command	renewal	command study --size 24 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941	command study --size 24 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941	pass
+regression_identical	population/world	identical	identical	pass
+regression_identical	population/timepoints	identical	identical	pass
+regression_gzip_bytes	population/timepoints	-	identical	info
+regression_identical	population/filtered	identical	identical	pass
+regression_gzip_bytes	population/filtered	-	identical	info
+regression_identical	population/bedau	identical	identical	pass
+regression_gzip_bytes	population/bedau	-	identical	info
+regression_identical	population/collapsed	identical	identical	pass
+regression_gzip_bytes	population/collapsed	-	identical	info
+regression_identical	population/assays	identical	identical	pass
+regression_gzip_bytes	population/assays	-	identical	info
+regression_identical	population/ledger	identical	identical	pass
+regression_gzip_bytes	population/ledger	-	identical	info
+regression_identical	population/census	identical	identical	pass
+regression_gzip_bytes	population/census	-	identical	info
+regression_identical	population/spatial	identical	identical	pass
+regression_gzip_bytes	population/spatial	-	identical	info
+regression_identical	renewal/world	identical	identical	pass
+regression_identical	renewal/census	identical	identical	pass
+regression_gzip_bytes	renewal/census	-	identical	info
+regression_identical	renewal/starts	identical	identical	pass
+regression_gzip_bytes	renewal/starts	-	identical	info
+regression_identical	renewal/renewals	identical	identical	pass
+regression_gzip_bytes	renewal/renewals	-	identical	info
+regression_identical	renewal/providers	identical	identical	pass
+regression_gzip_bytes	renewal/providers	-	identical	info
+shape_recorded	S128x32-29941	128 32	128 32	pass
+bare_hash_equals_observer_hash	S128x32-29941	1a484b972ec98573	1a484b972ec98573	pass
+ordinary_fork_births_match	S128x32-29941	all	all	pass
+assayed_carriers	S128x32-29941	-	63	info
+spatial_carriers_equal_census_focus	S128x32-29941	yes	yes	pass
+spatial_rho_length	S128x32-29941	16	16	pass
+renewal_census_equals_population_census	S128x32-29941	1	1	pass
+renewal_hash_end_equals_population	S128x32-29941	1a484b972ec98573	1a484b972ec98573	pass
+renewal_event_digest_equals_population	S128x32-29941	ccbe79810f995de1	ccbe79810f995de1	pass
+renewal_ledger_fetch_living	S128x32-29941	2209538	2209538	pass
+renewal_replay_hash	S128x32-29941	f3f09e24db35f0b0	f3f09e24db35f0b0	pass
+renewal_starts	S128x32-29941	-	64/64 confirmed, losses 0	info
+shape_recorded	S96x24-29941	96 24	96 24	pass
+bare_hash_equals_observer_hash	S96x24-29941	dece60eab96beb76	dece60eab96beb76	pass
+ordinary_fork_births_match	S96x24-29941	all	all	pass
+assayed_carriers	S96x24-29941	-	71	info
+spatial_carriers_equal_census_focus	S96x24-29941	yes	yes	pass
+spatial_rho_length	S96x24-29941	12	12	pass
+renewal_census_equals_population_census	S96x24-29941	1	1	pass
+renewal_hash_end_equals_population	S96x24-29941	dece60eab96beb76	dece60eab96beb76	pass
+renewal_event_digest_equals_population	S96x24-29941	82ddff5c03db5533	82ddff5c03db5533	pass
+renewal_ledger_fetch_living	S96x24-29941	1384872	1384872	pass
+renewal_replay_hash	S96x24-29941	753c32a78c47065a	753c32a78c47065a	pass
+renewal_starts	S96x24-29941	-	64/64 confirmed, losses 0	info
+shape_recorded	S48x12-29941	48 12	48 12	pass
+bare_hash_equals_observer_hash	S48x12-29941	f6fd4a92479939d7	f6fd4a92479939d7	pass
+ordinary_fork_births_match	S48x12-29941	all	all	pass
+assayed_carriers	S48x12-29941	-	125	info
+spatial_carriers_equal_census_focus	S48x12-29941	yes	yes	pass
+spatial_rho_length	S48x12-29941	6	6	pass
+renewal_census_equals_population_census	S48x12-29941	1	1	pass
+renewal_hash_end_equals_population	S48x12-29941	f6fd4a92479939d7	f6fd4a92479939d7	pass
+renewal_event_digest_equals_population	S48x12-29941	eea158bdb5934361	eea158bdb5934361	pass
+renewal_ledger_fetch_living	S48x12-29941	181495	181495	pass
+renewal_replay_hash	S48x12-29941	45fa61774bac6d9d	45fa61774bac6d9d	pass
+renewal_starts	S48x12-29941	-	64/64 confirmed, losses 2	info
+shape_recorded	S24x96-29941	24 96	24 96	pass
+bare_hash_equals_observer_hash	S24x96-29941	65690229aa7c4028	65690229aa7c4028	pass
+ordinary_fork_births_match	S24x96-29941	all	all	pass
+assayed_carriers	S24x96-29941	-	184	info
+spatial_carriers_equal_census_focus	S24x96-29941	yes	yes	pass
+spatial_rho_length	S24x96-29941	12	12	pass
+renewal_census_equals_population_census	S24x96-29941	1	1	pass
+renewal_hash_end_equals_population	S24x96-29941	65690229aa7c4028	65690229aa7c4028	pass
+renewal_event_digest_equals_population	S24x96-29941	77e0b3b8919b60b5	77e0b3b8919b60b5	pass
+renewal_ledger_fetch_living	S24x96-29941	200910	200910	pass
+renewal_replay_hash	S24x96-29941	d2414c8e17832c90	d2414c8e17832c90	pass
+renewal_starts	S24x96-29941	-	64/64 confirmed, losses 0	info
+shape_recorded	S128x32-29942	128 32	128 32	pass
+bare_hash_equals_observer_hash	S128x32-29942	cebaf3dbe6b2dbf5	cebaf3dbe6b2dbf5	pass
+ordinary_fork_births_match	S128x32-29942	all	all	pass
+assayed_carriers	S128x32-29942	-	51	info
+spatial_carriers_equal_census_focus	S128x32-29942	yes	yes	pass
+spatial_rho_length	S128x32-29942	16	16	pass
+renewal_census_equals_population_census	S128x32-29942	1	1	pass
+renewal_hash_end_equals_population	S128x32-29942	cebaf3dbe6b2dbf5	cebaf3dbe6b2dbf5	pass
+renewal_event_digest_equals_population	S128x32-29942	27aafb26758e749b	27aafb26758e749b	pass
+renewal_ledger_fetch_living	S128x32-29942	3112842	3112842	pass
+renewal_replay_hash	S128x32-29942	2784dc43e36d4ce5	2784dc43e36d4ce5	pass
+renewal_starts	S128x32-29942	-	64/64 confirmed, losses 0	info
+shape_recorded	S96x24-29942	96 24	96 24	pass
+bare_hash_equals_observer_hash	S96x24-29942	ba435c39a0e27cf2	ba435c39a0e27cf2	pass
+ordinary_fork_births_match	S96x24-29942	all	all	pass
+assayed_carriers	S96x24-29942	-	135	info
+spatial_carriers_equal_census_focus	S96x24-29942	yes	yes	pass
+spatial_rho_length	S96x24-29942	12	12	pass
+renewal_census_equals_population_census	S96x24-29942	1	1	pass
+renewal_hash_end_equals_population	S96x24-29942	ba435c39a0e27cf2	ba435c39a0e27cf2	pass
+renewal_event_digest_equals_population	S96x24-29942	a8741271ea4bc017	a8741271ea4bc017	pass
+renewal_ledger_fetch_living	S96x24-29942	894960	894960	pass
+renewal_replay_hash	S96x24-29942	09a797c4ba01609b	09a797c4ba01609b	pass
+renewal_starts	S96x24-29942	-	64/64 confirmed, losses 0	info
+shape_recorded	S48x12-29942	48 12	48 12	pass
+bare_hash_equals_observer_hash	S48x12-29942	5e9a66696d3a3517	5e9a66696d3a3517	pass
+ordinary_fork_births_match	S48x12-29942	all	all	pass
+assayed_carriers	S48x12-29942	-	150	info
+spatial_carriers_equal_census_focus	S48x12-29942	yes	yes	pass
+spatial_rho_length	S48x12-29942	6	6	pass
+renewal_census_equals_population_census	S48x12-29942	1	1	pass
+renewal_hash_end_equals_population	S48x12-29942	5e9a66696d3a3517	5e9a66696d3a3517	pass
+renewal_event_digest_equals_population	S48x12-29942	ee568e579a48db1c	ee568e579a48db1c	pass
+renewal_ledger_fetch_living	S48x12-29942	18569	18569	pass
+renewal_replay_hash	S48x12-29942	0d5c0de0d8872509	0d5c0de0d8872509	pass
+renewal_starts	S48x12-29942	-	64/64 confirmed, losses 5	info
+shape_recorded	S24x96-29942	24 96	24 96	pass
+bare_hash_equals_observer_hash	S24x96-29942	4cbccd778a9340f2	4cbccd778a9340f2	pass
+ordinary_fork_births_match	S24x96-29942	all	all	pass
+assayed_carriers	S24x96-29942	-	196	info
+spatial_carriers_equal_census_focus	S24x96-29942	yes	yes	pass
+spatial_rho_length	S24x96-29942	12	12	pass
+renewal_census_equals_population_census	S24x96-29942	1	1	pass
+renewal_hash_end_equals_population	S24x96-29942	4cbccd778a9340f2	4cbccd778a9340f2	pass
+renewal_event_digest_equals_population	S24x96-29942	daa8d5950d8bb969	daa8d5950d8bb969	pass
+renewal_ledger_fetch_living	S24x96-29942	177331	177331	pass
+renewal_replay_hash	S24x96-29942	10d87540fe1be586	10d87540fe1be586	pass
+renewal_starts	S24x96-29942	-	64/64 confirmed, losses 1	info
+shape_recorded	S128x32-29943	128 32	128 32	pass
+bare_hash_equals_observer_hash	S128x32-29943	2e9dd6bef643cd0d	2e9dd6bef643cd0d	pass
+ordinary_fork_births_match	S128x32-29943	all	all	pass
+assayed_carriers	S128x32-29943	-	53	info
+spatial_carriers_equal_census_focus	S128x32-29943	yes	yes	pass
+spatial_rho_length	S128x32-29943	16	16	pass
+renewal_census_equals_population_census	S128x32-29943	1	1	pass
+renewal_hash_end_equals_population	S128x32-29943	2e9dd6bef643cd0d	2e9dd6bef643cd0d	pass
+renewal_event_digest_equals_population	S128x32-29943	cfe87bfc510b0d6a	cfe87bfc510b0d6a	pass
+renewal_ledger_fetch_living	S128x32-29943	3049779	3049779	pass
+renewal_replay_hash	S128x32-29943	46250e28e8230397	46250e28e8230397	pass
+renewal_starts	S128x32-29943	-	64/64 confirmed, losses 0	info
+shape_recorded	S96x24-29943	96 24	96 24	pass
+bare_hash_equals_observer_hash	S96x24-29943	8e0d063100cd08c9	8e0d063100cd08c9	pass
+ordinary_fork_births_match	S96x24-29943	all	all	pass
+assayed_carriers	S96x24-29943	-	130	info
+spatial_carriers_equal_census_focus	S96x24-29943	yes	yes	pass
+spatial_rho_length	S96x24-29943	12	12	pass
+renewal_census_equals_population_census	S96x24-29943	1	1	pass
+renewal_hash_end_equals_population	S96x24-29943	8e0d063100cd08c9	8e0d063100cd08c9	pass
+renewal_event_digest_equals_population	S96x24-29943	dfcd7c87fa9160e1	dfcd7c87fa9160e1	pass
+renewal_ledger_fetch_living	S96x24-29943	897301	897301	pass
+renewal_replay_hash	S96x24-29943	c582aba4774d487b	c582aba4774d487b	pass
+renewal_starts	S96x24-29943	-	64/64 confirmed, losses 0	info
+shape_recorded	S48x12-29943	48 12	48 12	pass
+bare_hash_equals_observer_hash	S48x12-29943	8845a4a59be68628	8845a4a59be68628	pass
+ordinary_fork_births_match	S48x12-29943	all	all	pass
+assayed_carriers	S48x12-29943	-	232	info
+spatial_carriers_equal_census_focus	S48x12-29943	yes	yes	pass
+spatial_rho_length	S48x12-29943	6	6	pass
+renewal_census_equals_population_census	S48x12-29943	1	1	pass
+renewal_hash_end_equals_population	S48x12-29943	8845a4a59be68628	8845a4a59be68628	pass
+renewal_event_digest_equals_population	S48x12-29943	30c8bb94af8da975	30c8bb94af8da975	pass
+renewal_ledger_fetch_living	S48x12-29943	49894	49894	pass
+renewal_replay_hash	S48x12-29943	34ac5d310b9841a1	34ac5d310b9841a1	pass
+renewal_starts	S48x12-29943	-	64/64 confirmed, losses 3	info
+shape_recorded	S24x96-29943	24 96	24 96	pass
+bare_hash_equals_observer_hash	S24x96-29943	4bdae178cc3558ae	4bdae178cc3558ae	pass
+ordinary_fork_births_match	S24x96-29943	all	all	pass
+assayed_carriers	S24x96-29943	-	122	info
+spatial_carriers_equal_census_focus	S24x96-29943	yes	yes	pass
+spatial_rho_length	S24x96-29943	12	12	pass
+renewal_census_equals_population_census	S24x96-29943	1	1	pass
+renewal_hash_end_equals_population	S24x96-29943	4bdae178cc3558ae	4bdae178cc3558ae	pass
+renewal_event_digest_equals_population	S24x96-29943	e839d428663c0096	e839d428663c0096	pass
+renewal_ledger_fetch_living	S24x96-29943	110108	110108	pass
+renewal_replay_hash	S24x96-29943	f4f818fdda371d8a	f4f818fdda371d8a	pass
+renewal_starts	S24x96-29943	-	64/64 confirmed, losses 3	info
+shape_recorded	S128x32-29944	128 32	128 32	pass
+bare_hash_equals_observer_hash	S128x32-29944	41b727b969e74c51	41b727b969e74c51	pass
+ordinary_fork_births_match	S128x32-29944	all	all	pass
+assayed_carriers	S128x32-29944	-	45	info
+spatial_carriers_equal_census_focus	S128x32-29944	yes	yes	pass
+spatial_rho_length	S128x32-29944	16	16	pass
+renewal_census_equals_population_census	S128x32-29944	1	1	pass
+renewal_hash_end_equals_population	S128x32-29944	41b727b969e74c51	41b727b969e74c51	pass
+renewal_event_digest_equals_population	S128x32-29944	3234902e0162fc4d	3234902e0162fc4d	pass
+renewal_ledger_fetch_living	S128x32-29944	3864243	3864243	pass
+renewal_replay_hash	S128x32-29944	6c6b7a5c88538da2	6c6b7a5c88538da2	pass
+renewal_starts	S128x32-29944	-	64/64 confirmed, losses 0	info
+shape_recorded	S96x24-29944	96 24	96 24	pass
+bare_hash_equals_observer_hash	S96x24-29944	3e025111f9437109	3e025111f9437109	pass
+ordinary_fork_births_match	S96x24-29944	all	all	pass
+assayed_carriers	S96x24-29944	-	86	info
+spatial_carriers_equal_census_focus	S96x24-29944	yes	yes	pass
+spatial_rho_length	S96x24-29944	12	12	pass
+renewal_census_equals_population_census	S96x24-29944	1	1	pass
+renewal_hash_end_equals_population	S96x24-29944	3e025111f9437109	3e025111f9437109	pass
+renewal_event_digest_equals_population	S96x24-29944	e8e48091f9600f97	e8e48091f9600f97	pass
+renewal_ledger_fetch_living	S96x24-29944	506548	506548	pass
+renewal_replay_hash	S96x24-29944	2b55a9c0595cb901	2b55a9c0595cb901	pass
+renewal_starts	S96x24-29944	-	64/64 confirmed, losses 0	info
+shape_recorded	S48x12-29944	48 12	48 12	pass
+bare_hash_equals_observer_hash	S48x12-29944	69cc1f7ecf6be9fb	69cc1f7ecf6be9fb	pass
+ordinary_fork_births_match	S48x12-29944	all	all	pass
+assayed_carriers	S48x12-29944	-	191	info
+spatial_carriers_equal_census_focus	S48x12-29944	yes	yes	pass
+spatial_rho_length	S48x12-29944	6	6	pass
+renewal_census_equals_population_census	S48x12-29944	1	1	pass
+renewal_hash_end_equals_population	S48x12-29944	69cc1f7ecf6be9fb	69cc1f7ecf6be9fb	pass
+renewal_event_digest_equals_population	S48x12-29944	85033ec479c0af73	85033ec479c0af73	pass
+renewal_ledger_fetch_living	S48x12-29944	486279	486279	pass
+renewal_replay_hash	S48x12-29944	7c0a91e136f02710	7c0a91e136f02710	pass
+renewal_starts	S48x12-29944	-	64/64 confirmed, losses 2	info
+shape_recorded	S24x96-29944	24 96	24 96	pass
+bare_hash_equals_observer_hash	S24x96-29944	61d4eb9a51ea7b98	61d4eb9a51ea7b98	pass
+ordinary_fork_births_match	S24x96-29944	all	all	pass
+assayed_carriers	S24x96-29944	-	122	info
+spatial_carriers_equal_census_focus	S24x96-29944	yes	yes	pass
+spatial_rho_length	S24x96-29944	12	12	pass
+renewal_census_equals_population_census	S24x96-29944	1	1	pass
+renewal_hash_end_equals_population	S24x96-29944	61d4eb9a51ea7b98	61d4eb9a51ea7b98	pass
+renewal_event_digest_equals_population	S24x96-29944	4177269c660944	4177269c660944	pass
+renewal_ledger_fetch_living	S24x96-29944	270732	270732	pass
+renewal_replay_hash	S24x96-29944	16a3afa2da637e48	16a3afa2da637e48	pass
+renewal_starts	S24x96-29944	-	64/64 confirmed, losses 0	info
+reverse_O0_identical	world	identical	identical	pass
+reverse_O0_identical	census	identical	identical	pass
+reverse_O0_identical	starts	identical	identical	pass
+reverse_O0_identical	renewals	identical	identical	pass
+reverse_O0_identical	providers	identical	identical	pass
+analysis_test	analyze.py test	0	0	pass
+timing_seconds	timing-S96x24-29941	-	population 948 + renewal 236 (prior 1500)	info
+timing_seconds	timing-S48x12-29941	-	population 203 + renewal 48 (prior 330)	info

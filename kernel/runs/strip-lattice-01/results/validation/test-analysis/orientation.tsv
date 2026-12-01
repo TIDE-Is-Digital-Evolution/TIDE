@@ -1,0 +1,6 @@
+endpoint	kind	n_wide	n_tall	mean_96x24	mean_24x96	diff	lo95	hi95	delta	beyond_margin	flagged
+E1	genotype	2	2	1	1	0	0	0	0.0625	0	0
+E2	genotype	2	2	1	0.6531	-0.3469	-0.4286	-0.2653	0.1811	1	1
+E3	genotype	2	2	1	0.9898	-0.0102	-0.02041	0	0.1288	0	0
+F5	relationship (descriptive)	2	2	96.92	20.43	-76.49	-92.27	-60.71	15.72	1	0
+F1	relationship (descriptive)	2	2	0.1562	0.1172	-0.03906	-0.07812	0	0.0003255	0	0
