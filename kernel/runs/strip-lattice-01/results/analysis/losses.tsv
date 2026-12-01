@@ -1,0 +1,5 @@
+shape	loss_starts	confirmed	renewed	not_renewed	executor_outlived_provider	provider_outlived_or_tied
+48x12	50	50	0	50	22	28
+96x24	10	10	0	10	5	5
+128x32	0	0	0	0	0	0
+24x96	29	29	0	29	17	12
