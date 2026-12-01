@@ -209,5 +209,7 @@ These were settled in implementation, before freezing:
   - renewal: 9, 41, 107 and 29 s, against 7, 57, 109 and 57 s.
 
   The rules were agreed in the brief before these runs. The implementation details above concern code paths and were written without reference to these values. The orientation flag's restriction to genotype endpoints and the `-0` print fix were made after the printout.
+- **First validation run.** A first validation run passed all 253 checks. In two rows of its `checks.tsv`, the compared command lines contained a tab, which split those rows into extra columns. The writer now replaces tabs in values with spaces, and validation was repeated on the changed files.
+- **Analysis test output.** Validation's analysis test printed its summary, which was seen. It uses the 2¹⁶-tick validation worlds and four reference worlds per size, so it is a code test and is not interpreted.
 - **Reference values.** The reference means and margins were derived from the committed tables when the brief was written.
 - **No study seed.** No study seed (32001–32032) was run at any strip shape before freezing.

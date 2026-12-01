@@ -417,7 +417,7 @@ def validate(args):
     with open(directory / "checks.tsv", "w") as f:
         f.write("check\titem\texpected\tobserved\tstatus\n")
         for c in checks:
-            f.write("\t".join(str(x) for x in c) + "\n")
+            f.write("\t".join(str(x).replace("\t", " ") for x in c) + "\n")
     failed = [c for c in checks if c[4] == "FAIL"]
     if digests() != tested:
         failed.append(("digests", "-", "-", "-", "FAIL"))
