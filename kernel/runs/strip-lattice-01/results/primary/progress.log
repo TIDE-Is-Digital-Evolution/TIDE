@@ -1,0 +1,4 @@
+2026-12-01T01:32:21Z	window start: 0/112 complete, deadline 6900.0
+2026-12-01T01:52:01Z	world S96x24-32001: 1180 s
+2026-12-01T01:52:08Z	world S96x24-32002: 1187 s
+2026-12-01T02:07:06Z	container restarted; window ended without its end line; 4 unfinished worlds discarded (S128x32-32001, S128x32-32002, S24x96-32001, S24x96-32002)
