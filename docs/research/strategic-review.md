@@ -90,6 +90,8 @@ Open questions recorded in [AGENTS.md](../../AGENTS.md#current-stage) that the r
 
 **Risk** (*assessment*): low. Each account predicts a different count, and an intermediate result would be reported as inconclusive under rules written beforehand.
 
+**Draft brief.** The [strip-lattice brief](strip-lattice-rq.md), not yet agreed, proposes 48 × 12, 96 × 24 and 128 × 32 instead. Each of those strips has two measured reference squares, and 48 × 12 adds a condition where the account predicts failure.
+
 ### F. Frozen-provider fork
 
 **What it answers.** Does an `RCCCJD` executor depend on its provider's bytes or on the provider's ongoing execution? If only bytes matter, the relationship reduces to relatives supplying material.
