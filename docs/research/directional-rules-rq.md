@@ -1,6 +1,6 @@
 # Which directional rule makes strip orientation matter?
 
-**Draft, not agreed (2026-12-03).** The [strip-lattice-01 report](../../kernel/runs/strip-lattice-01/README.md#interpretation-and-limits) listed three responses to its verdicts. The user chose the third: separate the kernel's directional rules with study-local forks. This brief proposes how. Every choice under [decisions](#decisions) is a proposal. That includes the fork rules, which need agreement before implementation. No world has been run for it. Reference values are *derived* from the committed tables of strip-lattice-01 unless marked otherwise.
+**Agreed 2026-12-03.** The [strip-lattice-01 report](../../kernel/runs/strip-lattice-01/README.md#interpretation-and-limits) listed three responses to its verdicts. The user chose the third: separate the kernel's directional rules with study-local forks. This brief sets out how. Every choice under [decisions](#decisions), including the fork rules, was agreed as recommended on 2026-12-03. The runs, protocol and validation are in [directional-rules-01](../../kernel/runs/directional-rules-01/README.md). Reference values are *derived* from the committed tables of strip-lattice-01 unless marked otherwise.
 
 **Question.** Start from the strip-lattice-01 cell on the 96 × 24 torus. Mirror one directional kernel rule at a time across the diagonal, so that its axis turns by 90°. The rules are:
 - the bearing that fetch and read use;
@@ -45,11 +45,11 @@ Which mirrored rule removes the persistence that `RCCCJD` had on the wide strip 
 - **Substitution draws.** Each draw is keyed by seed, tick, site index and destination offset. Changing which site has which index relabels independent draws (*assessment*).
 - **Founder position.** Without the arbitration seam, every site of a torus would be equivalent. The founder's position therefore matters only through the seam and the draw keys (*derived*).
 
-## Proposed fork rules
+## Fork rules
 
 **Mirror.** μ exchanges north with east and south with west; it is the reflection across the diagonal x = y. Each directional rule gets a frame: reference (R) or mirrored (M).
 
-**Transitions** (proposal). Every CPU keeps its v1 bearing b: east at birth and restart, turned clockwise by `>`.
+**Transitions** (agreed). Every CPU keeps its v1 bearing b: east at birth and restart, turned clockwise by `>`.
 1. **Bearing frame φ_B.** `J` and `S` use direction φ_B(b) instead of b. A missing neighbor, a denied permission and every failure effect stay as in v1.
 2. **Placement frame φ_P.** First-free placement tries φ_P applied to v1's sequence: first φ_P(left of b), then φ_P of each next direction clockwise. Directed placement tries only φ_P(left of b). With no free site, `R` leaves PC and registers in place, as in v1.
 3. **Arbitration frame φ_A.** A contested site goes to the claimant with the smallest key: (x, y) under R, (y, x) under M. Losers wait for the next tick, as in v1.
@@ -59,7 +59,7 @@ With all three frames R, this is v1 exactly.
 **State, hash and observers.**
 - The frames are part of the run configuration.
 - The state hash adds them only when one is M, so v1 hashes are unchanged.
-- The protocol decides whether a CPU stores b or φ_B(b).
+- A CPU stores φ_B(b), the direction it actually uses, so `J`, `S` and observer lookups read it unchanged; `>` and placement map it back through φ_B, which is its own inverse ([protocol](../../kernel/runs/directional-rules-01/protocol.md#fork-implementation)).
 - Observer columns that look up the bearing neighbor must use φ_B(b).
 
 **Directions for an east-born CPU that never turns:**
@@ -124,7 +124,7 @@ In the four parallel cells, the first placement try is the site the carrier fetc
 
 **Measurement.** The two frozen observers of strip-lattice-01 measure every cell: lattice-size-01's and fetch-renewal-01's. They are compiled against the patched VM, with only the changes the frames need. Windows, filters, grid, census, ledger, sampling and renewal scoring are unchanged.
 
-**Code.** A new directory `kernel/runs/directional-rules-01` would hold:
+**Code.** The directory `kernel/runs/directional-rules-01` holds:
 - patches applied to build-directory copies of `kernel/src/vm.cpp` and `vm.hpp`, as in bearing-handoff-01;
 - observer patches, limited to option parsing and the bearing-neighbor columns;
 - a driver, the analysis, rule controls and a mirror-identity harness.
@@ -298,9 +298,9 @@ These are *assessments* for planning. None is a decision.
 
 ## Decisions
 
-All are proposals.
+All were agreed as recommended on 2026-12-03. Where a row names an alternative, the recommendation was taken.
 
-| # | Decision | Recommended |
+| # | Decision | Agreed |
 | --- | --- | --- |
 | 1 | Gate status | A diagnostic under the stage 3 gate. It tests no prediction of the composition account, which stays as strip-lattice-01 left it. No stage 3 prediction test runs until a revision is agreed. Alternative: narrow the account to squares under v1 now. |
 | 2 | Manipulation | Mirror one rule's axis at a time; not randomization or hashed arbitration |

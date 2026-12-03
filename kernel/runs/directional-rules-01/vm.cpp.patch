@@ -1,0 +1,86 @@
+--- vm.cpp
++++ vm.cpp
+@@ -11,9 +11,10 @@
+ 
+ namespace tide {
+ namespace {
+-Cpu fresh(int site) {
++Cpu fresh(int site, int bearing) {
+     Cpu cpu;
+     cpu.bank = cpu.source = site;
++    cpu.bearing = bearing;
+     return cpu;
+ }
+ void release(Site& bank, Reclamation policy) {
+@@ -65,9 +66,8 @@
+         throw std::invalid_argument("invalid initial individual");
+     site.kind = Bank::occupied;
+     site.bytes = std::move(bytes);
+-    site.cpu = fresh(id);
++    site.cpu = fresh(id, frame(cfg_.bearing_frame, bearing));
+     site.cpu.pc = pc;
+-    site.cpu.bearing = bearing;
+ }
+ void World::set_access(int id, Access access) { access_.at(id) = access; }
+ void World::replace_bytes(int id, std::string bytes) {
+@@ -88,8 +88,9 @@
+ 
+ int World::placement(int id, int bearing) const {
+     const int tries = cfg_.placement == Placement::directed ? 1 : 4;
++    const int b = frame(cfg_.bearing_frame, bearing); // the v1 bearing; frame() is its own inverse
+     for (int i = 0; i < tries; ++i) {
+-        const int dest = neighbor(id, (bearing + 3 + i) % 4);
++        const int dest = neighbor(id, frame(cfg_.placement_frame, (b + 3 + i) % 4));
+         if (dest >= 0 && sites_[dest].kind == Bank::free) return dest;
+     }
+     return -1;
+@@ -113,7 +114,11 @@
+     std::vector<int> winners(size(), -1);
+     std::vector<Event> log;
+     if (events) log.resize(size());
+-    auto priority = [&](int site) { return (site % cfg_.width) * cfg_.height + site / cfg_.width; };
++    // Smallest (x, y) in the reference frame, smallest (y, x) in the mirrored frame.
++    auto priority = [&](int site) {
++        return cfg_.arbitration_frame == Frame::mirrored ? site
++                                                         : (site % cfg_.width) * cfg_.height + site / cfg_.width;
++    };
+ 
+     for (int k = 0; k < size(); ++k) {
+         const int id = reverse ? size() - 1 - k : k;
+@@ -180,7 +185,7 @@
+         case 'S': cpu.source = neighbor(id, cpu.bearing); cpu.read = 0; break;
+         case 'H': cpu.source = id; cpu.read = 0; break;
+         case '+': cpu.read = std::min(capacity, cpu.read + 1); break;
+-        case '>': cpu.bearing = (cpu.bearing + 1) % 4; break;
++        case '>': cpu.bearing = frame(cfg_.bearing_frame, (frame(cfg_.bearing_frame, cpu.bearing) + 1) % 4); break;
+         case 'C': {
+             e.read_site = cpu.source;
+             e.read_offset = cpu.read;
+@@ -215,12 +220,12 @@
+                     child.kind = Bank::occupied;
+                     child.owner = -1;
+                     child.born = tick_ + 1;
+-                    child.cpu = fresh(cpu.target);
++                    child.cpu = fresh(cpu.target, frame(cfg_.bearing_frame, 1));
+                     e.effect = Effect::birth;
+                     if (events) e.product = child.bytes;
+                 } else release(child, cfg_.reclamation);
+             }
+-            cpu = fresh(id);
++            cpu = fresh(id, frame(cfg_.bearing_frame, 1));
+             break;
+         case 'P': --cpu.pc; e.effect = Effect::park; break;
+         default: break;
+@@ -255,6 +260,12 @@
+     word(static_cast<unsigned>(cfg_.schedule)); word(static_cast<unsigned>(cfg_.arbitration));
+     word(static_cast<unsigned>(cfg_.mutation)); word(cfg_.access.read); word(cfg_.access.fetch);
+     word(cfg_.seed); word(cfg_.max_age); word(cfg_.mutation_ppm);
++    if (cfg_.bearing_frame != Frame::reference || cfg_.placement_frame != Frame::reference ||
++        cfg_.arbitration_frame != Frame::reference) {
++        out += "TIDE-frames";
++        word(static_cast<unsigned>(cfg_.bearing_frame)); word(static_cast<unsigned>(cfg_.placement_frame));
++        word(static_cast<unsigned>(cfg_.arbitration_frame));
++    }
+     if (include_time) word(tick_);
+     for (int i = 0; i < size(); ++i) {
+         const Site& s = sites_[i];

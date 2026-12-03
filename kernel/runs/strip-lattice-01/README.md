@@ -222,7 +222,7 @@ Notes on the table:
 2. **Revise it.** Persistence depends on extent along the kernel's fetch or placement axis, in addition to N. Test the revision with shapes that change W at a fixed H, and H at a fixed W, including transposes of every strip.
 3. **Separate the asymmetries.** Use supplied-program assays or a study-local fork that changes one directional rule, such as newborn bearing or placement order, as spatial-transport-01 and bearing-handoff-01 did for readers. This needs its own agreed rule.
 
-On 2026-12-03 the user chose option 3. Its [draft brief](../../../docs/research/directional-rules-rq.md) is not agreed.
+On 2026-12-03 the user chose option 3. Its [brief](../../../docs/research/directional-rules-rq.md) was agreed the same day; the runs are recorded in [directional-rules-01](../directional-rules-01/README.md).
 
 ## Validation
 

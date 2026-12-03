@@ -1,0 +1,38 @@
+--- study.cpp
++++ study.cpp
+@@ -70,7 +70,7 @@
+ }
+ 
+ struct Settings {
+-    std::string arm, reclamation = "retain", out, focus = "RCCCJD";
++    std::string arm, reclamation = "retain", out, focus = "RCCCJD", frames = "RRR";
+     int width = 32, height = 32, seed = 0;
+     long horizon = 1L << 22;
+     unsigned mutation = 20000;
+@@ -91,11 +91,18 @@
+         throw std::invalid_argument("unknown reclamation");
+     }
+ };
++// directional-rules-01: the frames of the bearing, placement and arbitration rules, R or M each.
++void set_frames(Config& c, const std::string& f) {
++    require(f.size() == 3 && f.find_first_not_of("RM") == std::string::npos, "--frames takes three of R and M");
++    auto pick = [&](size_t k) { return f[k] == 'M' ? Frame::mirrored : Frame::reference; };
++    c.bearing_frame = pick(0); c.placement_frame = pick(1); c.arbitration_frame = pick(2);
++}
+ World initial(const Settings& s) {
+     Config c;
+     c.width = s.width; c.height = s.height; c.boundary = Boundary::torus;
+     c.placement = Placement::first_free; c.max_age = 80; c.mutation_ppm = s.mutation;
+     c.access = s.access(); c.reclamation = s.policy(); c.seed = static_cast<Tick>(s.seed);
++    set_frames(c, s.frames);
+     World w(c);
+     w.seed_site(w.index(s.width / 4, s.height / 2), "R..CLD");
+     return w;
+@@ -1041,6 +1048,7 @@
+             }
+             else if (a == "--out") s.out = next();
+             else if (a == "--bare") bare = true;
++            else if (a == "--frames") s.frames = next();
+             else throw std::invalid_argument("unknown argument " + a);
+         }
+         s.access(); s.policy();
