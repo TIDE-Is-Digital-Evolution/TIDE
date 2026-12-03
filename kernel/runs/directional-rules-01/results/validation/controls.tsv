@@ -1,0 +1,138 @@
+control	bearing_select	RRR	ESWNEE	ESWNEE
+control	bearing_select	RRM	ESWNEE	ESWNEE
+control	bearing_select	RMR	ESWNEE	ESWNEE
+control	bearing_select	RMM	ESWNEE	ESWNEE
+control	bearing_select	MRR	NWSENN	NWSENN
+control	bearing_select	MRM	NWSENN	NWSENN
+control	bearing_select	MMR	NWSENN	NWSENN
+control	bearing_select	MMM	NWSENN	NWSENN
+control	bearing_jump	RRR J	E	E
+control	bearing_jump	RRR >J	S	S
+control	bearing_jump	RRM J	E	E
+control	bearing_jump	RRM >J	S	S
+control	bearing_jump	RMR J	E	E
+control	bearing_jump	RMR >J	S	S
+control	bearing_jump	RMM J	E	E
+control	bearing_jump	RMM >J	S	S
+control	bearing_jump	MRR J	N	N
+control	bearing_jump	MRR >J	W	W
+control	bearing_jump	MRM J	N	N
+control	bearing_jump	MRM >J	W	W
+control	bearing_jump	MMR J	N	N
+control	bearing_jump	MMR >J	W	W
+control	bearing_jump	MMM J	N	N
+control	bearing_jump	MMM >J	W	W
+control	bearing_birth_and_restart	RRR	EEE	EEE
+control	bearing_birth_and_restart	RRM	EEE	EEE
+control	bearing_birth_and_restart	RMR	NEE	NEE
+control	bearing_birth_and_restart	RMM	NEE	NEE
+control	bearing_birth_and_restart	MRR	ENN	ENN
+control	bearing_birth_and_restart	MRM	ENN	ENN
+control	bearing_birth_and_restart	MMR	NNN	NNN
+control	bearing_birth_and_restart	MMM	NNN	NNN
+control	placement_order	RRR directed N	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	RRR directed E	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	RRR directed S	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	RRR directed W	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	RRR first_free N	WWWWWWWWNENSNEN-	WWWWWWWWNENSNEN-
+control	placement_order	RRR first_free E	NENSNENWNENSNEN-	NENSNENWNENSNEN-
+control	placement_order	RRR first_free S	EESSEEWWEESSEEN-	EESSEEWWEESSEEN-
+control	placement_order	RRR first_free W	SSSSWWWWSSSSNEN-	SSSSWWWWSSSSNEN-
+control	placement_order	RRM directed N	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	RRM directed E	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	RRM directed S	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	RRM directed W	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	RRM first_free N	WWWWWWWWNENSNEN-	WWWWWWWWNENSNEN-
+control	placement_order	RRM first_free E	NENSNENWNENSNEN-	NENSNENWNENSNEN-
+control	placement_order	RRM first_free S	EESSEEWWEESSEEN-	EESSEEWWEESSEEN-
+control	placement_order	RRM first_free W	SSSSWWWWSSSSNEN-	SSSSWWWWSSSSNEN-
+control	placement_order	RMR directed N	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	RMR directed E	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	RMR directed S	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	RMR directed W	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	RMR first_free N	SSSSEENWSSSSEEN-	SSSSEENWSSSSEEN-
+control	placement_order	RMR first_free E	EENWEENWEENSEEN-	EENWEENWEENSEEN-
+control	placement_order	RMR first_free S	NWNWNWNWNSNSNEN-	NWNWNWNWNSNSNEN-
+control	placement_order	RMR first_free W	WWWWWWWWSSSSEEN-	WWWWWWWWSSSSEEN-
+control	placement_order	RMM directed N	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	RMM directed E	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	RMM directed S	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	RMM directed W	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	RMM first_free N	SSSSEENWSSSSEEN-	SSSSEENWSSSSEEN-
+control	placement_order	RMM first_free E	EENWEENWEENSEEN-	EENWEENWEENSEEN-
+control	placement_order	RMM first_free S	NWNWNWNWNSNSNEN-	NWNWNWNWNSNSNEN-
+control	placement_order	RMM first_free W	WWWWWWWWSSSSEEN-	WWWWWWWWSSSSEEN-
+control	placement_order	MRR directed N	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	MRR directed E	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	MRR directed S	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	MRR directed W	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	MRR first_free N	WWWWWWWWNENSNEN-	WWWWWWWWNENSNEN-
+control	placement_order	MRR first_free E	NENSNENWNENSNEN-	NENSNENWNENSNEN-
+control	placement_order	MRR first_free S	EESSEEWWEESSEEN-	EESSEEWWEESSEEN-
+control	placement_order	MRR first_free W	SSSSWWWWSSSSNEN-	SSSSWWWWSSSSNEN-
+control	placement_order	MRM directed N	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	MRM directed E	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	MRM directed S	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	MRM directed W	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	MRM first_free N	WWWWWWWWNENSNEN-	WWWWWWWWNENSNEN-
+control	placement_order	MRM first_free E	NENSNENWNENSNEN-	NENSNENWNENSNEN-
+control	placement_order	MRM first_free S	EESSEEWWEESSEEN-	EESSEEWWEESSEEN-
+control	placement_order	MRM first_free W	SSSSWWWWSSSSNEN-	SSSSWWWWSSSSNEN-
+control	placement_order	MMR directed N	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	MMR directed E	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	MMR directed S	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	MMR directed W	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	MMR first_free N	SSSSEENWSSSSEEN-	SSSSEENWSSSSEEN-
+control	placement_order	MMR first_free E	EENWEENWEENSEEN-	EENWEENWEENSEEN-
+control	placement_order	MMR first_free S	NWNWNWNWNSNSNEN-	NWNWNWNWNSNSNEN-
+control	placement_order	MMR first_free W	WWWWWWWWSSSSEEN-	WWWWWWWWSSSSEEN-
+control	placement_order	MMM directed N	SSSS----SSSS----	SSSS----SSSS----
+control	placement_order	MMM directed E	EE--EE--EE--EE--	EE--EE--EE--EE--
+control	placement_order	MMM directed S	N-N-N-N-N-N-N-N-	N-N-N-N-N-N-N-N-
+control	placement_order	MMM directed W	WWWWWWWW--------	WWWWWWWW--------
+control	placement_order	MMM first_free N	SSSSEENWSSSSEEN-	SSSSEENWSSSSEEN-
+control	placement_order	MMM first_free E	EENWEENWEENSEEN-	EENWEENWEENSEEN-
+control	placement_order	MMM first_free S	NWNWNWNWNSNSNEN-	NWNWNWNWNSNSNEN-
+control	placement_order	MMM first_free W	WWWWWWWWSSSSEEN-	WWWWWWWWSSSSEEN-
+control	arbitration_winner	RRR T=(3,2)	NSWSWWW	NSWSWWW
+control	arbitration_winner	RRR T=(0,2)	NSNSESS	NSNSESS
+control	arbitration_winner	RRR T=(3,0)	NNWSWWW	NNWSWWW
+control	arbitration_winner	RRR T=(0,0)	NNNSESN	NNNSESN
+control	arbitration_winner	RRM T=(3,2)	ESWSWSS	ESWSWSS
+control	arbitration_winner	RRM T=(0,2)	ESWSESS	ESWSESS
+control	arbitration_winner	RRM T=(3,0)	ENWEWWW	ENWEWWW
+control	arbitration_winner	RRM T=(0,0)	ENWEEWE	ENWEEWE
+control	arbitration_winner	RMR T=(3,2)	NSWSWWW	NSWSWWW
+control	arbitration_winner	RMR T=(0,2)	NSNSESS	NSNSESS
+control	arbitration_winner	RMR T=(3,0)	NNWSWWW	NNWSWWW
+control	arbitration_winner	RMR T=(0,0)	NNNSESN	NNNSESN
+control	arbitration_winner	RMM T=(3,2)	ESWSWSS	ESWSWSS
+control	arbitration_winner	RMM T=(0,2)	ESWSESS	ESWSESS
+control	arbitration_winner	RMM T=(3,0)	ENWEWWW	ENWEWWW
+control	arbitration_winner	RMM T=(0,0)	ENWEEWE	ENWEEWE
+control	arbitration_winner	MRR T=(3,2)	NSWSWWW	NSWSWWW
+control	arbitration_winner	MRR T=(0,2)	NSNSESS	NSNSESS
+control	arbitration_winner	MRR T=(3,0)	NNWSWWW	NNWSWWW
+control	arbitration_winner	MRR T=(0,0)	NNNSESN	NNNSESN
+control	arbitration_winner	MRM T=(3,2)	ESWSWSS	ESWSWSS
+control	arbitration_winner	MRM T=(0,2)	ESWSESS	ESWSESS
+control	arbitration_winner	MRM T=(3,0)	ENWEWWW	ENWEWWW
+control	arbitration_winner	MRM T=(0,0)	ENWEEWE	ENWEEWE
+control	arbitration_winner	MMR T=(3,2)	NSWSWWW	NSWSWWW
+control	arbitration_winner	MMR T=(0,2)	NSNSESS	NSNSESS
+control	arbitration_winner	MMR T=(3,0)	NNWSWWW	NNWSWWW
+control	arbitration_winner	MMR T=(0,0)	NNNSESN	NNNSESN
+control	arbitration_winner	MMM T=(3,2)	ESWSWSS	ESWSWSS
+control	arbitration_winner	MMM T=(0,2)	ESWSESS	ESWSESS
+control	arbitration_winner	MMM T=(3,0)	ENWEWWW	ENWEWWW
+control	arbitration_winner	MMM T=(0,0)	ENWEEWE	ENWEEWE
+hash	RRR	fe837ed0174e3d77	5295b479df1ba700
+hash	RRM	75f24bbbe015bd6d	5cb397237fdca964
+hash	RMR	9ec68355af39350d	ef7d955c19c4f483
+hash	RMM	2e18ad9fdd1653dc	23f89636798ecc9e
+hash	MRR	a93f7de835ba3c74	5d8414439cf65c0d
+hash	MRM	07c4dac4fc9308c5	de33da0c95551788
+hash	MMR	1c0e66adc15882a5	62255350f7d9fccc
+hash	MMM	1864c296f066bdd4	51301b1922e27faf
+control	hash_distinct	tick 0	8	8
+control	hash_distinct	tick 512	8	8

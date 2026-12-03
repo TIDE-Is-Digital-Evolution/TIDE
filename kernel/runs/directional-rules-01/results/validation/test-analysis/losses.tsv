@@ -1,0 +1,9 @@
+cell	loss_starts	confirmed	renewed	not_renewed
+RRR	0	0	0	0
+RRM	15	15	0	15
+RMR	0	0	0	0
+RMM	8	8	0	8
+MRR	1	1	0	1
+MRM	3	3	0	3
+MMR	1	1	0	1
+MMM	11	11	0	11
