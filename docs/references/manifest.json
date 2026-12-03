@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "verified_at": "2026-11-26T01:01:45.237466+00:00",
+  "verified_at": "2026-12-03T00:30:00+00:00",
   "papers": [
     {
       "path": "pdf/ray-1991-synthesis-of-life.pdf",
@@ -1371,6 +1371,104 @@
       "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
       "version": "Published article, PLoS Computational Biology 12(4):e1004902 (2016); publisher PDF, CC BY",
       "year": "2016"
+    },
+    {
+      "authors": "Michael Bevers and Curtis H. Flather",
+      "bytes": 392687,
+      "pages": 16,
+      "path": "pdf/bevers-flather-1999-habitat-fragmentation-coupled-map-lattices.pdf",
+      "reading_depth": "Abstract and the patch-shape experiment (PDF p. 5) read; fragmentation experiments screened",
+      "retrieved_on": "2026-12-03",
+      "sha256": "5b3f640facf00a2ab5bc06d4a63d31dcf4a3e1822b3de6aa84b1826a83eb476c",
+      "source_url": "https://research.fs.usda.gov/download/treesearch/23813.pdf",
+      "title": "Numerically Exploring Habitat Fragmentation Effects on Populations Using Cell-Based Coupled Map Lattices",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "Published article, Theoretical Population Biology 55(1):61-76 (1999), DOI 10.1006/tpbi.1998.1392; publisher PDF hosted by USDA Forest Service Treesearch",
+      "year": "1999"
+    },
+    {
+      "authors": "Lionel Roques and François Hamel",
+      "bytes": 629295,
+      "pages": 28,
+      "path": "pdf/roques-hamel-2007-optimal-habitat-configurations.pdf",
+      "reading_depth": "Abstract, introduction, model and the periodic-case results (PDF pp. 1-4, 9) read; proofs not read",
+      "retrieved_on": "2026-12-03",
+      "sha256": "1b0cb6d6c28d0c6a1bb6a33fb42f3b8f669a8ddeced6cf8915f23c18468d3470",
+      "source_url": "https://www.i2m.univ-amu.fr/perso/francois.hamel/rh.pdf",
+      "title": "Mathematical analysis of the optimal habitat configurations for species persistence",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "Author-hosted manuscript (rh.dvi, created 23 May 2007; HAL hal-00149538); published article Mathematical Biosciences 210(1):34-59 (2007), DOI 10.1016/j.mbs.2007.05.007",
+      "year": "2007"
+    },
+    {
+      "authors": "Frithjof Lutscher, Elizaveta Pachepsky and Mark A. Lewis",
+      "bytes": 577279,
+      "pages": 24,
+      "path": "pdf/lutscher-pachepsky-lewis-2005-dispersal-stream-populations.pdf",
+      "reading_depth": "Abstract, introduction and critical-domain-size results (PDF pp. 1-3, 5-6, 10) read; spread-speed analysis screened",
+      "retrieved_on": "2026-12-03",
+      "sha256": "1494f46978e5f4972fcafacfdf5e0b9e84d9e5cf1481f22ebd3f9b906458123e",
+      "source_url": "https://ualberta.scholaris.ca/bitstreams/180be11c-7f4d-4c8d-b8c1-2b8530ab3125/download",
+      "title": "The Effect of Dispersal Patterns on Stream Populations",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "Published article, SIAM Review 47(4):749-772 (2005), DOI 10.1137/050636152; publisher PDF deposited in the University of Alberta repository",
+      "year": "2005"
+    },
+    {
+      "authors": "Sergio Caracciolo, Andrea Gambassi, Massimiliano Gubinelli and Andrea Pelissetto",
+      "bytes": 486443,
+      "pages": 38,
+      "path": "pdf/caracciolo-et-al-2001-driven-lattice-gas-finite-size-v1.pdf",
+      "reading_depth": "Abstract, introduction and the anisotropic finite-size-scaling setup (PDF pp. 1-2, 7, 11) read",
+      "retrieved_on": "2026-12-03",
+      "sha256": "4410ef7ea2c4d5b05dec9f19b054497ec1b64e13a5597745838fbe017adfdcad",
+      "source_url": "https://arxiv.org/pdf/cond-mat/0106221v1",
+      "title": "Finite-Size Critical Behavior of the Driven Lattice Gas",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "arXiv:cond-mat/0106221v1, 12 June 2001; preprint; a later version appeared as Finite-size scaling in the driven lattice gas, Journal of Statistical Physics 115:281-322 (2004)",
+      "year": "2001"
+    },
+    {
+      "authors": "Erez Lieberman, Christoph Hauert and Martin A. Nowak",
+      "bytes": 824299,
+      "pages": 43,
+      "path": "pdf/lieberman-hauert-nowak-2005-evolutionary-dynamics-graphs-manuscript.pdf",
+      "reading_depth": "Main text on lattices, isothermal and circulation theorems and directed-cycle games (PDF pp. 3, 5-6) read; supplementary proofs screened",
+      "retrieved_on": "2026-12-03",
+      "sha256": "6fb56318b46d775109baaf9501d4f36927c6cacc323a9d1c621abbcad80820d9",
+      "source_url": "https://legacy-www.math.harvard.edu/archive/153_fall_04/Additional_reading_material/evolutionary%20graph%20theory.pdf",
+      "title": "Evolutionary Dynamics on Graphs",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "Author manuscript with supplementary sections, 43 PDF pages, hosted in a Harvard course archive (PDF created 12 November 2004); published article Nature 433:312-316 (2005), DOI 10.1038/nature03204",
+      "year": "2005"
+    },
+    {
+      "authors": "Chris Adami and C. Titus Brown",
+      "bytes": 187491,
+      "pages": 5,
+      "path": "pdf/adami-brown-1994-avida-evolutionary-learning-v1.pdf",
+      "reading_depth": "Full text read for world geometry and lattice sizes",
+      "retrieved_on": "2026-12-03",
+      "sha256": "e90d3216ff6d18346731675d4176da70f460c15eaad7c6a2e10d5ac00db15343",
+      "source_url": "https://arxiv.org/pdf/adap-org/9405003v1",
+      "title": "Evolutionary Learning in the 2D Artificial Life System \"Avida\"",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "arXiv:adap-org/9405003v1, 16 May 1994; preprint of Artificial Life IV, MIT Press, p. 377 onward",
+      "year": "1994"
+    },
+    {
+      "authors": "J. Theodore Cox and Richard Durrett",
+      "bytes": 295690,
+      "pages": 30,
+      "path": "pdf/cox-durrett-2002-stepping-stone-torus.pdf",
+      "reading_depth": "Abstract and introduction read for the torus geometry; theorems screened",
+      "retrieved_on": "2026-12-03",
+      "sha256": "6465f0f8e31f4f99c310b3bd7b29f75db9dd237a90377197231e659ab5f35e07",
+      "source_url": "https://sites.math.duke.edu/~rtd/SS/AAP091.pdf",
+      "title": "The Stepping Stone Model: New Formulas Expose Old Myths",
+      "validation": "Complete PDF signature and %%EOF trailer; Poppler page count and opening text checked",
+      "version": "Published article, Annals of Applied Probability 12(4):1348-1377 (2002); author-hosted copy",
+      "year": "2002"
     }
   ]
 }

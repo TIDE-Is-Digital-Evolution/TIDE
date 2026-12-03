@@ -215,7 +215,7 @@ Notes on the table:
 - **Renewal.** F1 had too little resolution to place any strip between references, as the brief expected. The loss check again found no renewal after a global loss.
 - **Orientation.** Only one transposed shape was run, on half the seeds. The two other wide strips have no tall counterpart. Which kernel asymmetry matters is untested.
 - **Scope.** One cell, one founder, one substitution rate and N up to 4,096. The six-byte genome caps complexity, so nothing here bears on open-ended growth.
-- **Literature.** As agreed (brief decision 10), no search on habitat shape at a fixed area was made before freezing. That gap matters more now that shape had an effect. A search would be a useful step before designing the next test. Geometry-01, above, is the only shape comparison found in this repository.
+- **Literature.** As agreed (brief decision 10), no search on habitat shape at a fixed area was made before freezing. That gap matters more now that shape had an effect. Geometry-01, above, is the only shape comparison found in this repository. A [search made after this report](../../../docs/research/habitat-shape-prior-work.md) found no study that varies lattice aspect ratio at a fixed number of sites. The ecological shape effects it found act through edges or a downstream end, which a torus lacks. The closest analogues are anisotropic finite-size scaling and orientation effects on directed graphs.
 
 **What this means for stage 3.** The brief requires the account to be revised or narrowed before any further stage 3 run. Options for discussion (none agreed):
 1. **Narrow it.** N predicts persistence among squares only.
