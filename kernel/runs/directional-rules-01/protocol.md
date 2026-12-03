@@ -171,7 +171,7 @@ The in-study orientation contrast is Δ = Y(RRR) − Y(MMM) = M_B + M_P + M_A + 
 
 Validation runs before any study seed in a new cell and records `results/validation/checks.tsv`.
 
-1. **Frozen sources.** Every file in the `revision.sha256` of lattice-size-01, fetch-renewal-01 and strip-lattice-01 has its recorded digest. These include `kernel/src/vm.cpp` and `vm.hpp`.
+1. **Frozen sources.** Every file in the `revision.sha256` of lattice-size-01, fetch-renewal-01 and strip-lattice-01 has its recorded digest. These include `kernel/src/vm.cpp` and `vm.hpp`. One exception is allowed: a source study's brief may later have gained a header sentence recording its results. Such a brief must have the recorded digest at the commit that froze its study, and its only change since must be in its "**Agreed" line.
 2. **Rule controls.** Fixed programs, substitution off, on 7 × 5 tori (W ≠ H), in all eight cells. Expected values are written from the brief's tables, not computed by the rule under test.
    - **Bearing.** `S>S>S>S>SDS` selects at birth, after one to four turns and after a restart by `D`: E, S, W, N, E, E under R and N, W, S, E, N, N under M. `J` and `>J` jump east and south under R, north and west under M. A parent that turned once (`>RCLD`) places its child east under placement R and north under M; afterwards parent and child face φ_B(E).
    - **Placement.** For each v1 bearing, each placement rule and each of the 16 sets of blocked neighbors, `R` reserves the first free site of the order (N, E, S, W for an east-facing CPU under R; E, N, W, S under M), or nothing.
@@ -214,6 +214,7 @@ These were settled in implementation, before freezing:
 - **Attribution ties.** "Mainly X" and "Carried by X" need a single rule that is Principal on every endpoint of the group. If two or more rules are, the label is Shared.
 - **Bootstrap with undefined values.** "Each seed carrying its eight cells" is implemented by drawing seed indices. A cell mean uses only the drawn seeds where the endpoint is defined.
 - **Within-block classes.** They use the full Δ_ref and δ, as strip-lattice-01's block classes used the full margins.
+- **Source briefs.** After strip-lattice-01 ran, commit df6cd0b added a sentence linking its results to the header of `docs/research/strip-lattice-rq.md`, a file that study froze. No code or rule changed. Check 1 therefore verifies the frozen brief from history and confines the later change to the header line.
 - **Validation additions.**
   - **Observer controls.** The patched observers reproduce the source studies' committed controls and fixtures.
   - **Validation-length RRR.** The four RRR validation worlds are checked against strip-lattice-01's committed 96 × 24 validation worlds.

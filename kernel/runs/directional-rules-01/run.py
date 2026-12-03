@@ -24,6 +24,7 @@ checks.tsv has no failure.
 """
 import argparse
 import csv
+import difflib
 import gzip
 import hashlib
 import os
@@ -287,9 +288,22 @@ def validate(args):
 
     log(progress, "validation start")
     # 1. Frozen sources: the reference VM and both observers match the three source studies' digests.
+    # A source study's brief may later gain a header sentence recording its results: such a brief must
+    # have the frozen digest at its study's freeze commit and differ since only in the "**Agreed" line.
     for source in SOURCES:
+        frozen_at = git("log", "-1", "--format=%H", "--", str((source / "revision.sha256").relative_to(ROOT))).stdout.strip()
         for n, v in read_digests(source / "revision.sha256").items():
-            check("frozen_source", n, v, hashlib.sha256((ROOT / n).read_bytes()).hexdigest())
+            current = hashlib.sha256((ROOT / n).read_bytes()).hexdigest()
+            if current == v or not n.startswith("docs/research/"):
+                check("frozen_source", n, v, current)
+                continue
+            old = git("show", f"{frozen_at}:{n}").stdout
+            check("frozen_source_brief_at_freeze", f"{n} at {frozen_at[:7]}", v, hashlib.sha256(old.encode()).hexdigest())
+            changed = [line for line in difflib.unified_diff(old.splitlines(), (ROOT / n).read_text().splitlines(),
+                                                              lineterm="", n=0)
+                       if line[:1] in "+-" and not line.startswith(("+++", "---"))]
+            check("frozen_source_brief_header_only", n, "yes",
+                  "yes" if changed and all(line[1:].startswith("**Agreed") for line in changed) else "no")
     build()
 
     # 3. Rule controls on the patched VM; the all-reference hash equals the reference VM's.
@@ -381,7 +395,7 @@ def validate(args):
                     raw = (old / f"{t}.tsv.gz").read_bytes() == (new / sub / f"{t}.tsv.gz").read_bytes()
                     check("v1_archive_bytes_identical", f"{label} {sub}/{t}", "identical", "identical" if raw else "different")
         for sub, key in (("population", "hash_end"), ("renewal", "hash_stop")):
-            check("v1_hash", f"{label} {sub}", log_fields(old_pop if sub == "population" else old_ren)[key],
+            check("v1_hash", f"{label} {sub}", log_fields((old_pop if sub == "population" else old_ren) / "log.txt")[key],
                   log_fields(new / sub / "log.txt")[key])
 
     reproduce("L24-29941", directory / "regression-RRR-L24-29941",
