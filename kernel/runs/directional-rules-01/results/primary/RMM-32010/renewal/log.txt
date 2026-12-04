@@ -1,0 +1,8 @@
+command	study --size 96 24 --grid 256 4096 12288 16384 --seed 32010 --frames RMM
+revision	31ba269199da62a644ec5fa5db996ccab5a79656
+exit	0
+hash_stop	1f4210ab6c6468b1
+seconds	184.0
+max_rss_kb	931024
+stderr	
+census_matches_population	1
