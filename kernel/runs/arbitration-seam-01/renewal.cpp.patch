@@ -1,0 +1,37 @@
+--- study.cpp
++++ study.cpp
+@@ -75,6 +75,7 @@
+     long max_ticks = 1L << 22;
+     bool reverse = false;
+     std::string frames = "RRR";
++    std::string arbitration = "key"; // arbitration-seam-01: key or rank
+ };
+ // directional-rules-01: the frames of the bearing, placement and arbitration rules, R or M each.
+ void set_frames(Config& c, const std::string& f) {
+@@ -82,12 +83,18 @@
+     auto pick = [&](size_t k) { return f[k] == 'M' ? Frame::mirrored : Frame::reference; };
+     c.bearing_frame = pick(0); c.placement_frame = pick(1); c.arbitration_frame = pick(2);
+ }
++// arbitration-seam-01: the arbitration form, the v1 coordinate key or the rank form.
++void set_arbitration(Config& c, const std::string& a) {
++    require(a == "key" || a == "rank", "--arbitration takes key or rank");
++    c.arbitration = a == "rank" ? Arbitration::direction_rank : Arbitration::coordinate_priority;
++}
+ World initial(const Settings& s) {
+     Config c;
+     c.width = s.width; c.height = s.height; c.boundary = Boundary::torus;
+     c.placement = Placement::first_free; c.max_age = 80; c.mutation_ppm = 20000;
+     c.access = {true, true}; c.reclamation = Reclamation::retain; c.seed = static_cast<Tick>(s.seed);
+     set_frames(c, s.frames);
++    set_arbitration(c, s.arbitration);
+     World w(c);
+     w.seed_site(w.index(s.width / 4, s.height / 2), "R..CLD");
+     return w;
+@@ -773,6 +780,7 @@
+             else if (a == "--min-ticks") s.min_ticks = std::stol(next());
+             else if (a == "--reverse") s.reverse = true;
+             else if (a == "--frames") s.frames = next();
++            else if (a == "--arbitration") s.arbitration = next();
+             else if (a == "--out") s.out = next();
+             else throw std::invalid_argument("unknown argument " + a);
+         }

@@ -115,7 +115,7 @@ These are *assessments* unless marked.
   2. Separate the key's directional priority from its seam with study-local forks, before or instead of a kernel variable.
   3. Revise or narrow the composition account with arbitration and fetch direction in view, and state a new stage 3 prediction.
 
-  On 2026-12-07 the user chose step 2. Its [brief](../../../docs/research/arbitration-seam-rq.md) is proposed and not yet agreed.
+  On 2026-12-07 the user chose step 2. Its [brief](../../../docs/research/arbitration-seam-rq.md) was agreed on 2026-12-07, and its runs are recorded in [arbitration-seam-01](../arbitration-seam-01/README.md).
 
 ## Validation
 

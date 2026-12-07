@@ -1,6 +1,6 @@
 # Does the arbitration key act through its order or its seam?
 
-**Proposed 2026-12-07; not agreed.** The [directional-rules-01 report](../../kernel/runs/directional-rules-01/README.md#interpretation-and-limits) listed three possible next steps. The user chose the second: separate the arbitration key's directional order from its seam with study-local forks, before any kernel variable. This brief sets out how. Every choice under [decisions](#decisions) is a recommendation awaiting agreement. Reference values are *derived* from the committed tables of lattice-size-01, strip-lattice-01 and directional-rules-01 unless marked otherwise.
+**Agreed 2026-12-07.** Its runs are recorded in [arbitration-seam-01](../../kernel/runs/arbitration-seam-01/README.md). The [directional-rules-01 report](../../kernel/runs/directional-rules-01/README.md#interpretation-and-limits) listed three possible next steps. The user chose the second: separate the arbitration key's directional order from its seam with study-local forks, before any kernel variable. This brief sets out how. Every choice under [decisions](#decisions) was agreed as recommended. Reference values are *derived* from the committed tables of lattice-size-01, strip-lattice-01 and directional-rules-01 unless marked otherwise.
 
 **Question.** In directional-rules-01, mirroring v1's arbitration key removed `RCCCJD` from the 96 × 24 strip. On a torus the key does two things:
 - **Order.** Away from the wrap, it ranks contested claims by the direction they place in.
@@ -61,12 +61,12 @@ The other kernel rules act the same at every site of a torus. Under an arbitrati
 
 ## Fork rule
 
-**Rank form** (proposed transition). A contested site goes to the claim whose direction, from claimant to site, comes first in the order φ_A(E), φ_A(N), φ_A(S), φ_A(W). That is E, N, S, W under the reference arbitration frame and N, E, W, S under the mirrored one. Losers wait for the next tick, as in v1. Uncontested claims are unaffected.
+**Rank form** (agreed transition). A contested site goes to the claim whose direction, from claimant to site, comes first in the order φ_A(E), φ_A(N), φ_A(S), φ_A(W). That is E, N, S, W under the reference arbitration frame and N, E, W, S under the mirrored one. Losers wait for the next tick, as in v1. Uncontested claims are unaffected.
 
 - **No ties.** When W and H are at least 3, the claims on one site come from different sides of it, so the order never ties (*derived*). Under the rank form, a torus with W or H below 3 is refused when the world is built.
 - **Equal to v1 in the interior.** There the rank form awards every contest as the v1 key does. On 96 × 24 the two can differ only at the 236 seam sites, and only when a site's claims include a pair whose order the seam reverses (*derived*).
 - **With the frames.** The rank form is added to directional-rules-01's fork. The bearing and placement frames are unchanged, and the arbitration frame now selects the order. Under the coordinate form, the fork is directional-rules-01's, byte for byte.
-- **Configuration and hash.** v1 already names its arbitration setting, `coordinate_priority`, and writes it into the state hash (*code inspection* of `vm.hpp` and `vm.cpp`). The rank form would be a second value of that setting. The hash then changes under the rank form, and v1 and directional-rules-01 hashes are unchanged.
+- **Configuration and hash.** v1 already names its arbitration setting, `coordinate_priority`, and writes it into the state hash (*code inspection* of `vm.hpp` and `vm.cpp`). The rank form is a second value of that setting. The hash then changes under the rank form, and v1 and directional-rules-01 hashes are unchanged.
 
 **Acceptance criteria** (AGENTS.md):
 - **Instruction semantics.** Unchanged. Only which claim wins a contested site changes.
@@ -115,7 +115,7 @@ RRR-rank and MMM-rank differ only in which side of the lattice the rules' axes r
 
 **Measurement.** As in directional-rules-01. The frozen observers of lattice-size-01 and fetch-renewal-01 are compiled against the fork, with only an arbitration-form option added to their parsing. Windows, filters, grid, census, ledger, sampling and renewal scoring are unchanged.
 
-**Code.** A directory `kernel/runs/arbitration-seam-01` would hold:
+**Code.** The directory `kernel/runs/arbitration-seam-01` holds:
 - a patch applied after directional-rules-01's frozen VM patches, to build-directory copies of `vm.hpp` and `vm.cpp`;
 - observer patches limited to the new option;
 - a driver, the analysis, rule controls and the identity harnesses.
@@ -286,9 +286,9 @@ These are *assessments* for planning. None is a decision.
 
 ## Decisions
 
-Each row is a recommendation awaiting agreement.
+All ten were agreed as recommended on 2026-12-07.
 
-| # | Decision | Recommended |
+| # | Decision | Agreed |
 | --- | --- | --- |
 | 1 | Gate status | A diagnostic under the stage 3 gate, like directional-rules-01. It tests no prediction of the composition account. No stage 3 prediction test runs until a revision is agreed. |
 | 2 | Manipulation | Replace the v1 key with the rank form, which keeps the order and removes the seam. Alternatives: an isotropic arbitration, a bounded lattice or a seam that moves each tick. |

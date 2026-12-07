@@ -1,0 +1,40 @@
+--- vm.cpp
++++ vm.cpp
+@@ -42,6 +42,9 @@
+ World::World(Config config) : cfg_(config) {
+     if (cfg_.width < 1 || cfg_.height < 1 || cfg_.width > 128 || cfg_.height > 128 ||
+         cfg_.mutation_ppm > 1000000) throw std::invalid_argument("invalid world configuration");
++    // arbitration-seam-01: on a torus narrower than 3 a site's claims can come from the same side.
++    if (cfg_.arbitration == Arbitration::direction_rank && cfg_.boundary == Boundary::torus &&
++        (cfg_.width < 3 || cfg_.height < 3)) throw std::invalid_argument("direction rank needs a torus of at least 3 x 3");
+     sites_.resize(cfg_.width * cfg_.height);
+     access_.assign(size(), cfg_.access);
+ }
+@@ -114,8 +117,16 @@
+     std::vector<int> winners(size(), -1);
+     std::vector<Event> log;
+     if (events) log.resize(size());
+-    // Smallest (x, y) in the reference frame, smallest (y, x) in the mirrored frame.
+-    auto priority = [&](int site) {
++    // Coordinate key: smallest (x, y) in the reference frame, smallest (y, x) in the mirrored frame.
++    // Rank form (arbitration-seam-01): the claim whose direction from claimant to site comes first in
++    // E, N, S, W, mapped through the arbitration frame.
++    auto priority = [&](int site, int dest) {
++        if (cfg_.arbitration == Arbitration::direction_rank) {
++            constexpr int rank[4]{1, 0, 2, 3}; // N, E, S, W
++            for (int d = 0; d < 4; ++d)
++                if (neighbor(site, d) == dest) return rank[frame(cfg_.arbitration_frame, d)];
++            throw std::logic_error("claim on a site that is not a neighbor");
++        }
+         return cfg_.arbitration_frame == Frame::mirrored ? site
+                                                          : (site % cfg_.width) * cfg_.height + site / cfg_.width;
+     };
+@@ -159,7 +170,7 @@
+             e.effect = Effect::busy;
+             const int dest = placement(id, cpu.bearing);
+             e.target = dest;
+-            if (dest >= 0 && (winners[dest] < 0 || priority(id) < priority(winners[dest])))
++            if (dest >= 0 && (winners[dest] < 0 || priority(id, dest) < priority(winners[dest], dest)))
+                 winners[dest] = id;
+             break;
+         }
