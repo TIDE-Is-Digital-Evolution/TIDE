@@ -115,6 +115,8 @@ These are *assessments* unless marked.
   2. Separate the key's directional priority from its seam with study-local forks, before or instead of a kernel variable.
   3. Revise or narrow the composition account with arbitration and fetch direction in view, and state a new stage 3 prediction.
 
+  On 2026-12-07 the user chose step 2. Its [brief](../../../docs/research/arbitration-seam-rq.md) is proposed and not yet agreed.
+
 ## Validation
 
 All 734 checks passed at revision `88ae5c3`, 67 of them recording information only, before any study seed ran in a new cell (*executed run*; [checks](results/validation/checks.tsv)).
