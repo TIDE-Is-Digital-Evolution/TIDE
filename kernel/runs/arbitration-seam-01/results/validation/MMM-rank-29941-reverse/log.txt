@@ -1,0 +1,5 @@
+command	study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MMM --arbitration rank --reverse
+exit	0
+hash_stop	160b04dd8b398b5a
+seconds	402.2
+stderr	

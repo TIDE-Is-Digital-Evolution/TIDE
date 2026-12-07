@@ -1,0 +1,1876 @@
+check	item	expected	observed	status
+frozen_source	lattice-size-01: kernel/runs/lattice-size-01/Makefile	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	pass
+frozen_source	lattice-size-01: kernel/runs/lattice-size-01/analyze.py	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	pass
+frozen_source	lattice-size-01: kernel/runs/lattice-size-01/protocol.md	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	pass
+frozen_source	lattice-size-01: kernel/runs/lattice-size-01/run.py	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	pass
+frozen_source	lattice-size-01: kernel/runs/lattice-size-01/study.cpp	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	pass
+frozen_source	lattice-size-01: kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	lattice-size-01: kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	lattice-size-01: docs/research/lattice-size-rq.md	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	pass
+frozen_source	fetch-renewal-01: kernel/runs/fetch-renewal-01/Makefile	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	pass
+frozen_source	fetch-renewal-01: kernel/runs/fetch-renewal-01/analyze.py	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	pass
+frozen_source	fetch-renewal-01: kernel/runs/fetch-renewal-01/protocol.md	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	pass
+frozen_source	fetch-renewal-01: kernel/runs/fetch-renewal-01/run.py	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	pass
+frozen_source	fetch-renewal-01: kernel/runs/fetch-renewal-01/study.cpp	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	pass
+frozen_source	fetch-renewal-01: kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	fetch-renewal-01: kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	fetch-renewal-01: docs/research/fetch-renewal-rq.md	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	pass
+frozen_source	strip-lattice-01: kernel/runs/strip-lattice-01/Makefile	eafc13c89f656311dec2a07684a8ea7df8985ed9203efb62e6cbbdf2fc1156bc	eafc13c89f656311dec2a07684a8ea7df8985ed9203efb62e6cbbdf2fc1156bc	pass
+frozen_source	strip-lattice-01: kernel/runs/strip-lattice-01/analyze.py	46e723f90aee909bb9259e52df85533933d90fcd5d01693948cf92550bf5a190	46e723f90aee909bb9259e52df85533933d90fcd5d01693948cf92550bf5a190	pass
+frozen_source	strip-lattice-01: kernel/runs/strip-lattice-01/fixtures.cpp	8557120336f8ee10b0d490afbd8ce29d9fa9579a3a960893c820a3f70d2e7755	8557120336f8ee10b0d490afbd8ce29d9fa9579a3a960893c820a3f70d2e7755	pass
+frozen_source	strip-lattice-01: kernel/runs/strip-lattice-01/protocol.md	fd3b1465c909bb96fc9837ba280af3c2e88bfd4b21217263dccc300caa0a661f	fd3b1465c909bb96fc9837ba280af3c2e88bfd4b21217263dccc300caa0a661f	pass
+frozen_source	strip-lattice-01: kernel/runs/strip-lattice-01/run.py	a18be7c4cc91c11f483aa7787b47496a22f1098565d810f4e2148299170369f0	a18be7c4cc91c11f483aa7787b47496a22f1098565d810f4e2148299170369f0	pass
+frozen_source_brief_at_freeze	docs/research/strip-lattice-rq.md at 6ac354f	439906072d07188e3601b39da9a72bad4a212f83ac2589cfc3684e2b07dfeb1c	439906072d07188e3601b39da9a72bad4a212f83ac2589cfc3684e2b07dfeb1c	pass
+frozen_source_brief_header_only	docs/research/strip-lattice-rq.md	yes	yes	pass
+frozen_source	strip-lattice-01: kernel/runs/lattice-size-01/Makefile	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	pass
+frozen_source	strip-lattice-01: kernel/runs/lattice-size-01/analyze.py	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	pass
+frozen_source	strip-lattice-01: kernel/runs/lattice-size-01/protocol.md	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	pass
+frozen_source	strip-lattice-01: kernel/runs/lattice-size-01/run.py	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	pass
+frozen_source	strip-lattice-01: kernel/runs/lattice-size-01/study.cpp	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	pass
+frozen_source	strip-lattice-01: kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	strip-lattice-01: kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	strip-lattice-01: docs/research/lattice-size-rq.md	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	pass
+frozen_source	strip-lattice-01: kernel/runs/fetch-renewal-01/Makefile	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	pass
+frozen_source	strip-lattice-01: kernel/runs/fetch-renewal-01/analyze.py	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	pass
+frozen_source	strip-lattice-01: kernel/runs/fetch-renewal-01/protocol.md	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	pass
+frozen_source	strip-lattice-01: kernel/runs/fetch-renewal-01/run.py	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	pass
+frozen_source	strip-lattice-01: kernel/runs/fetch-renewal-01/study.cpp	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	pass
+frozen_source	strip-lattice-01: docs/research/fetch-renewal-rq.md	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/Makefile	ad9c23f216cee8fae7cc3a5bfc3384de11022712f1a16ff59e946a5cfc3d335f	ad9c23f216cee8fae7cc3a5bfc3384de11022712f1a16ff59e946a5cfc3d335f	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/analyze.py	bb7cdd63adbe7f956deccbfe50175df63575eba4b6f2c6b879746813b487056b	bb7cdd63adbe7f956deccbfe50175df63575eba4b6f2c6b879746813b487056b	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/controls.cpp	9ec42de0f064055919b93d349d092d36ed699ed7eddb87626b93c84e6d0b598d	9ec42de0f064055919b93d349d092d36ed699ed7eddb87626b93c84e6d0b598d	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/population.cpp.patch	820e101be9983611821bf7e3425799d1eacbfae56b4c78a7e2589a99f92ba4fa	820e101be9983611821bf7e3425799d1eacbfae56b4c78a7e2589a99f92ba4fa	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/protocol.md	b8ff6eaf54d9a916802a70c89e2d76fb9cc0089c97565acde2f88cc463c9eab8	b8ff6eaf54d9a916802a70c89e2d76fb9cc0089c97565acde2f88cc463c9eab8	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/renewal.cpp.patch	68654578f5b17a3cdb1efcb169938b375fcb9d2c8418e56157d37a6026927043	68654578f5b17a3cdb1efcb169938b375fcb9d2c8418e56157d37a6026927043	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/run.py	b82675fcb18fb93227898dafc526405852bdb92347223c1c7766f3651d92e464	b82675fcb18fb93227898dafc526405852bdb92347223c1c7766f3651d92e464	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/vm.cpp.patch	3bccf1cfc6d50c6754226ba493e5621ad3ad316b8e5ab314ba38eebf5207b434	3bccf1cfc6d50c6754226ba493e5621ad3ad316b8e5ab314ba38eebf5207b434	pass
+frozen_source	directional-rules-01: kernel/runs/directional-rules-01/vm.hpp.patch	d50255a03760d1f9579a1485ea92297086f88fb3fe5ed1dc1ddc396b47d425ca	d50255a03760d1f9579a1485ea92297086f88fb3fe5ed1dc1ddc396b47d425ca	pass
+frozen_source	directional-rules-01: docs/research/directional-rules-rq.md	54cf55d5e0aa2780955f6a45f5e814524af3c54c6568c0054f93d5911c742fbd	54cf55d5e0aa2780955f6a45f5e814524af3c54c6568c0054f93d5911c742fbd	pass
+frozen_source	directional-rules-01: kernel/runs/lattice-size-01/Makefile	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	3d04ba375bee5cba0130eae6a959a875e1df8feabf5cc972a5390beb3ec46af4	pass
+frozen_source	directional-rules-01: kernel/runs/lattice-size-01/analyze.py	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	0fdefb15e3dcb317959f57b2a0a0ff2abe846422e06ecbdd0ae3a916778737d9	pass
+frozen_source	directional-rules-01: kernel/runs/lattice-size-01/protocol.md	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	b0ad806285c11365884a9f34d6a1ed04bdcee905213e651ddb908b5de1161867	pass
+frozen_source	directional-rules-01: kernel/runs/lattice-size-01/run.py	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	c5d85a596b4a82368800957fc9d0365233668061ee7bf0fc4456d582a879bf58	pass
+frozen_source	directional-rules-01: kernel/runs/lattice-size-01/study.cpp	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	37acc85a07e97830016781983ffae8f3eea69826a3183f1d7ad04b8389c85abd	pass
+frozen_source	directional-rules-01: kernel/src/vm.cpp	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147	pass
+frozen_source	directional-rules-01: kernel/src/vm.hpp	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c	pass
+frozen_source	directional-rules-01: docs/research/lattice-size-rq.md	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	f127a3f1bf1b3e4051127a28a5ef13fd8e9c5aa38be1062c6dc74651a760344a	pass
+frozen_source	directional-rules-01: kernel/runs/fetch-renewal-01/Makefile	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db	pass
+frozen_source	directional-rules-01: kernel/runs/fetch-renewal-01/analyze.py	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4	pass
+frozen_source	directional-rules-01: kernel/runs/fetch-renewal-01/protocol.md	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2	pass
+frozen_source	directional-rules-01: kernel/runs/fetch-renewal-01/run.py	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5	pass
+frozen_source	directional-rules-01: kernel/runs/fetch-renewal-01/study.cpp	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc	pass
+frozen_source	directional-rules-01: docs/research/fetch-renewal-rq.md	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a	pass
+frozen_source	directional-rules-01: kernel/runs/strip-lattice-01/Makefile	eafc13c89f656311dec2a07684a8ea7df8985ed9203efb62e6cbbdf2fc1156bc	eafc13c89f656311dec2a07684a8ea7df8985ed9203efb62e6cbbdf2fc1156bc	pass
+frozen_source	directional-rules-01: kernel/runs/strip-lattice-01/analyze.py	46e723f90aee909bb9259e52df85533933d90fcd5d01693948cf92550bf5a190	46e723f90aee909bb9259e52df85533933d90fcd5d01693948cf92550bf5a190	pass
+frozen_source	directional-rules-01: kernel/runs/strip-lattice-01/fixtures.cpp	8557120336f8ee10b0d490afbd8ce29d9fa9579a3a960893c820a3f70d2e7755	8557120336f8ee10b0d490afbd8ce29d9fa9579a3a960893c820a3f70d2e7755	pass
+frozen_source	directional-rules-01: kernel/runs/strip-lattice-01/protocol.md	fd3b1465c909bb96fc9837ba280af3c2e88bfd4b21217263dccc300caa0a661f	fd3b1465c909bb96fc9837ba280af3c2e88bfd4b21217263dccc300caa0a661f	pass
+frozen_source	directional-rules-01: kernel/runs/strip-lattice-01/run.py	a18be7c4cc91c11f483aa7787b47496a22f1098565d810f4e2148299170369f0	a18be7c4cc91c11f483aa7787b47496a22f1098565d810f4e2148299170369f0	pass
+frozen_source	directional-rules-01: docs/research/strip-lattice-rq.md	112c4435a6e5315ad1b531f9368a539a7af37fb7b07b118a41a09cdf622196e1	112c4435a6e5315ad1b531f9368a539a7af37fb7b07b118a41a09cdf622196e1	pass
+controls_exit	controls	0	0	pass
+rule_arbitration_winner	RRR key T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR key T=(3,2)	ENSW	ENSW	pass
+rule_arbitration_winner	RRR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(3,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(3,2)	same	same	pass
+rule_arbitration_winner	RRR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN	pass
+rule_arbitration_order	RRR key T=(0,2)	NSWE	NSWE	pass
+rule_arbitration_winner	RRR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(0,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(0,2)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW	pass
+rule_arbitration_order	RRR key T=(6,2)	WENS	WENS	pass
+rule_arbitration_winner	RRR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(6,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(6,2)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(3,0)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	RRR key T=(3,0)	ESNW	ESNW	pass
+rule_arbitration_winner	RRR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(3,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(3,0)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(3,4)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	RRR key T=(3,4)	ESNW	ESNW	pass
+rule_arbitration_winner	RRR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(3,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(3,4)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RRR key T=(0,0)	SNWE	SNWE	pass
+rule_arbitration_winner	RRR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(0,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(0,0)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RRR key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RRR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(0,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(0,4)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RRR key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	RRR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(6,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(6,0)	differ	differ	pass
+rule_arbitration_winner	RRR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RRR key T=(6,4)	WESN	WESN	pass
+rule_arbitration_winner	RRR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RRR rank T=(6,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RRR T=(6,4)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM key T=(3,2)	NEWS	NEWS	pass
+rule_arbitration_winner	RRM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(3,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(3,2)	same	same	pass
+rule_arbitration_winner	RRM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	RRM key T=(0,2)	NWES	NWES	pass
+rule_arbitration_winner	RRM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(0,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(0,2)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	RRM key T=(6,2)	NWES	NWES	pass
+rule_arbitration_winner	RRM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(6,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(6,2)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE	pass
+rule_arbitration_order	RRM key T=(3,0)	EWSN	EWSN	pass
+rule_arbitration_winner	RRM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(3,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(3,0)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS	pass
+rule_arbitration_order	RRM key T=(3,4)	SNEW	SNEW	pass
+rule_arbitration_winner	RRM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(3,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(3,4)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RRM key T=(0,0)	WESN	WESN	pass
+rule_arbitration_winner	RRM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(0,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(0,0)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RRM key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RRM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(0,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(0,4)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RRM key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	RRM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(6,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(6,0)	differ	differ	pass
+rule_arbitration_winner	RRM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RRM key T=(6,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RRM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RRM rank T=(6,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RRM T=(6,4)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR key T=(3,2)	ENSW	ENSW	pass
+rule_arbitration_winner	RMR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(3,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(3,2)	same	same	pass
+rule_arbitration_winner	RMR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN	pass
+rule_arbitration_order	RMR key T=(0,2)	NSWE	NSWE	pass
+rule_arbitration_winner	RMR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(0,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(0,2)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW	pass
+rule_arbitration_order	RMR key T=(6,2)	WENS	WENS	pass
+rule_arbitration_winner	RMR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(6,2)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(6,2)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(3,0)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	RMR key T=(3,0)	ESNW	ESNW	pass
+rule_arbitration_winner	RMR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(3,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(3,0)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(3,4)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	RMR key T=(3,4)	ESNW	ESNW	pass
+rule_arbitration_winner	RMR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(3,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(3,4)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RMR key T=(0,0)	SNWE	SNWE	pass
+rule_arbitration_winner	RMR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(0,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(0,0)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RMR key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RMR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(0,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(0,4)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RMR key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	RMR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(6,0)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(6,0)	differ	differ	pass
+rule_arbitration_winner	RMR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RMR key T=(6,4)	WESN	WESN	pass
+rule_arbitration_winner	RMR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	RMR rank T=(6,4)	ENSW	ENSW	pass
+rule_rank_versus_key	RMR T=(6,4)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM key T=(3,2)	NEWS	NEWS	pass
+rule_arbitration_winner	RMM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(3,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(3,2)	same	same	pass
+rule_arbitration_winner	RMM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	RMM key T=(0,2)	NWES	NWES	pass
+rule_arbitration_winner	RMM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(0,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(0,2)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	RMM key T=(6,2)	NWES	NWES	pass
+rule_arbitration_winner	RMM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(6,2)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(6,2)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE	pass
+rule_arbitration_order	RMM key T=(3,0)	EWSN	EWSN	pass
+rule_arbitration_winner	RMM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(3,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(3,0)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS	pass
+rule_arbitration_order	RMM key T=(3,4)	SNEW	SNEW	pass
+rule_arbitration_winner	RMM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(3,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(3,4)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RMM key T=(0,0)	WESN	WESN	pass
+rule_arbitration_winner	RMM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(0,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(0,0)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RMM key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RMM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(0,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(0,4)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	RMM key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	RMM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(6,0)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(6,0)	differ	differ	pass
+rule_arbitration_winner	RMM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	RMM key T=(6,4)	SNWE	SNWE	pass
+rule_arbitration_winner	RMM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	RMM rank T=(6,4)	NEWS	NEWS	pass
+rule_rank_versus_key	RMM T=(6,4)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR key T=(3,2)	ENSW	ENSW	pass
+rule_arbitration_winner	MRR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(3,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(3,2)	same	same	pass
+rule_arbitration_winner	MRR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN	pass
+rule_arbitration_order	MRR key T=(0,2)	NSWE	NSWE	pass
+rule_arbitration_winner	MRR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(0,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(0,2)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW	pass
+rule_arbitration_order	MRR key T=(6,2)	WENS	WENS	pass
+rule_arbitration_winner	MRR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(6,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(6,2)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(3,0)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	MRR key T=(3,0)	ESNW	ESNW	pass
+rule_arbitration_winner	MRR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(3,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(3,0)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(3,4)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	MRR key T=(3,4)	ESNW	ESNW	pass
+rule_arbitration_winner	MRR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(3,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(3,4)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MRR key T=(0,0)	SNWE	SNWE	pass
+rule_arbitration_winner	MRR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(0,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(0,0)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MRR key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MRR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(0,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(0,4)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MRR key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	MRR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(6,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(6,0)	differ	differ	pass
+rule_arbitration_winner	MRR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MRR key T=(6,4)	WESN	WESN	pass
+rule_arbitration_winner	MRR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MRR rank T=(6,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MRR T=(6,4)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM key T=(3,2)	NEWS	NEWS	pass
+rule_arbitration_winner	MRM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(3,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(3,2)	same	same	pass
+rule_arbitration_winner	MRM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	MRM key T=(0,2)	NWES	NWES	pass
+rule_arbitration_winner	MRM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(0,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(0,2)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	MRM key T=(6,2)	NWES	NWES	pass
+rule_arbitration_winner	MRM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(6,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(6,2)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE	pass
+rule_arbitration_order	MRM key T=(3,0)	EWSN	EWSN	pass
+rule_arbitration_winner	MRM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(3,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(3,0)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS	pass
+rule_arbitration_order	MRM key T=(3,4)	SNEW	SNEW	pass
+rule_arbitration_winner	MRM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(3,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(3,4)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MRM key T=(0,0)	WESN	WESN	pass
+rule_arbitration_winner	MRM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(0,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(0,0)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MRM key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MRM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(0,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(0,4)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MRM key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	MRM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(6,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(6,0)	differ	differ	pass
+rule_arbitration_winner	MRM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MRM key T=(6,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MRM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MRM rank T=(6,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MRM T=(6,4)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR key T=(3,2)	ENSW	ENSW	pass
+rule_arbitration_winner	MMR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(3,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(3,2)	same	same	pass
+rule_arbitration_winner	MMR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN	pass
+rule_arbitration_order	MMR key T=(0,2)	NSWE	NSWE	pass
+rule_arbitration_winner	MMR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(0,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(0,2)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW	pass
+rule_arbitration_order	MMR key T=(6,2)	WENS	WENS	pass
+rule_arbitration_winner	MMR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(6,2)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(6,2)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(3,0)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	MMR key T=(3,0)	ESNW	ESNW	pass
+rule_arbitration_winner	MMR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(3,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(3,0)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(3,4)	ESEENEESSEE	ESEENEESSEE	pass
+rule_arbitration_order	MMR key T=(3,4)	ESNW	ESNW	pass
+rule_arbitration_winner	MMR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(3,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(3,4)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MMR key T=(0,0)	SNWE	SNWE	pass
+rule_arbitration_winner	MMR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(0,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(0,0)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MMR key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MMR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(0,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(0,4)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MMR key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	MMR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(6,0)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(6,0)	differ	differ	pass
+rule_arbitration_winner	MMR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MMR key T=(6,4)	WESN	WESN	pass
+rule_arbitration_winner	MMR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE	pass
+rule_arbitration_order	MMR rank T=(6,4)	ENSW	ENSW	pass
+rule_rank_versus_key	MMR T=(6,4)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM key T=(3,2)	NEWS	NEWS	pass
+rule_arbitration_winner	MMM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(3,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(3,2)	same	same	pass
+rule_arbitration_winner	MMM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	MMM key T=(0,2)	NWES	NWES	pass
+rule_arbitration_winner	MMM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(0,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(0,2)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN	pass
+rule_arbitration_order	MMM key T=(6,2)	NWES	NWES	pass
+rule_arbitration_winner	MMM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(6,2)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(6,2)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE	pass
+rule_arbitration_order	MMM key T=(3,0)	EWSN	EWSN	pass
+rule_arbitration_winner	MMM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(3,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(3,0)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS	pass
+rule_arbitration_order	MMM key T=(3,4)	SNEW	SNEW	pass
+rule_arbitration_winner	MMM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(3,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(3,4)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MMM key T=(0,0)	WESN	WESN	pass
+rule_arbitration_winner	MMM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(0,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(0,0)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MMM key T=(0,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MMM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(0,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(0,4)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW	pass
+rule_arbitration_order	MMM key T=(6,0)	WESN	WESN	pass
+rule_arbitration_winner	MMM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(6,0)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(6,0)	differ	differ	pass
+rule_arbitration_winner	MMM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS	pass
+rule_arbitration_order	MMM key T=(6,4)	SNWE	SNWE	pass
+rule_arbitration_winner	MMM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN	pass
+rule_arbitration_order	MMM rank T=(6,4)	NEWS	NEWS	pass
+rule_rank_versus_key	MMM T=(6,4)	differ	differ	pass
+rule_narrow_torus	RRR key 1x5 torus	built	built	pass
+rule_narrow_torus	RRR key 2x5 torus	built	built	pass
+rule_narrow_torus	RRR key 5x1 torus	built	built	pass
+rule_narrow_torus	RRR key 5x2 torus	built	built	pass
+rule_narrow_torus	RRR key 2x2 torus	built	built	pass
+rule_narrow_torus	RRR key 3x3 torus	built	built	pass
+rule_narrow_torus	RRR key 3x5 torus	built	built	pass
+rule_narrow_torus	RRR key 5x3 torus	built	built	pass
+rule_narrow_torus	RRR key 7x5 torus	built	built	pass
+rule_narrow_torus	RRR key 1x1 bounded	built	built	pass
+rule_narrow_torus	RRR key 2x2 bounded	built	built	pass
+rule_narrow_torus	RRR key 2x5 bounded	built	built	pass
+rule_narrow_torus	MMM key 1x5 torus	built	built	pass
+rule_narrow_torus	MMM key 2x5 torus	built	built	pass
+rule_narrow_torus	MMM key 5x1 torus	built	built	pass
+rule_narrow_torus	MMM key 5x2 torus	built	built	pass
+rule_narrow_torus	MMM key 2x2 torus	built	built	pass
+rule_narrow_torus	MMM key 3x3 torus	built	built	pass
+rule_narrow_torus	MMM key 3x5 torus	built	built	pass
+rule_narrow_torus	MMM key 5x3 torus	built	built	pass
+rule_narrow_torus	MMM key 7x5 torus	built	built	pass
+rule_narrow_torus	MMM key 1x1 bounded	built	built	pass
+rule_narrow_torus	MMM key 2x2 bounded	built	built	pass
+rule_narrow_torus	MMM key 2x5 bounded	built	built	pass
+rule_narrow_torus	RRR rank 1x5 torus	refused	refused	pass
+rule_narrow_torus	RRR rank 2x5 torus	refused	refused	pass
+rule_narrow_torus	RRR rank 5x1 torus	refused	refused	pass
+rule_narrow_torus	RRR rank 5x2 torus	refused	refused	pass
+rule_narrow_torus	RRR rank 2x2 torus	refused	refused	pass
+rule_narrow_torus	RRR rank 3x3 torus	built	built	pass
+rule_narrow_torus	RRR rank 3x5 torus	built	built	pass
+rule_narrow_torus	RRR rank 5x3 torus	built	built	pass
+rule_narrow_torus	RRR rank 7x5 torus	built	built	pass
+rule_narrow_torus	RRR rank 1x1 bounded	built	built	pass
+rule_narrow_torus	RRR rank 2x2 bounded	built	built	pass
+rule_narrow_torus	RRR rank 2x5 bounded	built	built	pass
+rule_narrow_torus	MMM rank 1x5 torus	refused	refused	pass
+rule_narrow_torus	MMM rank 2x5 torus	refused	refused	pass
+rule_narrow_torus	MMM rank 5x1 torus	refused	refused	pass
+rule_narrow_torus	MMM rank 5x2 torus	refused	refused	pass
+rule_narrow_torus	MMM rank 2x2 torus	refused	refused	pass
+rule_narrow_torus	MMM rank 3x3 torus	built	built	pass
+rule_narrow_torus	MMM rank 3x5 torus	built	built	pass
+rule_narrow_torus	MMM rank 5x3 torus	built	built	pass
+rule_narrow_torus	MMM rank 7x5 torus	built	built	pass
+rule_narrow_torus	MMM rank 1x1 bounded	built	built	pass
+rule_narrow_torus	MMM rank 2x2 bounded	built	built	pass
+rule_narrow_torus	MMM rank 2x5 bounded	built	built	pass
+rule_hash_distinct	tick 0	16	16	pass
+rule_hash_distinct	tick 512	16	16	pass
+hash_key_equals_directional_rules	RRR	fe837ed0174e3d77 5295b479df1ba700	fe837ed0174e3d77 5295b479df1ba700	pass
+hash_key_equals_directional_rules	RRM	75f24bbbe015bd6d 5cb397237fdca964	75f24bbbe015bd6d 5cb397237fdca964	pass
+hash_key_equals_directional_rules	RMR	9ec68355af39350d ef7d955c19c4f483	9ec68355af39350d ef7d955c19c4f483	pass
+hash_key_equals_directional_rules	RMM	2e18ad9fdd1653dc 23f89636798ecc9e	2e18ad9fdd1653dc 23f89636798ecc9e	pass
+hash_key_equals_directional_rules	MRR	a93f7de835ba3c74 5d8414439cf65c0d	a93f7de835ba3c74 5d8414439cf65c0d	pass
+hash_key_equals_directional_rules	MRM	07c4dac4fc9308c5 de33da0c95551788	07c4dac4fc9308c5 de33da0c95551788	pass
+hash_key_equals_directional_rules	MMR	1c0e66adc15882a5 62255350f7d9fccc	1c0e66adc15882a5 62255350f7d9fccc	pass
+hash_key_equals_directional_rules	MMM	1864c296f066bdd4 51301b1922e27faf	1864c296f066bdd4 51301b1922e27faf	pass
+hash_all_reference_key_equals_v1	tick 0 and 512	fe837ed0174e3d77 5295b479df1ba700	fe837ed0174e3d77 5295b479df1ba700	pass
+population_controls_as_committed	controls.tsv	identical	identical	pass
+renewal_fixtures_as_committed	fixtures.tsv	identical	identical	pass
+mirror_exit	controls mirror	0	0	pass
+mirror_cells	count	8	8	pass
+mirror_identity_ticks	RRR vs MMM	4096	4096	pass
+mirror_mechanisms_exercised	RRR	all > 0	all > 0	pass
+mirror_identity_ticks	RRM vs MMR	4096	4096	pass
+mirror_mechanisms_exercised	RRM	all > 0	all > 0	pass
+mirror_identity_ticks	RMR vs MRM	4096	4096	pass
+mirror_mechanisms_exercised	RMR	all > 0	all > 0	pass
+mirror_identity_ticks	RMM vs MRR	4096	4096	pass
+mirror_mechanisms_exercised	RMM	all > 0	all > 0	pass
+mirror_identity_ticks	MRR vs RMM	4096	4096	pass
+mirror_mechanisms_exercised	MRR	all > 0	all > 0	pass
+mirror_identity_ticks	MRM vs RMR	4096	4096	pass
+mirror_mechanisms_exercised	MRM	all > 0	all > 0	pass
+mirror_identity_ticks	MMR vs RRM	4096	4096	pass
+mirror_mechanisms_exercised	MMR	all > 0	all > 0	pass
+mirror_identity_ticks	MMM vs RRR	4096	4096	pass
+mirror_mechanisms_exercised	MMM	all > 0	all > 0	pass
+translate_exit	controls translate	0	0	pass
+translate_rows	count	96	96	pass
+translate_detects_key_seam	key RRR shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (1, 0)	-	32	info
+translate_detects_key_seam	key RRR shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (0, 1)	-	81	info
+translate_detects_key_seam	key RRR shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (1, 1)	-	32	info
+translate_detects_key_seam	key RRR shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (37, 5)	-	32	info
+translate_detects_key_seam	key RRR shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (48, 12)	-	32	info
+translate_detects_key_seam	key RRR shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key RRR shift (95, 23)	-	32	info
+translate_detects_key_seam	key RRM shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (1, 0)	-	145	info
+translate_detects_key_seam	key RRM shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (0, 1)	-	33	info
+translate_detects_key_seam	key RRM shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (1, 1)	-	33	info
+translate_detects_key_seam	key RRM shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (37, 5)	-	50	info
+translate_detects_key_seam	key RRM shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (48, 12)	-	50	info
+translate_detects_key_seam	key RRM shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key RRM shift (95, 23)	-	32	info
+translate_detects_key_seam	key RMR shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (1, 0)	-	32	info
+translate_detects_key_seam	key RMR shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (0, 1)	-	97	info
+translate_detects_key_seam	key RMR shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (1, 1)	-	32	info
+translate_detects_key_seam	key RMR shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (37, 5)	-	32	info
+translate_detects_key_seam	key RMR shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (48, 12)	-	32	info
+translate_detects_key_seam	key RMR shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key RMR shift (95, 23)	-	32	info
+translate_detects_key_seam	key RMM shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (1, 0)	-	97	info
+translate_detects_key_seam	key RMM shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (0, 1)	-	33	info
+translate_detects_key_seam	key RMM shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (1, 1)	-	33	info
+translate_detects_key_seam	key RMM shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (37, 5)	-	33	info
+translate_detects_key_seam	key RMM shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (48, 12)	-	33	info
+translate_detects_key_seam	key RMM shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key RMM shift (95, 23)	-	32	info
+translate_detects_key_seam	key MRR shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (1, 0)	-	32	info
+translate_detects_key_seam	key MRR shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (0, 1)	-	81	info
+translate_detects_key_seam	key MRR shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (1, 1)	-	32	info
+translate_detects_key_seam	key MRR shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (37, 5)	-	32	info
+translate_detects_key_seam	key MRR shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (48, 12)	-	32	info
+translate_detects_key_seam	key MRR shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key MRR shift (95, 23)	-	32	info
+translate_detects_key_seam	key MRM shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (1, 0)	-	145	info
+translate_detects_key_seam	key MRM shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (0, 1)	-	33	info
+translate_detects_key_seam	key MRM shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (1, 1)	-	33	info
+translate_detects_key_seam	key MRM shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (37, 5)	-	50	info
+translate_detects_key_seam	key MRM shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (48, 12)	-	50	info
+translate_detects_key_seam	key MRM shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key MRM shift (95, 23)	-	32	info
+translate_detects_key_seam	key MMR shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (1, 0)	-	32	info
+translate_detects_key_seam	key MMR shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (0, 1)	-	97	info
+translate_detects_key_seam	key MMR shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (1, 1)	-	32	info
+translate_detects_key_seam	key MMR shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (37, 5)	-	32	info
+translate_detects_key_seam	key MMR shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (48, 12)	-	32	info
+translate_detects_key_seam	key MMR shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key MMR shift (95, 23)	-	32	info
+translate_detects_key_seam	key MMM shift (1, 0)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (1, 0)	-	97	info
+translate_detects_key_seam	key MMM shift (0, 1)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (0, 1)	-	33	info
+translate_detects_key_seam	key MMM shift (1, 1)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (1, 1)	-	33	info
+translate_detects_key_seam	key MMM shift (37, 5)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (37, 5)	-	33	info
+translate_detects_key_seam	key MMM shift (48, 12)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (48, 12)	-	33	info
+translate_detects_key_seam	key MMM shift (95, 23)	fails	fails	pass
+translate_key_ticks_equal	key MMM shift (95, 23)	-	32	info
+translate_identity_rank	rank RRR shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank RRR shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank RRR shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank RRR shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank RRR shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank RRR shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank RRR shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank RRM shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank RRM shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank RMR shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank RMR shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank RMM shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank RMM shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank MRR shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank MRR shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank MRM shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank MRM shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank MMR shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank MMR shift (95, 23)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (1, 0)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (1, 0)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (0, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (0, 1)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (1, 1)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (1, 1)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (37, 5)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (37, 5)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (48, 12)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (48, 12)	> 0	> 0	pass
+translate_identity_rank	rank MMM shift (95, 23)	4096	4096	pass
+translate_seam_contests_rank	rank MMM shift (95, 23)	> 0	> 0	pass
+key_command	L24-29941 population	command study --size 24 24 --filter 36 16 1024 --sensitivity 64,144,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRR	command study --size 24 24 --filter 36 16 1024 --sensitivity 64,144,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRR	pass
+key_command	L24-29941 renewal	command study --size 24 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRR	command study --size 24 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRR	pass
+key_tables_identical	L24-29941 population/world	identical	identical	pass
+key_tables_identical	L24-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/timepoints	identical	identical	pass
+key_tables_identical	L24-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/filtered	identical	identical	pass
+key_tables_identical	L24-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/bedau	identical	identical	pass
+key_tables_identical	L24-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/collapsed	identical	identical	pass
+key_tables_identical	L24-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/assays	identical	identical	pass
+key_tables_identical	L24-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/ledger	identical	identical	pass
+key_tables_identical	L24-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/census	identical	identical	pass
+key_tables_identical	L24-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	L24-29941 population/spatial	identical	identical	pass
+key_tables_identical	L24-29941 renewal/world	identical	identical	pass
+key_tables_identical	L24-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	L24-29941 renewal/census	identical	identical	pass
+key_tables_identical	L24-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	L24-29941 renewal/starts	identical	identical	pass
+key_tables_identical	L24-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	L24-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	L24-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	L24-29941 renewal/providers	identical	identical	pass
+key_hash	L24-29941 population	17e3c41d57468e56	17e3c41d57468e56	pass
+key_hash	L24-29941 renewal	bbbd260132b47814	bbbd260132b47814	pass
+key_command	MMM-32001 population	command study --size 96 24 --filter 2304 256 16384 --sensitivity 576,1024,4096 --horizon 4194304 --arm read_fetch --reclamation retain --extend 1024 65536 --seed 32001 --frames MMM	command study --size 96 24 --filter 2304 256 16384 --sensitivity 576,1024,4096 --horizon 4194304 --arm read_fetch --reclamation retain --extend 1024 65536 --seed 32001 --frames MMM	pass
+key_command	MMM-32001 renewal	command study --size 96 24 --grid 256 4096 12288 16384 --seed 32001 --frames MMM	command study --size 96 24 --grid 256 4096 12288 16384 --seed 32001 --frames MMM	pass
+key_tables_identical	MMM-32001 population/world	identical	identical	pass
+key_tables_identical	MMM-32001 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/timepoints	identical	identical	pass
+key_tables_identical	MMM-32001 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/filtered	identical	identical	pass
+key_tables_identical	MMM-32001 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/bedau	identical	identical	pass
+key_tables_identical	MMM-32001 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/collapsed	identical	identical	pass
+key_tables_identical	MMM-32001 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/assays	identical	identical	pass
+key_tables_identical	MMM-32001 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/ledger	identical	identical	pass
+key_tables_identical	MMM-32001 population/census	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/census	identical	identical	pass
+key_tables_identical	MMM-32001 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 population/spatial	identical	identical	pass
+key_tables_identical	MMM-32001 renewal/world	identical	identical	pass
+key_tables_identical	MMM-32001 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 renewal/census	identical	identical	pass
+key_tables_identical	MMM-32001 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 renewal/starts	identical	identical	pass
+key_tables_identical	MMM-32001 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 renewal/renewals	identical	identical	pass
+key_tables_identical	MMM-32001 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMM-32001 renewal/providers	identical	identical	pass
+key_hash	MMM-32001 population	2869831fd66645dd	2869831fd66645dd	pass
+key_hash	MMM-32001 renewal	a59860fb8ddb4659	a59860fb8ddb4659	pass
+key_command	RRR-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRR	pass
+key_command	RRR-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRR	pass
+key_tables_identical	RRR-29941 population/world	identical	identical	pass
+key_tables_identical	RRR-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/timepoints	identical	identical	pass
+key_tables_identical	RRR-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/filtered	identical	identical	pass
+key_tables_identical	RRR-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/bedau	identical	identical	pass
+key_tables_identical	RRR-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/collapsed	identical	identical	pass
+key_tables_identical	RRR-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/assays	identical	identical	pass
+key_tables_identical	RRR-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/ledger	identical	identical	pass
+key_tables_identical	RRR-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/census	identical	identical	pass
+key_tables_identical	RRR-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 population/spatial	identical	identical	pass
+key_tables_identical	RRR-29941 renewal/world	identical	identical	pass
+key_tables_identical	RRR-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 renewal/census	identical	identical	pass
+key_tables_identical	RRR-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 renewal/starts	identical	identical	pass
+key_tables_identical	RRR-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	RRR-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRR-29941 renewal/providers	identical	identical	pass
+key_hash	RRR-29941 population	dece60eab96beb76	dece60eab96beb76	pass
+key_hash	RRR-29941 renewal	753c32a78c47065a	753c32a78c47065a	pass
+key_command	RRM-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RRM	pass
+key_command	RRM-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RRM	pass
+key_tables_identical	RRM-29941 population/world	identical	identical	pass
+key_tables_identical	RRM-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/timepoints	identical	identical	pass
+key_tables_identical	RRM-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/filtered	identical	identical	pass
+key_tables_identical	RRM-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/bedau	identical	identical	pass
+key_tables_identical	RRM-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/collapsed	identical	identical	pass
+key_tables_identical	RRM-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/assays	identical	identical	pass
+key_tables_identical	RRM-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/ledger	identical	identical	pass
+key_tables_identical	RRM-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/census	identical	identical	pass
+key_tables_identical	RRM-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 population/spatial	identical	identical	pass
+key_tables_identical	RRM-29941 renewal/world	identical	identical	pass
+key_tables_identical	RRM-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 renewal/census	identical	identical	pass
+key_tables_identical	RRM-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 renewal/starts	identical	identical	pass
+key_tables_identical	RRM-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	RRM-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRM-29941 renewal/providers	identical	identical	pass
+key_hash	RRM-29941 population	02babef8eaac9e5b	02babef8eaac9e5b	pass
+key_hash	RRM-29941 renewal	ccb2c3b7063beff7	ccb2c3b7063beff7	pass
+key_command	RMR-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RMR	pass
+key_command	RMR-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RMR	pass
+key_tables_identical	RMR-29941 population/world	identical	identical	pass
+key_tables_identical	RMR-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/timepoints	identical	identical	pass
+key_tables_identical	RMR-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/filtered	identical	identical	pass
+key_tables_identical	RMR-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/bedau	identical	identical	pass
+key_tables_identical	RMR-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/collapsed	identical	identical	pass
+key_tables_identical	RMR-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/assays	identical	identical	pass
+key_tables_identical	RMR-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/ledger	identical	identical	pass
+key_tables_identical	RMR-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/census	identical	identical	pass
+key_tables_identical	RMR-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 population/spatial	identical	identical	pass
+key_tables_identical	RMR-29941 renewal/world	identical	identical	pass
+key_tables_identical	RMR-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 renewal/census	identical	identical	pass
+key_tables_identical	RMR-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 renewal/starts	identical	identical	pass
+key_tables_identical	RMR-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	RMR-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMR-29941 renewal/providers	identical	identical	pass
+key_hash	RMR-29941 population	317dfbb1714f04f1	317dfbb1714f04f1	pass
+key_hash	RMR-29941 renewal	18f2e4a265623991	18f2e4a265623991	pass
+key_command	RMM-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames RMM	pass
+key_command	RMM-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames RMM	pass
+key_tables_identical	RMM-29941 population/world	identical	identical	pass
+key_tables_identical	RMM-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/timepoints	identical	identical	pass
+key_tables_identical	RMM-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/filtered	identical	identical	pass
+key_tables_identical	RMM-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/bedau	identical	identical	pass
+key_tables_identical	RMM-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/collapsed	identical	identical	pass
+key_tables_identical	RMM-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/assays	identical	identical	pass
+key_tables_identical	RMM-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/ledger	identical	identical	pass
+key_tables_identical	RMM-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/census	identical	identical	pass
+key_tables_identical	RMM-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 population/spatial	identical	identical	pass
+key_tables_identical	RMM-29941 renewal/world	identical	identical	pass
+key_tables_identical	RMM-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 renewal/census	identical	identical	pass
+key_tables_identical	RMM-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 renewal/starts	identical	identical	pass
+key_tables_identical	RMM-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	RMM-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMM-29941 renewal/providers	identical	identical	pass
+key_hash	RMM-29941 population	03d726fc578ea747	03d726fc578ea747	pass
+key_hash	RMM-29941 renewal	ceca14aaece0a5c2	ceca14aaece0a5c2	pass
+key_command	MRR-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MRR	pass
+key_command	MRR-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MRR	pass
+key_tables_identical	MRR-29941 population/world	identical	identical	pass
+key_tables_identical	MRR-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/timepoints	identical	identical	pass
+key_tables_identical	MRR-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/filtered	identical	identical	pass
+key_tables_identical	MRR-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/bedau	identical	identical	pass
+key_tables_identical	MRR-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/collapsed	identical	identical	pass
+key_tables_identical	MRR-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/assays	identical	identical	pass
+key_tables_identical	MRR-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/ledger	identical	identical	pass
+key_tables_identical	MRR-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/census	identical	identical	pass
+key_tables_identical	MRR-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 population/spatial	identical	identical	pass
+key_tables_identical	MRR-29941 renewal/world	identical	identical	pass
+key_tables_identical	MRR-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 renewal/census	identical	identical	pass
+key_tables_identical	MRR-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 renewal/starts	identical	identical	pass
+key_tables_identical	MRR-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	MRR-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRR-29941 renewal/providers	identical	identical	pass
+key_hash	MRR-29941 population	ed6d90ccc1d72e61	ed6d90ccc1d72e61	pass
+key_hash	MRR-29941 renewal	69bc7814ec5a8ed2	69bc7814ec5a8ed2	pass
+key_command	MRM-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MRM	pass
+key_command	MRM-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MRM	pass
+key_tables_identical	MRM-29941 population/world	identical	identical	pass
+key_tables_identical	MRM-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/timepoints	identical	identical	pass
+key_tables_identical	MRM-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/filtered	identical	identical	pass
+key_tables_identical	MRM-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/bedau	identical	identical	pass
+key_tables_identical	MRM-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/collapsed	identical	identical	pass
+key_tables_identical	MRM-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/assays	identical	identical	pass
+key_tables_identical	MRM-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/ledger	identical	identical	pass
+key_tables_identical	MRM-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/census	identical	identical	pass
+key_tables_identical	MRM-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 population/spatial	identical	identical	pass
+key_tables_identical	MRM-29941 renewal/world	identical	identical	pass
+key_tables_identical	MRM-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 renewal/census	identical	identical	pass
+key_tables_identical	MRM-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 renewal/starts	identical	identical	pass
+key_tables_identical	MRM-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	MRM-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRM-29941 renewal/providers	identical	identical	pass
+key_hash	MRM-29941 population	e3ad2e647fcce135	e3ad2e647fcce135	pass
+key_hash	MRM-29941 renewal	da70ab64bd48ea9b	da70ab64bd48ea9b	pass
+key_command	MMR-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MMR	pass
+key_command	MMR-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MMR	pass
+key_tables_identical	MMR-29941 population/world	identical	identical	pass
+key_tables_identical	MMR-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/timepoints	identical	identical	pass
+key_tables_identical	MMR-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/filtered	identical	identical	pass
+key_tables_identical	MMR-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/bedau	identical	identical	pass
+key_tables_identical	MMR-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/collapsed	identical	identical	pass
+key_tables_identical	MMR-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/assays	identical	identical	pass
+key_tables_identical	MMR-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/ledger	identical	identical	pass
+key_tables_identical	MMR-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/census	identical	identical	pass
+key_tables_identical	MMR-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 population/spatial	identical	identical	pass
+key_tables_identical	MMR-29941 renewal/world	identical	identical	pass
+key_tables_identical	MMR-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 renewal/census	identical	identical	pass
+key_tables_identical	MMR-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 renewal/starts	identical	identical	pass
+key_tables_identical	MMR-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	MMR-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMR-29941 renewal/providers	identical	identical	pass
+key_hash	MMR-29941 population	82026cbe59be86d3	82026cbe59be86d3	pass
+key_hash	MMR-29941 renewal	0e2852c3aaf15c15	0e2852c3aaf15c15	pass
+key_command	MMM-29941 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29941 --frames MMM	pass
+key_command	MMM-29941 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29941 --frames MMM	pass
+key_tables_identical	MMM-29941 population/world	identical	identical	pass
+key_tables_identical	MMM-29941 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/timepoints	identical	identical	pass
+key_tables_identical	MMM-29941 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/filtered	identical	identical	pass
+key_tables_identical	MMM-29941 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/bedau	identical	identical	pass
+key_tables_identical	MMM-29941 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/collapsed	identical	identical	pass
+key_tables_identical	MMM-29941 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/assays	identical	identical	pass
+key_tables_identical	MMM-29941 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/ledger	identical	identical	pass
+key_tables_identical	MMM-29941 population/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/census	identical	identical	pass
+key_tables_identical	MMM-29941 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 population/spatial	identical	identical	pass
+key_tables_identical	MMM-29941 renewal/world	identical	identical	pass
+key_tables_identical	MMM-29941 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 renewal/census	identical	identical	pass
+key_tables_identical	MMM-29941 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 renewal/starts	identical	identical	pass
+key_tables_identical	MMM-29941 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 renewal/renewals	identical	identical	pass
+key_tables_identical	MMM-29941 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMM-29941 renewal/providers	identical	identical	pass
+key_hash	MMM-29941 population	6e2b7bed1c078c1b	6e2b7bed1c078c1b	pass
+key_hash	MMM-29941 renewal	ad8a755a9cbf21b6	ad8a755a9cbf21b6	pass
+key_command	RRR-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RRR	pass
+key_command	RRR-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RRR	pass
+key_tables_identical	RRR-29942 population/world	identical	identical	pass
+key_tables_identical	RRR-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/timepoints	identical	identical	pass
+key_tables_identical	RRR-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/filtered	identical	identical	pass
+key_tables_identical	RRR-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/bedau	identical	identical	pass
+key_tables_identical	RRR-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/collapsed	identical	identical	pass
+key_tables_identical	RRR-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/assays	identical	identical	pass
+key_tables_identical	RRR-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/ledger	identical	identical	pass
+key_tables_identical	RRR-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/census	identical	identical	pass
+key_tables_identical	RRR-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 population/spatial	identical	identical	pass
+key_tables_identical	RRR-29942 renewal/world	identical	identical	pass
+key_tables_identical	RRR-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 renewal/census	identical	identical	pass
+key_tables_identical	RRR-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 renewal/starts	identical	identical	pass
+key_tables_identical	RRR-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	RRR-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRR-29942 renewal/providers	identical	identical	pass
+key_hash	RRR-29942 population	ba435c39a0e27cf2	ba435c39a0e27cf2	pass
+key_hash	RRR-29942 renewal	09a797c4ba01609b	09a797c4ba01609b	pass
+key_command	RRM-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RRM	pass
+key_command	RRM-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RRM	pass
+key_tables_identical	RRM-29942 population/world	identical	identical	pass
+key_tables_identical	RRM-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/timepoints	identical	identical	pass
+key_tables_identical	RRM-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/filtered	identical	identical	pass
+key_tables_identical	RRM-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/bedau	identical	identical	pass
+key_tables_identical	RRM-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/collapsed	identical	identical	pass
+key_tables_identical	RRM-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/assays	identical	identical	pass
+key_tables_identical	RRM-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/ledger	identical	identical	pass
+key_tables_identical	RRM-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/census	identical	identical	pass
+key_tables_identical	RRM-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 population/spatial	identical	identical	pass
+key_tables_identical	RRM-29942 renewal/world	identical	identical	pass
+key_tables_identical	RRM-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 renewal/census	identical	identical	pass
+key_tables_identical	RRM-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 renewal/starts	identical	identical	pass
+key_tables_identical	RRM-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	RRM-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRM-29942 renewal/providers	identical	identical	pass
+key_hash	RRM-29942 population	eb4ac2149edec5a0	eb4ac2149edec5a0	pass
+key_hash	RRM-29942 renewal	a86bad372db4f913	a86bad372db4f913	pass
+key_command	RMR-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RMR	pass
+key_command	RMR-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RMR	pass
+key_tables_identical	RMR-29942 population/world	identical	identical	pass
+key_tables_identical	RMR-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/timepoints	identical	identical	pass
+key_tables_identical	RMR-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/filtered	identical	identical	pass
+key_tables_identical	RMR-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/bedau	identical	identical	pass
+key_tables_identical	RMR-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/collapsed	identical	identical	pass
+key_tables_identical	RMR-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/assays	identical	identical	pass
+key_tables_identical	RMR-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/ledger	identical	identical	pass
+key_tables_identical	RMR-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/census	identical	identical	pass
+key_tables_identical	RMR-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 population/spatial	identical	identical	pass
+key_tables_identical	RMR-29942 renewal/world	identical	identical	pass
+key_tables_identical	RMR-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 renewal/census	identical	identical	pass
+key_tables_identical	RMR-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 renewal/starts	identical	identical	pass
+key_tables_identical	RMR-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	RMR-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMR-29942 renewal/providers	identical	identical	pass
+key_hash	RMR-29942 population	59ad0ffe18b48e23	59ad0ffe18b48e23	pass
+key_hash	RMR-29942 renewal	e2d1dfe80573eb3b	e2d1dfe80573eb3b	pass
+key_command	RMM-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames RMM	pass
+key_command	RMM-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames RMM	pass
+key_tables_identical	RMM-29942 population/world	identical	identical	pass
+key_tables_identical	RMM-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/timepoints	identical	identical	pass
+key_tables_identical	RMM-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/filtered	identical	identical	pass
+key_tables_identical	RMM-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/bedau	identical	identical	pass
+key_tables_identical	RMM-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/collapsed	identical	identical	pass
+key_tables_identical	RMM-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/assays	identical	identical	pass
+key_tables_identical	RMM-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/ledger	identical	identical	pass
+key_tables_identical	RMM-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/census	identical	identical	pass
+key_tables_identical	RMM-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 population/spatial	identical	identical	pass
+key_tables_identical	RMM-29942 renewal/world	identical	identical	pass
+key_tables_identical	RMM-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 renewal/census	identical	identical	pass
+key_tables_identical	RMM-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 renewal/starts	identical	identical	pass
+key_tables_identical	RMM-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	RMM-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMM-29942 renewal/providers	identical	identical	pass
+key_hash	RMM-29942 population	29d052e5d51eb156	29d052e5d51eb156	pass
+key_hash	RMM-29942 renewal	305fb5fda3a8f475	305fb5fda3a8f475	pass
+key_command	MRR-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MRR	pass
+key_command	MRR-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MRR	pass
+key_tables_identical	MRR-29942 population/world	identical	identical	pass
+key_tables_identical	MRR-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/timepoints	identical	identical	pass
+key_tables_identical	MRR-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/filtered	identical	identical	pass
+key_tables_identical	MRR-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/bedau	identical	identical	pass
+key_tables_identical	MRR-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/collapsed	identical	identical	pass
+key_tables_identical	MRR-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/assays	identical	identical	pass
+key_tables_identical	MRR-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/ledger	identical	identical	pass
+key_tables_identical	MRR-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/census	identical	identical	pass
+key_tables_identical	MRR-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 population/spatial	identical	identical	pass
+key_tables_identical	MRR-29942 renewal/world	identical	identical	pass
+key_tables_identical	MRR-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 renewal/census	identical	identical	pass
+key_tables_identical	MRR-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 renewal/starts	identical	identical	pass
+key_tables_identical	MRR-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	MRR-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRR-29942 renewal/providers	identical	identical	pass
+key_hash	MRR-29942 population	facd341df82fe7d8	facd341df82fe7d8	pass
+key_hash	MRR-29942 renewal	04f44e0ef404a920	04f44e0ef404a920	pass
+key_command	MRM-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MRM	pass
+key_command	MRM-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MRM	pass
+key_tables_identical	MRM-29942 population/world	identical	identical	pass
+key_tables_identical	MRM-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/timepoints	identical	identical	pass
+key_tables_identical	MRM-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/filtered	identical	identical	pass
+key_tables_identical	MRM-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/bedau	identical	identical	pass
+key_tables_identical	MRM-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/collapsed	identical	identical	pass
+key_tables_identical	MRM-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/assays	identical	identical	pass
+key_tables_identical	MRM-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/ledger	identical	identical	pass
+key_tables_identical	MRM-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/census	identical	identical	pass
+key_tables_identical	MRM-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 population/spatial	identical	identical	pass
+key_tables_identical	MRM-29942 renewal/world	identical	identical	pass
+key_tables_identical	MRM-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 renewal/census	identical	identical	pass
+key_tables_identical	MRM-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 renewal/starts	identical	identical	pass
+key_tables_identical	MRM-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	MRM-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRM-29942 renewal/providers	identical	identical	pass
+key_hash	MRM-29942 population	949bb8c4b00c60bd	949bb8c4b00c60bd	pass
+key_hash	MRM-29942 renewal	43d7a54fe35aa69d	43d7a54fe35aa69d	pass
+key_command	MMR-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MMR	pass
+key_command	MMR-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MMR	pass
+key_tables_identical	MMR-29942 population/world	identical	identical	pass
+key_tables_identical	MMR-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/timepoints	identical	identical	pass
+key_tables_identical	MMR-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/filtered	identical	identical	pass
+key_tables_identical	MMR-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/bedau	identical	identical	pass
+key_tables_identical	MMR-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/collapsed	identical	identical	pass
+key_tables_identical	MMR-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/assays	identical	identical	pass
+key_tables_identical	MMR-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/ledger	identical	identical	pass
+key_tables_identical	MMR-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/census	identical	identical	pass
+key_tables_identical	MMR-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 population/spatial	identical	identical	pass
+key_tables_identical	MMR-29942 renewal/world	identical	identical	pass
+key_tables_identical	MMR-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 renewal/census	identical	identical	pass
+key_tables_identical	MMR-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 renewal/starts	identical	identical	pass
+key_tables_identical	MMR-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	MMR-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMR-29942 renewal/providers	identical	identical	pass
+key_hash	MMR-29942 population	5a95e67ed62a6014	5a95e67ed62a6014	pass
+key_hash	MMR-29942 renewal	c9b76600c29f2b0c	c9b76600c29f2b0c	pass
+key_command	MMM-29942 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29942 --frames MMM	pass
+key_command	MMM-29942 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29942 --frames MMM	pass
+key_tables_identical	MMM-29942 population/world	identical	identical	pass
+key_tables_identical	MMM-29942 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/timepoints	identical	identical	pass
+key_tables_identical	MMM-29942 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/filtered	identical	identical	pass
+key_tables_identical	MMM-29942 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/bedau	identical	identical	pass
+key_tables_identical	MMM-29942 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/collapsed	identical	identical	pass
+key_tables_identical	MMM-29942 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/assays	identical	identical	pass
+key_tables_identical	MMM-29942 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/ledger	identical	identical	pass
+key_tables_identical	MMM-29942 population/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/census	identical	identical	pass
+key_tables_identical	MMM-29942 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 population/spatial	identical	identical	pass
+key_tables_identical	MMM-29942 renewal/world	identical	identical	pass
+key_tables_identical	MMM-29942 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 renewal/census	identical	identical	pass
+key_tables_identical	MMM-29942 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 renewal/starts	identical	identical	pass
+key_tables_identical	MMM-29942 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 renewal/renewals	identical	identical	pass
+key_tables_identical	MMM-29942 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMM-29942 renewal/providers	identical	identical	pass
+key_hash	MMM-29942 population	e7b3289f8f39109b	e7b3289f8f39109b	pass
+key_hash	MMM-29942 renewal	3d318010e761f0e2	3d318010e761f0e2	pass
+key_command	RRR-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RRR	pass
+key_command	RRR-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RRR	pass
+key_tables_identical	RRR-29943 population/world	identical	identical	pass
+key_tables_identical	RRR-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/timepoints	identical	identical	pass
+key_tables_identical	RRR-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/filtered	identical	identical	pass
+key_tables_identical	RRR-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/bedau	identical	identical	pass
+key_tables_identical	RRR-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/collapsed	identical	identical	pass
+key_tables_identical	RRR-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/assays	identical	identical	pass
+key_tables_identical	RRR-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/ledger	identical	identical	pass
+key_tables_identical	RRR-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/census	identical	identical	pass
+key_tables_identical	RRR-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 population/spatial	identical	identical	pass
+key_tables_identical	RRR-29943 renewal/world	identical	identical	pass
+key_tables_identical	RRR-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 renewal/census	identical	identical	pass
+key_tables_identical	RRR-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 renewal/starts	identical	identical	pass
+key_tables_identical	RRR-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	RRR-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRR-29943 renewal/providers	identical	identical	pass
+key_hash	RRR-29943 population	8e0d063100cd08c9	8e0d063100cd08c9	pass
+key_hash	RRR-29943 renewal	c582aba4774d487b	c582aba4774d487b	pass
+key_command	RRM-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RRM	pass
+key_command	RRM-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RRM	pass
+key_tables_identical	RRM-29943 population/world	identical	identical	pass
+key_tables_identical	RRM-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/timepoints	identical	identical	pass
+key_tables_identical	RRM-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/filtered	identical	identical	pass
+key_tables_identical	RRM-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/bedau	identical	identical	pass
+key_tables_identical	RRM-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/collapsed	identical	identical	pass
+key_tables_identical	RRM-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/assays	identical	identical	pass
+key_tables_identical	RRM-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/ledger	identical	identical	pass
+key_tables_identical	RRM-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/census	identical	identical	pass
+key_tables_identical	RRM-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 population/spatial	identical	identical	pass
+key_tables_identical	RRM-29943 renewal/world	identical	identical	pass
+key_tables_identical	RRM-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 renewal/census	identical	identical	pass
+key_tables_identical	RRM-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 renewal/starts	identical	identical	pass
+key_tables_identical	RRM-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	RRM-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRM-29943 renewal/providers	identical	identical	pass
+key_hash	RRM-29943 population	ffc0b36cf3dfb603	ffc0b36cf3dfb603	pass
+key_hash	RRM-29943 renewal	90fe0f16158c09cd	90fe0f16158c09cd	pass
+key_command	RMR-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RMR	pass
+key_command	RMR-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RMR	pass
+key_tables_identical	RMR-29943 population/world	identical	identical	pass
+key_tables_identical	RMR-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/timepoints	identical	identical	pass
+key_tables_identical	RMR-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/filtered	identical	identical	pass
+key_tables_identical	RMR-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/bedau	identical	identical	pass
+key_tables_identical	RMR-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/collapsed	identical	identical	pass
+key_tables_identical	RMR-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/assays	identical	identical	pass
+key_tables_identical	RMR-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/ledger	identical	identical	pass
+key_tables_identical	RMR-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/census	identical	identical	pass
+key_tables_identical	RMR-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 population/spatial	identical	identical	pass
+key_tables_identical	RMR-29943 renewal/world	identical	identical	pass
+key_tables_identical	RMR-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 renewal/census	identical	identical	pass
+key_tables_identical	RMR-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 renewal/starts	identical	identical	pass
+key_tables_identical	RMR-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	RMR-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMR-29943 renewal/providers	identical	identical	pass
+key_hash	RMR-29943 population	a21045167e3a5a92	a21045167e3a5a92	pass
+key_hash	RMR-29943 renewal	08953069543403b7	08953069543403b7	pass
+key_command	RMM-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames RMM	pass
+key_command	RMM-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames RMM	pass
+key_tables_identical	RMM-29943 population/world	identical	identical	pass
+key_tables_identical	RMM-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/timepoints	identical	identical	pass
+key_tables_identical	RMM-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/filtered	identical	identical	pass
+key_tables_identical	RMM-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/bedau	identical	identical	pass
+key_tables_identical	RMM-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/collapsed	identical	identical	pass
+key_tables_identical	RMM-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/assays	identical	identical	pass
+key_tables_identical	RMM-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/ledger	identical	identical	pass
+key_tables_identical	RMM-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/census	identical	identical	pass
+key_tables_identical	RMM-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 population/spatial	identical	identical	pass
+key_tables_identical	RMM-29943 renewal/world	identical	identical	pass
+key_tables_identical	RMM-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 renewal/census	identical	identical	pass
+key_tables_identical	RMM-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 renewal/starts	identical	identical	pass
+key_tables_identical	RMM-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	RMM-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMM-29943 renewal/providers	identical	identical	pass
+key_hash	RMM-29943 population	d2c1d6b25062a131	d2c1d6b25062a131	pass
+key_hash	RMM-29943 renewal	3badc192217395e4	3badc192217395e4	pass
+key_command	MRR-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MRR	pass
+key_command	MRR-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MRR	pass
+key_tables_identical	MRR-29943 population/world	identical	identical	pass
+key_tables_identical	MRR-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/timepoints	identical	identical	pass
+key_tables_identical	MRR-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/filtered	identical	identical	pass
+key_tables_identical	MRR-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/bedau	identical	identical	pass
+key_tables_identical	MRR-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/collapsed	identical	identical	pass
+key_tables_identical	MRR-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/assays	identical	identical	pass
+key_tables_identical	MRR-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/ledger	identical	identical	pass
+key_tables_identical	MRR-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/census	identical	identical	pass
+key_tables_identical	MRR-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 population/spatial	identical	identical	pass
+key_tables_identical	MRR-29943 renewal/world	identical	identical	pass
+key_tables_identical	MRR-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 renewal/census	identical	identical	pass
+key_tables_identical	MRR-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 renewal/starts	identical	identical	pass
+key_tables_identical	MRR-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	MRR-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRR-29943 renewal/providers	identical	identical	pass
+key_hash	MRR-29943 population	5cf599a788d3d2d5	5cf599a788d3d2d5	pass
+key_hash	MRR-29943 renewal	94d648e80d1ef60c	94d648e80d1ef60c	pass
+key_command	MRM-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MRM	pass
+key_command	MRM-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MRM	pass
+key_tables_identical	MRM-29943 population/world	identical	identical	pass
+key_tables_identical	MRM-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/timepoints	identical	identical	pass
+key_tables_identical	MRM-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/filtered	identical	identical	pass
+key_tables_identical	MRM-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/bedau	identical	identical	pass
+key_tables_identical	MRM-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/collapsed	identical	identical	pass
+key_tables_identical	MRM-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/assays	identical	identical	pass
+key_tables_identical	MRM-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/ledger	identical	identical	pass
+key_tables_identical	MRM-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/census	identical	identical	pass
+key_tables_identical	MRM-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 population/spatial	identical	identical	pass
+key_tables_identical	MRM-29943 renewal/world	identical	identical	pass
+key_tables_identical	MRM-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 renewal/census	identical	identical	pass
+key_tables_identical	MRM-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 renewal/starts	identical	identical	pass
+key_tables_identical	MRM-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	MRM-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRM-29943 renewal/providers	identical	identical	pass
+key_hash	MRM-29943 population	537b3deb0576d211	537b3deb0576d211	pass
+key_hash	MRM-29943 renewal	bc02e30577648a30	bc02e30577648a30	pass
+key_command	MMR-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MMR	pass
+key_command	MMR-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MMR	pass
+key_tables_identical	MMR-29943 population/world	identical	identical	pass
+key_tables_identical	MMR-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/timepoints	identical	identical	pass
+key_tables_identical	MMR-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/filtered	identical	identical	pass
+key_tables_identical	MMR-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/bedau	identical	identical	pass
+key_tables_identical	MMR-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/collapsed	identical	identical	pass
+key_tables_identical	MMR-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/assays	identical	identical	pass
+key_tables_identical	MMR-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/ledger	identical	identical	pass
+key_tables_identical	MMR-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/census	identical	identical	pass
+key_tables_identical	MMR-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 population/spatial	identical	identical	pass
+key_tables_identical	MMR-29943 renewal/world	identical	identical	pass
+key_tables_identical	MMR-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 renewal/census	identical	identical	pass
+key_tables_identical	MMR-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 renewal/starts	identical	identical	pass
+key_tables_identical	MMR-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	MMR-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMR-29943 renewal/providers	identical	identical	pass
+key_hash	MMR-29943 population	a071838c81323054	a071838c81323054	pass
+key_hash	MMR-29943 renewal	b8f01523514fed1a	b8f01523514fed1a	pass
+key_command	MMM-29943 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29943 --frames MMM	pass
+key_command	MMM-29943 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29943 --frames MMM	pass
+key_tables_identical	MMM-29943 population/world	identical	identical	pass
+key_tables_identical	MMM-29943 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/timepoints	identical	identical	pass
+key_tables_identical	MMM-29943 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/filtered	identical	identical	pass
+key_tables_identical	MMM-29943 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/bedau	identical	identical	pass
+key_tables_identical	MMM-29943 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/collapsed	identical	identical	pass
+key_tables_identical	MMM-29943 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/assays	identical	identical	pass
+key_tables_identical	MMM-29943 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/ledger	identical	identical	pass
+key_tables_identical	MMM-29943 population/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/census	identical	identical	pass
+key_tables_identical	MMM-29943 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 population/spatial	identical	identical	pass
+key_tables_identical	MMM-29943 renewal/world	identical	identical	pass
+key_tables_identical	MMM-29943 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 renewal/census	identical	identical	pass
+key_tables_identical	MMM-29943 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 renewal/starts	identical	identical	pass
+key_tables_identical	MMM-29943 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 renewal/renewals	identical	identical	pass
+key_tables_identical	MMM-29943 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMM-29943 renewal/providers	identical	identical	pass
+key_hash	MMM-29943 population	a07ab7261de0bab9	a07ab7261de0bab9	pass
+key_hash	MMM-29943 renewal	57167f5254e7913b	57167f5254e7913b	pass
+key_command	RRR-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RRR	pass
+key_command	RRR-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RRR	pass
+key_tables_identical	RRR-29944 population/world	identical	identical	pass
+key_tables_identical	RRR-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/timepoints	identical	identical	pass
+key_tables_identical	RRR-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/filtered	identical	identical	pass
+key_tables_identical	RRR-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/bedau	identical	identical	pass
+key_tables_identical	RRR-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/collapsed	identical	identical	pass
+key_tables_identical	RRR-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/assays	identical	identical	pass
+key_tables_identical	RRR-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/ledger	identical	identical	pass
+key_tables_identical	RRR-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/census	identical	identical	pass
+key_tables_identical	RRR-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 population/spatial	identical	identical	pass
+key_tables_identical	RRR-29944 renewal/world	identical	identical	pass
+key_tables_identical	RRR-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 renewal/census	identical	identical	pass
+key_tables_identical	RRR-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 renewal/starts	identical	identical	pass
+key_tables_identical	RRR-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	RRR-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRR-29944 renewal/providers	identical	identical	pass
+key_hash	RRR-29944 population	3e025111f9437109	3e025111f9437109	pass
+key_hash	RRR-29944 renewal	2b55a9c0595cb901	2b55a9c0595cb901	pass
+key_command	RRM-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RRM	pass
+key_command	RRM-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RRM	pass
+key_tables_identical	RRM-29944 population/world	identical	identical	pass
+key_tables_identical	RRM-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/timepoints	identical	identical	pass
+key_tables_identical	RRM-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/filtered	identical	identical	pass
+key_tables_identical	RRM-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/bedau	identical	identical	pass
+key_tables_identical	RRM-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/collapsed	identical	identical	pass
+key_tables_identical	RRM-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/assays	identical	identical	pass
+key_tables_identical	RRM-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/ledger	identical	identical	pass
+key_tables_identical	RRM-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/census	identical	identical	pass
+key_tables_identical	RRM-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 population/spatial	identical	identical	pass
+key_tables_identical	RRM-29944 renewal/world	identical	identical	pass
+key_tables_identical	RRM-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 renewal/census	identical	identical	pass
+key_tables_identical	RRM-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 renewal/starts	identical	identical	pass
+key_tables_identical	RRM-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	RRM-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RRM-29944 renewal/providers	identical	identical	pass
+key_hash	RRM-29944 population	d5de4bcc5614bb20	d5de4bcc5614bb20	pass
+key_hash	RRM-29944 renewal	8fd38b0d74e6476d	8fd38b0d74e6476d	pass
+key_command	RMR-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RMR	pass
+key_command	RMR-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RMR	pass
+key_tables_identical	RMR-29944 population/world	identical	identical	pass
+key_tables_identical	RMR-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/timepoints	identical	identical	pass
+key_tables_identical	RMR-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/filtered	identical	identical	pass
+key_tables_identical	RMR-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/bedau	identical	identical	pass
+key_tables_identical	RMR-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/collapsed	identical	identical	pass
+key_tables_identical	RMR-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/assays	identical	identical	pass
+key_tables_identical	RMR-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/ledger	identical	identical	pass
+key_tables_identical	RMR-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/census	identical	identical	pass
+key_tables_identical	RMR-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 population/spatial	identical	identical	pass
+key_tables_identical	RMR-29944 renewal/world	identical	identical	pass
+key_tables_identical	RMR-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 renewal/census	identical	identical	pass
+key_tables_identical	RMR-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 renewal/starts	identical	identical	pass
+key_tables_identical	RMR-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	RMR-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMR-29944 renewal/providers	identical	identical	pass
+key_hash	RMR-29944 population	0ef99914ae71fdfc	0ef99914ae71fdfc	pass
+key_hash	RMR-29944 renewal	134b185ce1886837	134b185ce1886837	pass
+key_command	RMM-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames RMM	pass
+key_command	RMM-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames RMM	pass
+key_tables_identical	RMM-29944 population/world	identical	identical	pass
+key_tables_identical	RMM-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/timepoints	identical	identical	pass
+key_tables_identical	RMM-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/filtered	identical	identical	pass
+key_tables_identical	RMM-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/bedau	identical	identical	pass
+key_tables_identical	RMM-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/collapsed	identical	identical	pass
+key_tables_identical	RMM-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/assays	identical	identical	pass
+key_tables_identical	RMM-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/ledger	identical	identical	pass
+key_tables_identical	RMM-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/census	identical	identical	pass
+key_tables_identical	RMM-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 population/spatial	identical	identical	pass
+key_tables_identical	RMM-29944 renewal/world	identical	identical	pass
+key_tables_identical	RMM-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 renewal/census	identical	identical	pass
+key_tables_identical	RMM-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 renewal/starts	identical	identical	pass
+key_tables_identical	RMM-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	RMM-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	RMM-29944 renewal/providers	identical	identical	pass
+key_hash	RMM-29944 population	375eca636f8f12b9	375eca636f8f12b9	pass
+key_hash	RMM-29944 renewal	03cec18b0b4a3fda	03cec18b0b4a3fda	pass
+key_command	MRR-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MRR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MRR	pass
+key_command	MRR-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MRR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MRR	pass
+key_tables_identical	MRR-29944 population/world	identical	identical	pass
+key_tables_identical	MRR-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/timepoints	identical	identical	pass
+key_tables_identical	MRR-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/filtered	identical	identical	pass
+key_tables_identical	MRR-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/bedau	identical	identical	pass
+key_tables_identical	MRR-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/collapsed	identical	identical	pass
+key_tables_identical	MRR-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/assays	identical	identical	pass
+key_tables_identical	MRR-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/ledger	identical	identical	pass
+key_tables_identical	MRR-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/census	identical	identical	pass
+key_tables_identical	MRR-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 population/spatial	identical	identical	pass
+key_tables_identical	MRR-29944 renewal/world	identical	identical	pass
+key_tables_identical	MRR-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 renewal/census	identical	identical	pass
+key_tables_identical	MRR-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 renewal/starts	identical	identical	pass
+key_tables_identical	MRR-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	MRR-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRR-29944 renewal/providers	identical	identical	pass
+key_hash	MRR-29944 population	d2e10b32257d5a48	d2e10b32257d5a48	pass
+key_hash	MRR-29944 renewal	38441da94eb160a0	38441da94eb160a0	pass
+key_command	MRM-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MRM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MRM	pass
+key_command	MRM-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MRM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MRM	pass
+key_tables_identical	MRM-29944 population/world	identical	identical	pass
+key_tables_identical	MRM-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/timepoints	identical	identical	pass
+key_tables_identical	MRM-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/filtered	identical	identical	pass
+key_tables_identical	MRM-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/bedau	identical	identical	pass
+key_tables_identical	MRM-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/collapsed	identical	identical	pass
+key_tables_identical	MRM-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/assays	identical	identical	pass
+key_tables_identical	MRM-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/ledger	identical	identical	pass
+key_tables_identical	MRM-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/census	identical	identical	pass
+key_tables_identical	MRM-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 population/spatial	identical	identical	pass
+key_tables_identical	MRM-29944 renewal/world	identical	identical	pass
+key_tables_identical	MRM-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 renewal/census	identical	identical	pass
+key_tables_identical	MRM-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 renewal/starts	identical	identical	pass
+key_tables_identical	MRM-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	MRM-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MRM-29944 renewal/providers	identical	identical	pass
+key_hash	MRM-29944 population	bdcd71084d97b278	bdcd71084d97b278	pass
+key_hash	MRM-29944 renewal	259d9e70a80519a1	259d9e70a80519a1	pass
+key_command	MMR-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MMR	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MMR	pass
+key_command	MMR-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MMR	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MMR	pass
+key_tables_identical	MMR-29944 population/world	identical	identical	pass
+key_tables_identical	MMR-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/timepoints	identical	identical	pass
+key_tables_identical	MMR-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/filtered	identical	identical	pass
+key_tables_identical	MMR-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/bedau	identical	identical	pass
+key_tables_identical	MMR-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/collapsed	identical	identical	pass
+key_tables_identical	MMR-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/assays	identical	identical	pass
+key_tables_identical	MMR-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/ledger	identical	identical	pass
+key_tables_identical	MMR-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/census	identical	identical	pass
+key_tables_identical	MMR-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 population/spatial	identical	identical	pass
+key_tables_identical	MMR-29944 renewal/world	identical	identical	pass
+key_tables_identical	MMR-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 renewal/census	identical	identical	pass
+key_tables_identical	MMR-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 renewal/starts	identical	identical	pass
+key_tables_identical	MMR-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	MMR-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMR-29944 renewal/providers	identical	identical	pass
+key_hash	MMR-29944 population	fb6bc09443da3f9f	fb6bc09443da3f9f	pass
+key_hash	MMR-29944 renewal	ea84711de9912eed	ea84711de9912eed	pass
+key_command	MMM-29944 population	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MMM	command study --size 96 24 --filter 144 16 1024 --sensitivity 36,64,256 --horizon 65536 --arm read_fetch --reclamation retain --extend 64 4096 --seed 29944 --frames MMM	pass
+key_command	MMM-29944 renewal	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MMM	command study --size 96 24 --grid 16 256 768 1024 --min-ticks 65536 --seed 29944 --frames MMM	pass
+key_tables_identical	MMM-29944 population/world	identical	identical	pass
+key_tables_identical	MMM-29944 population/timepoints	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/timepoints	identical	identical	pass
+key_tables_identical	MMM-29944 population/filtered	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/filtered	identical	identical	pass
+key_tables_identical	MMM-29944 population/bedau	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/bedau	identical	identical	pass
+key_tables_identical	MMM-29944 population/collapsed	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/collapsed	identical	identical	pass
+key_tables_identical	MMM-29944 population/assays	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/assays	identical	identical	pass
+key_tables_identical	MMM-29944 population/ledger	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/ledger	identical	identical	pass
+key_tables_identical	MMM-29944 population/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/census	identical	identical	pass
+key_tables_identical	MMM-29944 population/spatial	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 population/spatial	identical	identical	pass
+key_tables_identical	MMM-29944 renewal/world	identical	identical	pass
+key_tables_identical	MMM-29944 renewal/census	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 renewal/census	identical	identical	pass
+key_tables_identical	MMM-29944 renewal/starts	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 renewal/starts	identical	identical	pass
+key_tables_identical	MMM-29944 renewal/renewals	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 renewal/renewals	identical	identical	pass
+key_tables_identical	MMM-29944 renewal/providers	identical	identical	pass
+key_archive_bytes_identical	MMM-29944 renewal/providers	identical	identical	pass
+key_hash	MMM-29944 population	8ad0ab71d6d93ee0	8ad0ab71d6d93ee0	pass
+key_hash	MMM-29944 renewal	fe2968fb3023ec29	fe2968fb3023ec29	pass
+shape_recorded	RRR-rank-29941	96 24	96 24	pass
+bare_hash_equals_observer_hash	RRR-rank-29941	14e98f5e176c1a9d	14e98f5e176c1a9d	pass
+ordinary_fork_births_match	RRR-rank-29941	all	all	pass
+assayed_carriers	RRR-rank-29941	-	40	info
+spatial_carriers_equal_census_focus	RRR-rank-29941	yes	yes	pass
+renewal_census_equals_population_census	RRR-rank-29941	1	1	pass
+renewal_hash_end_equals_population	RRR-rank-29941	14e98f5e176c1a9d	14e98f5e176c1a9d	pass
+renewal_event_digest_equals_population	RRR-rank-29941	3e9da8ed1312126e	3e9da8ed1312126e	pass
+renewal_ledger_fetch_living	RRR-rank-29941	2764691	2764691	pass
+renewal_replay_hash	RRR-rank-29941	8188a323f42e5bc1	8188a323f42e5bc1	pass
+renewal_starts	RRR-rank-29941	-	64/64 confirmed, losses 0	info
+census_differs_from_key	RRR-rank-29941	-	differs	info
+shape_recorded	MMM-rank-29941	96 24	96 24	pass
+bare_hash_equals_observer_hash	MMM-rank-29941	2dd358edcfd4d165	2dd358edcfd4d165	pass
+ordinary_fork_births_match	MMM-rank-29941	all	all	pass
+assayed_carriers	MMM-rank-29941	-	26	info
+spatial_carriers_equal_census_focus	MMM-rank-29941	yes	yes	pass
+renewal_census_equals_population_census	MMM-rank-29941	1	1	pass
+renewal_hash_end_equals_population	MMM-rank-29941	2dd358edcfd4d165	2dd358edcfd4d165	pass
+renewal_event_digest_equals_population	MMM-rank-29941	223022e7e3e38261	223022e7e3e38261	pass
+renewal_ledger_fetch_living	MMM-rank-29941	2984218	2984218	pass
+renewal_replay_hash	MMM-rank-29941	160b04dd8b398b5a	160b04dd8b398b5a	pass
+renewal_starts	MMM-rank-29941	-	64/64 confirmed, losses 0	info
+census_differs_from_key	MMM-rank-29941	-	differs	info
+shape_recorded	L24-rank-29941	24 24	24 24	pass
+bare_hash_equals_observer_hash	L24-rank-29941	e423bf7896d56de0	e423bf7896d56de0	pass
+ordinary_fork_births_match	L24-rank-29941	all	all	pass
+assayed_carriers	L24-rank-29941	-	66	info
+spatial_carriers_equal_census_focus	L24-rank-29941	yes	yes	pass
+renewal_census_equals_population_census	L24-rank-29941	1	1	pass
+renewal_hash_end_equals_population	L24-rank-29941	e423bf7896d56de0	e423bf7896d56de0	pass
+renewal_event_digest_equals_population	L24-rank-29941	102f3099c46fd74a	102f3099c46fd74a	pass
+renewal_ledger_fetch_living	L24-rank-29941	551118	551118	pass
+renewal_replay_hash	L24-rank-29941	a3f7342caaba64de	a3f7342caaba64de	pass
+renewal_starts	L24-rank-29941	-	64/64 confirmed, losses 0	info
+census_differs_from_key	L24-rank-29941	-	differs	info
+shape_recorded	RRR-rank-29942	96 24	96 24	pass
+bare_hash_equals_observer_hash	RRR-rank-29942	bc8c9117d4a901aa	bc8c9117d4a901aa	pass
+ordinary_fork_births_match	RRR-rank-29942	all	all	pass
+assayed_carriers	RRR-rank-29942	-	67	info
+spatial_carriers_equal_census_focus	RRR-rank-29942	yes	yes	pass
+renewal_census_equals_population_census	RRR-rank-29942	1	1	pass
+renewal_hash_end_equals_population	RRR-rank-29942	bc8c9117d4a901aa	bc8c9117d4a901aa	pass
+renewal_event_digest_equals_population	RRR-rank-29942	8030c3a5cbdea0ab	8030c3a5cbdea0ab	pass
+renewal_ledger_fetch_living	RRR-rank-29942	2431029	2431029	pass
+renewal_replay_hash	RRR-rank-29942	34acb0bd1f9bac0c	34acb0bd1f9bac0c	pass
+renewal_starts	RRR-rank-29942	-	64/64 confirmed, losses 0	info
+census_differs_from_key	RRR-rank-29942	-	differs	info
+shape_recorded	MMM-rank-29942	96 24	96 24	pass
+bare_hash_equals_observer_hash	MMM-rank-29942	59b2dec20d9cf68d	59b2dec20d9cf68d	pass
+ordinary_fork_births_match	MMM-rank-29942	all	all	pass
+assayed_carriers	MMM-rank-29942	-	48	info
+spatial_carriers_equal_census_focus	MMM-rank-29942	yes	yes	pass
+renewal_census_equals_population_census	MMM-rank-29942	1	1	pass
+renewal_hash_end_equals_population	MMM-rank-29942	59b2dec20d9cf68d	59b2dec20d9cf68d	pass
+renewal_event_digest_equals_population	MMM-rank-29942	1dd4a93271af1cb6	1dd4a93271af1cb6	pass
+renewal_ledger_fetch_living	MMM-rank-29942	2824493	2824493	pass
+renewal_replay_hash	MMM-rank-29942	9d3dac66c280d3dc	9d3dac66c280d3dc	pass
+renewal_starts	MMM-rank-29942	-	64/64 confirmed, losses 0	info
+census_differs_from_key	MMM-rank-29942	-	differs	info
+shape_recorded	L24-rank-29942	24 24	24 24	pass
+bare_hash_equals_observer_hash	L24-rank-29942	d81a5a8993194a2d	d81a5a8993194a2d	pass
+ordinary_fork_births_match	L24-rank-29942	all	all	pass
+assayed_carriers	L24-rank-29942	-	87	info
+spatial_carriers_equal_census_focus	L24-rank-29942	yes	yes	pass
+renewal_census_equals_population_census	L24-rank-29942	1	1	pass
+renewal_hash_end_equals_population	L24-rank-29942	d81a5a8993194a2d	d81a5a8993194a2d	pass
+renewal_event_digest_equals_population	L24-rank-29942	3c4303996ec62717	3c4303996ec62717	pass
+renewal_ledger_fetch_living	L24-rank-29942	631383	631383	pass
+renewal_replay_hash	L24-rank-29942	7c80c0e42dec92d8	7c80c0e42dec92d8	pass
+renewal_starts	L24-rank-29942	-	64/64 confirmed, losses 0	info
+census_differs_from_key	L24-rank-29942	-	differs	info
+shape_recorded	RRR-rank-29943	96 24	96 24	pass
+bare_hash_equals_observer_hash	RRR-rank-29943	9aa2ccdea4e37d5a	9aa2ccdea4e37d5a	pass
+ordinary_fork_births_match	RRR-rank-29943	all	all	pass
+assayed_carriers	RRR-rank-29943	-	36	info
+spatial_carriers_equal_census_focus	RRR-rank-29943	yes	yes	pass
+renewal_census_equals_population_census	RRR-rank-29943	1	1	pass
+renewal_hash_end_equals_population	RRR-rank-29943	9aa2ccdea4e37d5a	9aa2ccdea4e37d5a	pass
+renewal_event_digest_equals_population	RRR-rank-29943	f2a2c4be1eaf165	f2a2c4be1eaf165	pass
+renewal_ledger_fetch_living	RRR-rank-29943	2828252	2828252	pass
+renewal_replay_hash	RRR-rank-29943	4f1c9cdcb88ab46d	4f1c9cdcb88ab46d	pass
+renewal_starts	RRR-rank-29943	-	64/64 confirmed, losses 0	info
+census_differs_from_key	RRR-rank-29943	-	differs	info
+shape_recorded	MMM-rank-29943	96 24	96 24	pass
+bare_hash_equals_observer_hash	MMM-rank-29943	9dff5592ec7bc69f	9dff5592ec7bc69f	pass
+ordinary_fork_births_match	MMM-rank-29943	all	all	pass
+assayed_carriers	MMM-rank-29943	-	59	info
+spatial_carriers_equal_census_focus	MMM-rank-29943	yes	yes	pass
+renewal_census_equals_population_census	MMM-rank-29943	1	1	pass
+renewal_hash_end_equals_population	MMM-rank-29943	9dff5592ec7bc69f	9dff5592ec7bc69f	pass
+renewal_event_digest_equals_population	MMM-rank-29943	dd7e1a9261d93832	dd7e1a9261d93832	pass
+renewal_ledger_fetch_living	MMM-rank-29943	2409158	2409158	pass
+renewal_replay_hash	MMM-rank-29943	70dfbeedba47a93a	70dfbeedba47a93a	pass
+renewal_starts	MMM-rank-29943	-	64/64 confirmed, losses 0	info
+census_differs_from_key	MMM-rank-29943	-	differs	info
+shape_recorded	L24-rank-29943	24 24	24 24	pass
+bare_hash_equals_observer_hash	L24-rank-29943	ca21ca8bb78d7180	ca21ca8bb78d7180	pass
+ordinary_fork_births_match	L24-rank-29943	all	all	pass
+assayed_carriers	L24-rank-29943	-	58	info
+spatial_carriers_equal_census_focus	L24-rank-29943	yes	yes	pass
+renewal_census_equals_population_census	L24-rank-29943	1	1	pass
+renewal_hash_end_equals_population	L24-rank-29943	ca21ca8bb78d7180	ca21ca8bb78d7180	pass
+renewal_event_digest_equals_population	L24-rank-29943	63e01f9faf7e75ae	63e01f9faf7e75ae	pass
+renewal_ledger_fetch_living	L24-rank-29943	741417	741417	pass
+renewal_replay_hash	L24-rank-29943	bc6001938ceeaeab	bc6001938ceeaeab	pass
+renewal_starts	L24-rank-29943	-	64/64 confirmed, losses 0	info
+census_differs_from_key	L24-rank-29943	-	differs	info
+shape_recorded	RRR-rank-29944	96 24	96 24	pass
+bare_hash_equals_observer_hash	RRR-rank-29944	a897b9a9afec6377	a897b9a9afec6377	pass
+ordinary_fork_births_match	RRR-rank-29944	all	all	pass
+assayed_carriers	RRR-rank-29944	-	48	info
+spatial_carriers_equal_census_focus	RRR-rank-29944	yes	yes	pass
+renewal_census_equals_population_census	RRR-rank-29944	1	1	pass
+renewal_hash_end_equals_population	RRR-rank-29944	a897b9a9afec6377	a897b9a9afec6377	pass
+renewal_event_digest_equals_population	RRR-rank-29944	e3aa3946f1ca6cb9	e3aa3946f1ca6cb9	pass
+renewal_ledger_fetch_living	RRR-rank-29944	2491966	2491966	pass
+renewal_replay_hash	RRR-rank-29944	481a145e732dc3e8	481a145e732dc3e8	pass
+renewal_starts	RRR-rank-29944	-	64/64 confirmed, losses 0	info
+census_differs_from_key	RRR-rank-29944	-	differs	info
+shape_recorded	MMM-rank-29944	96 24	96 24	pass
+bare_hash_equals_observer_hash	MMM-rank-29944	24f68db5e8a069fc	24f68db5e8a069fc	pass
+ordinary_fork_births_match	MMM-rank-29944	all	all	pass
+assayed_carriers	MMM-rank-29944	-	43	info
+spatial_carriers_equal_census_focus	MMM-rank-29944	yes	yes	pass
+renewal_census_equals_population_census	MMM-rank-29944	1	1	pass
+renewal_hash_end_equals_population	MMM-rank-29944	24f68db5e8a069fc	24f68db5e8a069fc	pass
+renewal_event_digest_equals_population	MMM-rank-29944	c8b613d91101f310	c8b613d91101f310	pass
+renewal_ledger_fetch_living	MMM-rank-29944	2553736	2553736	pass
+renewal_replay_hash	MMM-rank-29944	95d280954d0495f7	95d280954d0495f7	pass
+renewal_starts	MMM-rank-29944	-	64/64 confirmed, losses 0	info
+census_differs_from_key	MMM-rank-29944	-	differs	info
+shape_recorded	L24-rank-29944	24 24	24 24	pass
+bare_hash_equals_observer_hash	L24-rank-29944	4536148e628ca3b9	4536148e628ca3b9	pass
+ordinary_fork_births_match	L24-rank-29944	all	all	pass
+assayed_carriers	L24-rank-29944	-	65	info
+spatial_carriers_equal_census_focus	L24-rank-29944	yes	yes	pass
+renewal_census_equals_population_census	L24-rank-29944	1	1	pass
+renewal_hash_end_equals_population	L24-rank-29944	4536148e628ca3b9	4536148e628ca3b9	pass
+renewal_event_digest_equals_population	L24-rank-29944	3b33345fc48da6fe	3b33345fc48da6fe	pass
+renewal_ledger_fetch_living	L24-rank-29944	661958	661958	pass
+renewal_replay_hash	L24-rank-29944	9f38404b4c8b4287	9f38404b4c8b4287	pass
+renewal_starts	L24-rank-29944	-	64/64 confirmed, losses 0	info
+census_differs_from_key	L24-rank-29944	-	differs	info
+reverse_O0_identical	world	identical	identical	pass
+reverse_O0_identical	census	identical	identical	pass
+reverse_O0_identical	starts	identical	identical	pass
+reverse_O0_identical	renewals	identical	identical	pass
+reverse_O0_identical	providers	identical	identical	pass
+analysis_test	analyze.py test	0	0	pass
+timing_seconds	regression-MMM-32001	-	population 1059 + renewal 261 (committed MMM-32001 979)	info
+timing_seconds	timing-RRR-rank-29941	-	population 1059 + renewal 219 (committed MMM-32001 979)	info
+timing_seconds	timing-MMM-rank-29941	-	population 1107 + renewal 233 (committed MMM-32001 979)	info
+timing_seconds	timing-L24-rank-29941	-	population 209 + renewal 55 (committed L24-32001 249)	info
