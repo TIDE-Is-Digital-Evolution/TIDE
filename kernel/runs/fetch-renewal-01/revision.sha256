@@ -1,0 +1,8 @@
+aee9720bb735815301ac2a35f07daf0b422ef633c7b7b4a1772dd00ef384d7db  kernel/runs/fetch-renewal-01/Makefile
+4c062ebf3be5243bb85a4f59cec15f6f8fafa3b8c93b55f871802c2888be16e4  kernel/runs/fetch-renewal-01/analyze.py
+1d4b4afd0397dda597de15d69384ec537cf7a3a8a12a6e70f4924b9089bc53d2  kernel/runs/fetch-renewal-01/protocol.md
+a0db0324f2995a1b6f16c9926b042b2991875a44754180900fb4148e961e83e5  kernel/runs/fetch-renewal-01/run.py
+2cd73e52fb3e4fa9137e45bcf1747dafabec2583bcba32409abb64b98c1558fc  kernel/runs/fetch-renewal-01/study.cpp
+269e84c435c24111b3ded213a57dc48f2aeaba37c883a876bbfe3a0d74690147  kernel/src/vm.cpp
+8867ddfcf9dce0d666430f9493ce15bf8ff682407fbe0708fd67e78f46adf11c  kernel/src/vm.hpp
+2172d3d367f76d83a7e031fe0a49026e1f747c5ce4877a688e78ce7d3cf2918a  docs/research/fetch-renewal-rq.md

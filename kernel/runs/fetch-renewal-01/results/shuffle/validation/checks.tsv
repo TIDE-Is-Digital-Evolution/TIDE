@@ -1,0 +1,21 @@
+check	world	passed	detail
+fixtures	-	1	ok
+world	L64-29941	1	study tables equal committed; identity replicate equals study depths
+world	L48-29941	1	study tables equal committed; identity replicate equals study depths
+world	L32-29941	1	study tables equal committed; identity replicate equals study depths
+world	L24-29941	1	study tables equal committed; identity replicate equals study depths
+world	L64-29942	1	study tables equal committed; identity replicate equals study depths
+world	L48-29942	1	study tables equal committed; identity replicate equals study depths
+world	L32-29942	1	study tables equal committed; identity replicate equals study depths
+world	L24-29942	1	study tables equal committed; identity replicate equals study depths
+world	L64-29943	1	study tables equal committed; identity replicate equals study depths
+world	L48-29943	1	study tables equal committed; identity replicate equals study depths
+world	L32-29943	1	study tables equal committed; identity replicate equals study depths
+world	L24-29943	1	study tables equal committed; identity replicate equals study depths
+world	L64-29944	1	study tables equal committed; identity replicate equals study depths
+world	L48-29944	1	study tables equal committed; identity replicate equals study depths
+world	L32-29944	1	study tables equal committed; identity replicate equals study depths
+world	L24-29944	1	study tables equal committed; identity replicate equals study depths
+reverse_O0	L32-29941-reverse	1	null tables equal the -O2 forward run, timing column excluded
+reverse_O0	L24-29941-reverse	1	null tables equal the -O2 forward run, timing column excluded
+analysis_test	-	1	ok

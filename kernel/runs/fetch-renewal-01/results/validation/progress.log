@@ -1,0 +1,22 @@
+2026-11-28T11:49:50Z	fixtures exit 0
+2026-11-28T11:49:57Z	L24-29941 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:50:08Z	L32-29941 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:50:47Z	L48-29941 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:03Z	L48-29942 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:12Z	L32-29942 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:19Z	L24-29942 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:38Z	L64-29941 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:44Z	L64-29942 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:46Z	L32-29943 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:51:52Z	L24-29943 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:52:13Z	L48-29943 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:52:32Z	L32-29944 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:52:36Z	L24-29944 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:52:41Z	L48-29944 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:53:08Z	L64-29943 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T11:53:17Z	L64-29944 {'census': 1, 'hash_end': 1, 'event_digest': 1, 'ledger': 1, 'replay': 1}
+2026-11-28T12:03:57Z	L64-29941-reverse same=True
+2026-11-28T12:03:57Z	L48-29941-reverse same=True
+2026-11-28T12:03:57Z	L32-29941-reverse same=True
+2026-11-28T12:03:57Z	L24-29941-reverse same=True
+2026-11-28T12:03:57Z	validation passed

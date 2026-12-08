@@ -1,0 +1,5 @@
+block	group	endpoints	attribution	reliable	guard	classes	relative_orientation
+A	genotype	E2 E3	Partly arbitration	1	-	bearing E2: Negligible; bearing E3: Opposing; placement E2: Inconclusive; placement E3: Opposing; arbitration E2: Contributing; arbitration E3: Principal	I_BP E2: Inconclusive; I_BP E3: Present (-)
+A	relationship	F5	Partly arbitration	1	-	bearing F5: Inconclusive; placement F5: Inconclusive; arbitration F5: Contributing	I_BP F5: Absent
+B	genotype	E2 E3	Mainly arbitration	1	-	bearing E2: Principal; bearing E3: Inconclusive; placement E2: Inconclusive; placement E3: Principal; arbitration E2: Principal; arbitration E3: Principal	I_BP E2: Inconclusive; I_BP E3: Inconclusive
+B	relationship	F5	Shared (bearing, arbitration)	1	-	bearing F5: Principal; placement F5: Negligible; arbitration F5: Principal	I_BP F5: Inconclusive

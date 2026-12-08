@@ -1,0 +1,426 @@
+control	arbitration_winner	RRR key T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR key T=(3,2)	ENSW	ENSW
+control	arbitration_winner	RRR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(3,2)	ENSW	ENSW
+control	rank_versus_key	RRR T=(3,2)	same	same
+control	arbitration_winner	RRR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN
+control	arbitration_order	RRR key T=(0,2)	NSWE	NSWE
+control	arbitration_winner	RRR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(0,2)	ENSW	ENSW
+control	rank_versus_key	RRR T=(0,2)	differ	differ
+control	arbitration_winner	RRR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW
+control	arbitration_order	RRR key T=(6,2)	WENS	WENS
+control	arbitration_winner	RRR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(6,2)	ENSW	ENSW
+control	rank_versus_key	RRR T=(6,2)	differ	differ
+control	arbitration_winner	RRR key T=(3,0)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	RRR key T=(3,0)	ESNW	ESNW
+control	arbitration_winner	RRR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(3,0)	ENSW	ENSW
+control	rank_versus_key	RRR T=(3,0)	differ	differ
+control	arbitration_winner	RRR key T=(3,4)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	RRR key T=(3,4)	ESNW	ESNW
+control	arbitration_winner	RRR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(3,4)	ENSW	ENSW
+control	rank_versus_key	RRR T=(3,4)	differ	differ
+control	arbitration_winner	RRR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RRR key T=(0,0)	SNWE	SNWE
+control	arbitration_winner	RRR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(0,0)	ENSW	ENSW
+control	rank_versus_key	RRR T=(0,0)	differ	differ
+control	arbitration_winner	RRR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RRR key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	RRR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(0,4)	ENSW	ENSW
+control	rank_versus_key	RRR T=(0,4)	differ	differ
+control	arbitration_winner	RRR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RRR key T=(6,0)	WESN	WESN
+control	arbitration_winner	RRR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(6,0)	ENSW	ENSW
+control	rank_versus_key	RRR T=(6,0)	differ	differ
+control	arbitration_winner	RRR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RRR key T=(6,4)	WESN	WESN
+control	arbitration_winner	RRR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RRR rank T=(6,4)	ENSW	ENSW
+control	rank_versus_key	RRR T=(6,4)	differ	differ
+control	arbitration_winner	RRM key T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM key T=(3,2)	NEWS	NEWS
+control	arbitration_winner	RRM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(3,2)	NEWS	NEWS
+control	rank_versus_key	RRM T=(3,2)	same	same
+control	arbitration_winner	RRM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	RRM key T=(0,2)	NWES	NWES
+control	arbitration_winner	RRM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(0,2)	NEWS	NEWS
+control	rank_versus_key	RRM T=(0,2)	differ	differ
+control	arbitration_winner	RRM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	RRM key T=(6,2)	NWES	NWES
+control	arbitration_winner	RRM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(6,2)	NEWS	NEWS
+control	rank_versus_key	RRM T=(6,2)	differ	differ
+control	arbitration_winner	RRM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE
+control	arbitration_order	RRM key T=(3,0)	EWSN	EWSN
+control	arbitration_winner	RRM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(3,0)	NEWS	NEWS
+control	rank_versus_key	RRM T=(3,0)	differ	differ
+control	arbitration_winner	RRM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS
+control	arbitration_order	RRM key T=(3,4)	SNEW	SNEW
+control	arbitration_winner	RRM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(3,4)	NEWS	NEWS
+control	rank_versus_key	RRM T=(3,4)	differ	differ
+control	arbitration_winner	RRM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RRM key T=(0,0)	WESN	WESN
+control	arbitration_winner	RRM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(0,0)	NEWS	NEWS
+control	rank_versus_key	RRM T=(0,0)	differ	differ
+control	arbitration_winner	RRM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RRM key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	RRM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(0,4)	NEWS	NEWS
+control	rank_versus_key	RRM T=(0,4)	differ	differ
+control	arbitration_winner	RRM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RRM key T=(6,0)	WESN	WESN
+control	arbitration_winner	RRM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(6,0)	NEWS	NEWS
+control	rank_versus_key	RRM T=(6,0)	differ	differ
+control	arbitration_winner	RRM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RRM key T=(6,4)	SNWE	SNWE
+control	arbitration_winner	RRM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RRM rank T=(6,4)	NEWS	NEWS
+control	rank_versus_key	RRM T=(6,4)	differ	differ
+control	arbitration_winner	RMR key T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR key T=(3,2)	ENSW	ENSW
+control	arbitration_winner	RMR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(3,2)	ENSW	ENSW
+control	rank_versus_key	RMR T=(3,2)	same	same
+control	arbitration_winner	RMR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN
+control	arbitration_order	RMR key T=(0,2)	NSWE	NSWE
+control	arbitration_winner	RMR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(0,2)	ENSW	ENSW
+control	rank_versus_key	RMR T=(0,2)	differ	differ
+control	arbitration_winner	RMR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW
+control	arbitration_order	RMR key T=(6,2)	WENS	WENS
+control	arbitration_winner	RMR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(6,2)	ENSW	ENSW
+control	rank_versus_key	RMR T=(6,2)	differ	differ
+control	arbitration_winner	RMR key T=(3,0)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	RMR key T=(3,0)	ESNW	ESNW
+control	arbitration_winner	RMR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(3,0)	ENSW	ENSW
+control	rank_versus_key	RMR T=(3,0)	differ	differ
+control	arbitration_winner	RMR key T=(3,4)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	RMR key T=(3,4)	ESNW	ESNW
+control	arbitration_winner	RMR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(3,4)	ENSW	ENSW
+control	rank_versus_key	RMR T=(3,4)	differ	differ
+control	arbitration_winner	RMR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RMR key T=(0,0)	SNWE	SNWE
+control	arbitration_winner	RMR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(0,0)	ENSW	ENSW
+control	rank_versus_key	RMR T=(0,0)	differ	differ
+control	arbitration_winner	RMR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RMR key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	RMR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(0,4)	ENSW	ENSW
+control	rank_versus_key	RMR T=(0,4)	differ	differ
+control	arbitration_winner	RMR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RMR key T=(6,0)	WESN	WESN
+control	arbitration_winner	RMR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(6,0)	ENSW	ENSW
+control	rank_versus_key	RMR T=(6,0)	differ	differ
+control	arbitration_winner	RMR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RMR key T=(6,4)	WESN	WESN
+control	arbitration_winner	RMR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	RMR rank T=(6,4)	ENSW	ENSW
+control	rank_versus_key	RMR T=(6,4)	differ	differ
+control	arbitration_winner	RMM key T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM key T=(3,2)	NEWS	NEWS
+control	arbitration_winner	RMM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(3,2)	NEWS	NEWS
+control	rank_versus_key	RMM T=(3,2)	same	same
+control	arbitration_winner	RMM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	RMM key T=(0,2)	NWES	NWES
+control	arbitration_winner	RMM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(0,2)	NEWS	NEWS
+control	rank_versus_key	RMM T=(0,2)	differ	differ
+control	arbitration_winner	RMM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	RMM key T=(6,2)	NWES	NWES
+control	arbitration_winner	RMM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(6,2)	NEWS	NEWS
+control	rank_versus_key	RMM T=(6,2)	differ	differ
+control	arbitration_winner	RMM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE
+control	arbitration_order	RMM key T=(3,0)	EWSN	EWSN
+control	arbitration_winner	RMM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(3,0)	NEWS	NEWS
+control	rank_versus_key	RMM T=(3,0)	differ	differ
+control	arbitration_winner	RMM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS
+control	arbitration_order	RMM key T=(3,4)	SNEW	SNEW
+control	arbitration_winner	RMM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(3,4)	NEWS	NEWS
+control	rank_versus_key	RMM T=(3,4)	differ	differ
+control	arbitration_winner	RMM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RMM key T=(0,0)	WESN	WESN
+control	arbitration_winner	RMM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(0,0)	NEWS	NEWS
+control	rank_versus_key	RMM T=(0,0)	differ	differ
+control	arbitration_winner	RMM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RMM key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	RMM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(0,4)	NEWS	NEWS
+control	rank_versus_key	RMM T=(0,4)	differ	differ
+control	arbitration_winner	RMM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	RMM key T=(6,0)	WESN	WESN
+control	arbitration_winner	RMM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(6,0)	NEWS	NEWS
+control	rank_versus_key	RMM T=(6,0)	differ	differ
+control	arbitration_winner	RMM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	RMM key T=(6,4)	SNWE	SNWE
+control	arbitration_winner	RMM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	RMM rank T=(6,4)	NEWS	NEWS
+control	rank_versus_key	RMM T=(6,4)	differ	differ
+control	arbitration_winner	MRR key T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR key T=(3,2)	ENSW	ENSW
+control	arbitration_winner	MRR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(3,2)	ENSW	ENSW
+control	rank_versus_key	MRR T=(3,2)	same	same
+control	arbitration_winner	MRR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN
+control	arbitration_order	MRR key T=(0,2)	NSWE	NSWE
+control	arbitration_winner	MRR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(0,2)	ENSW	ENSW
+control	rank_versus_key	MRR T=(0,2)	differ	differ
+control	arbitration_winner	MRR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW
+control	arbitration_order	MRR key T=(6,2)	WENS	WENS
+control	arbitration_winner	MRR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(6,2)	ENSW	ENSW
+control	rank_versus_key	MRR T=(6,2)	differ	differ
+control	arbitration_winner	MRR key T=(3,0)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	MRR key T=(3,0)	ESNW	ESNW
+control	arbitration_winner	MRR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(3,0)	ENSW	ENSW
+control	rank_versus_key	MRR T=(3,0)	differ	differ
+control	arbitration_winner	MRR key T=(3,4)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	MRR key T=(3,4)	ESNW	ESNW
+control	arbitration_winner	MRR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(3,4)	ENSW	ENSW
+control	rank_versus_key	MRR T=(3,4)	differ	differ
+control	arbitration_winner	MRR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MRR key T=(0,0)	SNWE	SNWE
+control	arbitration_winner	MRR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(0,0)	ENSW	ENSW
+control	rank_versus_key	MRR T=(0,0)	differ	differ
+control	arbitration_winner	MRR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MRR key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	MRR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(0,4)	ENSW	ENSW
+control	rank_versus_key	MRR T=(0,4)	differ	differ
+control	arbitration_winner	MRR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MRR key T=(6,0)	WESN	WESN
+control	arbitration_winner	MRR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(6,0)	ENSW	ENSW
+control	rank_versus_key	MRR T=(6,0)	differ	differ
+control	arbitration_winner	MRR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MRR key T=(6,4)	WESN	WESN
+control	arbitration_winner	MRR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MRR rank T=(6,4)	ENSW	ENSW
+control	rank_versus_key	MRR T=(6,4)	differ	differ
+control	arbitration_winner	MRM key T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM key T=(3,2)	NEWS	NEWS
+control	arbitration_winner	MRM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(3,2)	NEWS	NEWS
+control	rank_versus_key	MRM T=(3,2)	same	same
+control	arbitration_winner	MRM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	MRM key T=(0,2)	NWES	NWES
+control	arbitration_winner	MRM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(0,2)	NEWS	NEWS
+control	rank_versus_key	MRM T=(0,2)	differ	differ
+control	arbitration_winner	MRM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	MRM key T=(6,2)	NWES	NWES
+control	arbitration_winner	MRM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(6,2)	NEWS	NEWS
+control	rank_versus_key	MRM T=(6,2)	differ	differ
+control	arbitration_winner	MRM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE
+control	arbitration_order	MRM key T=(3,0)	EWSN	EWSN
+control	arbitration_winner	MRM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(3,0)	NEWS	NEWS
+control	rank_versus_key	MRM T=(3,0)	differ	differ
+control	arbitration_winner	MRM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS
+control	arbitration_order	MRM key T=(3,4)	SNEW	SNEW
+control	arbitration_winner	MRM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(3,4)	NEWS	NEWS
+control	rank_versus_key	MRM T=(3,4)	differ	differ
+control	arbitration_winner	MRM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MRM key T=(0,0)	WESN	WESN
+control	arbitration_winner	MRM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(0,0)	NEWS	NEWS
+control	rank_versus_key	MRM T=(0,0)	differ	differ
+control	arbitration_winner	MRM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MRM key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	MRM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(0,4)	NEWS	NEWS
+control	rank_versus_key	MRM T=(0,4)	differ	differ
+control	arbitration_winner	MRM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MRM key T=(6,0)	WESN	WESN
+control	arbitration_winner	MRM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(6,0)	NEWS	NEWS
+control	rank_versus_key	MRM T=(6,0)	differ	differ
+control	arbitration_winner	MRM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MRM key T=(6,4)	SNWE	SNWE
+control	arbitration_winner	MRM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MRM rank T=(6,4)	NEWS	NEWS
+control	rank_versus_key	MRM T=(6,4)	differ	differ
+control	arbitration_winner	MMR key T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR key T=(3,2)	ENSW	ENSW
+control	arbitration_winner	MMR rank T=(3,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(3,2)	ENSW	ENSW
+control	rank_versus_key	MMR T=(3,2)	same	same
+control	arbitration_winner	MMR key T=(0,2)	NNSNNWNSNSN	NNSNNWNSNSN
+control	arbitration_order	MMR key T=(0,2)	NSWE	NSWE
+control	arbitration_winner	MMR rank T=(0,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(0,2)	ENSW	ENSW
+control	rank_versus_key	MMR T=(0,2)	differ	differ
+control	arbitration_winner	MMR key T=(6,2)	ENEEWWWWWWW	ENEEWWWWWWW
+control	arbitration_order	MMR key T=(6,2)	WENS	WENS
+control	arbitration_winner	MMR rank T=(6,2)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(6,2)	ENSW	ENSW
+control	rank_versus_key	MMR T=(6,2)	differ	differ
+control	arbitration_winner	MMR key T=(3,0)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	MMR key T=(3,0)	ESNW	ESNW
+control	arbitration_winner	MMR rank T=(3,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(3,0)	ENSW	ENSW
+control	rank_versus_key	MMR T=(3,0)	differ	differ
+control	arbitration_winner	MMR key T=(3,4)	ESEENEESSEE	ESEENEESSEE
+control	arbitration_order	MMR key T=(3,4)	ESNW	ESNW
+control	arbitration_winner	MMR rank T=(3,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(3,4)	ENSW	ENSW
+control	rank_versus_key	MMR T=(3,4)	differ	differ
+control	arbitration_winner	MMR key T=(0,0)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MMR key T=(0,0)	SNWE	SNWE
+control	arbitration_winner	MMR rank T=(0,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(0,0)	ENSW	ENSW
+control	rank_versus_key	MMR T=(0,0)	differ	differ
+control	arbitration_winner	MMR key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MMR key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	MMR rank T=(0,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(0,4)	ENSW	ENSW
+control	rank_versus_key	MMR T=(0,4)	differ	differ
+control	arbitration_winner	MMR key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MMR key T=(6,0)	WESN	WESN
+control	arbitration_winner	MMR rank T=(6,0)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(6,0)	ENSW	ENSW
+control	rank_versus_key	MMR T=(6,0)	differ	differ
+control	arbitration_winner	MMR key T=(6,4)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MMR key T=(6,4)	WESN	WESN
+control	arbitration_winner	MMR rank T=(6,4)	ENEENEESNEE	ENEENEESNEE
+control	arbitration_order	MMR rank T=(6,4)	ENSW	ENSW
+control	rank_versus_key	MMR T=(6,4)	differ	differ
+control	arbitration_winner	MMM key T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM key T=(3,2)	NEWS	NEWS
+control	arbitration_winner	MMM rank T=(3,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(3,2)	NEWS	NEWS
+control	rank_versus_key	MMM T=(3,2)	same	same
+control	arbitration_winner	MMM key T=(0,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	MMM key T=(0,2)	NWES	NWES
+control	arbitration_winner	MMM rank T=(0,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(0,2)	NEWS	NEWS
+control	rank_versus_key	MMM T=(0,2)	differ	differ
+control	arbitration_winner	MMM key T=(6,2)	NNENNWNWNWN	NNENNWNWNWN
+control	arbitration_order	MMM key T=(6,2)	NWES	NWES
+control	arbitration_winner	MMM rank T=(6,2)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(6,2)	NEWS	NEWS
+control	rank_versus_key	MMM T=(6,2)	differ	differ
+control	arbitration_winner	MMM key T=(3,0)	ESEEWEEWWEE	ESEEWEEWWEE
+control	arbitration_order	MMM key T=(3,0)	EWSN	EWSN
+control	arbitration_winner	MMM rank T=(3,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(3,0)	NEWS	NEWS
+control	rank_versus_key	MMM T=(3,0)	differ	differ
+control	arbitration_winner	MMM key T=(3,4)	NSSSNENSSSS	NSSSNENSSSS
+control	arbitration_order	MMM key T=(3,4)	SNEW	SNEW
+control	arbitration_winner	MMM rank T=(3,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(3,4)	NEWS	NEWS
+control	rank_versus_key	MMM T=(3,4)	differ	differ
+control	arbitration_winner	MMM key T=(0,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MMM key T=(0,0)	WESN	WESN
+control	arbitration_winner	MMM rank T=(0,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(0,0)	NEWS	NEWS
+control	rank_versus_key	MMM T=(0,0)	differ	differ
+control	arbitration_winner	MMM key T=(0,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MMM key T=(0,4)	SNWE	SNWE
+control	arbitration_winner	MMM rank T=(0,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(0,4)	NEWS	NEWS
+control	rank_versus_key	MMM T=(0,4)	differ	differ
+control	arbitration_winner	MMM key T=(6,0)	ESEEWWWWWWW	ESEEWWWWWWW
+control	arbitration_order	MMM key T=(6,0)	WESN	WESN
+control	arbitration_winner	MMM rank T=(6,0)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(6,0)	NEWS	NEWS
+control	rank_versus_key	MMM T=(6,0)	differ	differ
+control	arbitration_winner	MMM key T=(6,4)	NSSSNWNSSSS	NSSSNWNSSSS
+control	arbitration_order	MMM key T=(6,4)	SNWE	SNWE
+control	arbitration_winner	MMM rank T=(6,4)	NNENNENWNEN	NNENNENWNEN
+control	arbitration_order	MMM rank T=(6,4)	NEWS	NEWS
+control	rank_versus_key	MMM T=(6,4)	differ	differ
+control	narrow_torus	RRR key 1x5 torus	built	built
+control	narrow_torus	RRR key 2x5 torus	built	built
+control	narrow_torus	RRR key 5x1 torus	built	built
+control	narrow_torus	RRR key 5x2 torus	built	built
+control	narrow_torus	RRR key 2x2 torus	built	built
+control	narrow_torus	RRR key 3x3 torus	built	built
+control	narrow_torus	RRR key 3x5 torus	built	built
+control	narrow_torus	RRR key 5x3 torus	built	built
+control	narrow_torus	RRR key 7x5 torus	built	built
+control	narrow_torus	RRR key 1x1 bounded	built	built
+control	narrow_torus	RRR key 2x2 bounded	built	built
+control	narrow_torus	RRR key 2x5 bounded	built	built
+control	narrow_torus	MMM key 1x5 torus	built	built
+control	narrow_torus	MMM key 2x5 torus	built	built
+control	narrow_torus	MMM key 5x1 torus	built	built
+control	narrow_torus	MMM key 5x2 torus	built	built
+control	narrow_torus	MMM key 2x2 torus	built	built
+control	narrow_torus	MMM key 3x3 torus	built	built
+control	narrow_torus	MMM key 3x5 torus	built	built
+control	narrow_torus	MMM key 5x3 torus	built	built
+control	narrow_torus	MMM key 7x5 torus	built	built
+control	narrow_torus	MMM key 1x1 bounded	built	built
+control	narrow_torus	MMM key 2x2 bounded	built	built
+control	narrow_torus	MMM key 2x5 bounded	built	built
+control	narrow_torus	RRR rank 1x5 torus	refused	refused
+control	narrow_torus	RRR rank 2x5 torus	refused	refused
+control	narrow_torus	RRR rank 5x1 torus	refused	refused
+control	narrow_torus	RRR rank 5x2 torus	refused	refused
+control	narrow_torus	RRR rank 2x2 torus	refused	refused
+control	narrow_torus	RRR rank 3x3 torus	built	built
+control	narrow_torus	RRR rank 3x5 torus	built	built
+control	narrow_torus	RRR rank 5x3 torus	built	built
+control	narrow_torus	RRR rank 7x5 torus	built	built
+control	narrow_torus	RRR rank 1x1 bounded	built	built
+control	narrow_torus	RRR rank 2x2 bounded	built	built
+control	narrow_torus	RRR rank 2x5 bounded	built	built
+control	narrow_torus	MMM rank 1x5 torus	refused	refused
+control	narrow_torus	MMM rank 2x5 torus	refused	refused
+control	narrow_torus	MMM rank 5x1 torus	refused	refused
+control	narrow_torus	MMM rank 5x2 torus	refused	refused
+control	narrow_torus	MMM rank 2x2 torus	refused	refused
+control	narrow_torus	MMM rank 3x3 torus	built	built
+control	narrow_torus	MMM rank 3x5 torus	built	built
+control	narrow_torus	MMM rank 5x3 torus	built	built
+control	narrow_torus	MMM rank 7x5 torus	built	built
+control	narrow_torus	MMM rank 1x1 bounded	built	built
+control	narrow_torus	MMM rank 2x2 bounded	built	built
+control	narrow_torus	MMM rank 2x5 bounded	built	built
+hash	RRR	key	fe837ed0174e3d77	5295b479df1ba700
+hash	RRM	key	75f24bbbe015bd6d	5cb397237fdca964
+hash	RMR	key	9ec68355af39350d	ef7d955c19c4f483
+hash	RMM	key	2e18ad9fdd1653dc	23f89636798ecc9e
+hash	MRR	key	a93f7de835ba3c74	5d8414439cf65c0d
+hash	MRM	key	07c4dac4fc9308c5	de33da0c95551788
+hash	MMR	key	1c0e66adc15882a5	62255350f7d9fccc
+hash	MMM	key	1864c296f066bdd4	51301b1922e27faf
+hash	RRR	rank	a822ba5eeddd2c7a	dc9dac769b6fcf9e
+hash	RRM	rank	c7b23dbadf71263a	69e04c74e5f9c5c5
+hash	RMR	rank	2b0d5a8a7e8b631a	11bd2f38ed2ceb3f
+hash	RMM	rank	fcd798aa4ce9621b	2cf65d225178e11b
+hash	MRR	rank	77ed873333186cab	51f3e9bd70429ee9
+hash	MRM	rank	45d158efd0d38f0a	c5b5c4773775ae58
+hash	MMR	rank	69331a1ce7f0242a	03aa8a50ce79fe02
+hash	MMM	rank	26e3490bcbd22acb	608f22c1f5bdfc5b
+control	hash_distinct	tick 0	16	16
+control	hash_distinct	tick 512	16	16

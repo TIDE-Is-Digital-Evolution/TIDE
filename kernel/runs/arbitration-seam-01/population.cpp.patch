@@ -1,0 +1,38 @@
+--- study.cpp
++++ study.cpp
+@@ -70,7 +70,7 @@
+ }
+ 
+ struct Settings {
+-    std::string arm, reclamation = "retain", out, focus = "RCCCJD", frames = "RRR";
++    std::string arm, reclamation = "retain", out, focus = "RCCCJD", frames = "RRR", arbitration = "key";
+     int width = 32, height = 32, seed = 0;
+     long horizon = 1L << 22;
+     unsigned mutation = 20000;
+@@ -97,12 +97,18 @@
+     auto pick = [&](size_t k) { return f[k] == 'M' ? Frame::mirrored : Frame::reference; };
+     c.bearing_frame = pick(0); c.placement_frame = pick(1); c.arbitration_frame = pick(2);
+ }
++// arbitration-seam-01: the arbitration form, the v1 coordinate key or the rank form.
++void set_arbitration(Config& c, const std::string& a) {
++    require(a == "key" || a == "rank", "--arbitration takes key or rank");
++    c.arbitration = a == "rank" ? Arbitration::direction_rank : Arbitration::coordinate_priority;
++}
+ World initial(const Settings& s) {
+     Config c;
+     c.width = s.width; c.height = s.height; c.boundary = Boundary::torus;
+     c.placement = Placement::first_free; c.max_age = 80; c.mutation_ppm = s.mutation;
+     c.access = s.access(); c.reclamation = s.policy(); c.seed = static_cast<Tick>(s.seed);
+     set_frames(c, s.frames);
++    set_arbitration(c, s.arbitration);
+     World w(c);
+     w.seed_site(w.index(s.width / 4, s.height / 2), "R..CLD");
+     return w;
+@@ -1049,6 +1055,7 @@
+             else if (a == "--out") s.out = next();
+             else if (a == "--bare") bare = true;
+             else if (a == "--frames") s.frames = next();
++            else if (a == "--arbitration") s.arbitration = next();
+             else throw std::invalid_argument("unknown argument " + a);
+         }
+         s.access(); s.policy();

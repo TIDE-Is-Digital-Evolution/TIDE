@@ -1,0 +1,6 @@
+verdict	result	detail
+persistence	Not supported	48x12 E1: Inconclusive; 48x12 E2: Nearer M; 48x12 E3: Nearer M; 96x24 E1: Nearer M; 96x24 E2: Beyond M; 96x24 E3: Beyond M; 128x32 E1: Nearer M; 128x32 E2: Nearer M; 128x32 E3: Nearer M
+relationship	Not supported	48x12 F5: Nearer M; 48x12 F1: Inconclusive; 96x24 F5: Beyond M; 96x24 F1: Inconclusive; 128x32 F5: Beyond M; 128x32 F1: Inconclusive; renewed loss starts 0
+short_side_like	0	96x24 and 128x32 Nearer R or Beyond R on E2 and E3
+long_side_like	0	48x12 Nearer R and 96x24 Beyond M on E2 and E3
+other_shape_effect	1	a verdict Not supported and neither label

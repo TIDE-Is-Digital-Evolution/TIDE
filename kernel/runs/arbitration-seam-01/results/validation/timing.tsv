@@ -1,0 +1,5 @@
+world	population_seconds	renewal_seconds	total_seconds	committed_world	committed_seconds
+regression-MMM-32001	1059.2	260.7	1319.9	MMM-32001	979.1
+timing-RRR-rank-29941	1058.9	218.7	1277.6	MMM-32001	979.1
+timing-MMM-rank-29941	1106.9	233.3	1340.2	MMM-32001	979.1
+timing-L24-rank-29941	209.4	54.6	264.0	L24-32001	248.6

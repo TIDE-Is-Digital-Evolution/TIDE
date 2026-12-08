@@ -1,0 +1,7 @@
+command	shuffle --size 24 24 --grid 256 4096 12288 16384 --seed 32011 --reps 100
+revision	529c5ec6a17cfc36a099288b232da1802461a335
+exit	0
+hash_stop	1ed6acea9d4b5789
+seconds	79.9
+study_tables_match_committed	1
+stderr	

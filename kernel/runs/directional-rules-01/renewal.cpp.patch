@@ -1,0 +1,31 @@
+--- study.cpp
++++ study.cpp
+@@ -74,12 +74,20 @@
+     long min_ticks = 0;    // run at least this many ticks (validation: lattice-size's 2^16 horizon)
+     long max_ticks = 1L << 22;
+     bool reverse = false;
++    std::string frames = "RRR";
+ };
++// directional-rules-01: the frames of the bearing, placement and arbitration rules, R or M each.
++void set_frames(Config& c, const std::string& f) {
++    require(f.size() == 3 && f.find_first_not_of("RM") == std::string::npos, "--frames takes three of R and M");
++    auto pick = [&](size_t k) { return f[k] == 'M' ? Frame::mirrored : Frame::reference; };
++    c.bearing_frame = pick(0); c.placement_frame = pick(1); c.arbitration_frame = pick(2);
++}
+ World initial(const Settings& s) {
+     Config c;
+     c.width = s.width; c.height = s.height; c.boundary = Boundary::torus;
+     c.placement = Placement::first_free; c.max_age = 80; c.mutation_ppm = 20000;
+     c.access = {true, true}; c.reclamation = Reclamation::retain; c.seed = static_cast<Tick>(s.seed);
++    set_frames(c, s.frames);
+     World w(c);
+     w.seed_site(w.index(s.width / 4, s.height / 2), "R..CLD");
+     return w;
+@@ -764,6 +772,7 @@
+             else if (a == "--max-depth") s.max_depth = std::stoi(next());
+             else if (a == "--min-ticks") s.min_ticks = std::stol(next());
+             else if (a == "--reverse") s.reverse = true;
++            else if (a == "--frames") s.frames = next();
+             else if (a == "--out") s.out = next();
+             else throw std::invalid_argument("unknown argument " + a);
+         }

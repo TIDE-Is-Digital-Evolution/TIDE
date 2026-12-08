@@ -1,0 +1,7 @@
+command	study --size 64 64 --grid 256 4096 12288 16384 --seed 32011
+revision	092b0c61ffdf21532484628507d391a3801543b8
+exit	0
+hash_stop	9b0acd5e0447cfee
+seconds	477.2
+stderr	
+census_matches_lattice_size	1

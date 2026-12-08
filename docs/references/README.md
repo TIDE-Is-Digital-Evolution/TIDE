@@ -1,8 +1,8 @@
 # Cached Research References
 
-Retrieved and verified: 2026-11-15; decay and mobility additions 2026-11-17; genome-length additions 2026-11-18; earlier downloads registered 2026-11-19.
+Retrieved and verified: 2026-11-15; decay and mobility additions 2026-11-17; genome-length additions 2026-11-18; earlier downloads registered 2026-11-19; habitat-shape additions 2026-12-03.
 
-The manifest lists **83 distinct PDFs**. Read local copies before downloading again. The [manifest](manifest.json) records source URLs, versions, byte counts, page counts, and SHA-256 hashes. Original downloaded bytes are preserved.
+The manifest lists **92 distinct PDFs**. Read local copies before downloading again. The [manifest](manifest.json) records source URLs, versions, byte counts, page counts, and SHA-256 hashes. Original downloaded bytes are preserved.
 
 Reference PDFs are local-only and ignored by Git. Public availability is not treated as a redistribution license. The generated review PDF is a separate authored artifact.
 
@@ -208,3 +208,17 @@ Read for the [lattice-size RQ draft](../research/lattice-size-rq.md). Boerlijst 
 | --- | --- | ---: | --- |
 | [Stochastic models of population extinction](pdf/ovaskainen-meerson-2010-stochastic-extinction-v1.pdf) | arXiv:1008.1162v1, 6 August 2010; preprint of a review in Trends in Ecology & Evolution 25 (2010) | 42 | [Source](https://arxiv.org/pdf/1008.1162v1) |
 | [Parasites Sustain and Enhance RNA-Like Replicators through Spatial Self-Organisation](pdf/colizzi-hogeweg-2016-parasites-spatial-self-organisation.pdf) | Published article, PLoS Computational Biology 12(4):e1004902 (2016), CC BY | 17 | [Source](https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1004902&type=printable) · [Article](https://doi.org/10.1371/journal.pcbi.1004902) |
+
+## Habitat shape at a fixed area (2026-12-03)
+
+Read for the [habitat-shape search](../research/habitat-shape-prior-work.md), after strip-lattice-01 was reported.
+
+| Source | Version | Pages | Online source |
+| --- | --- | ---: | --- |
+| [Numerically Exploring Habitat Fragmentation Effects on Populations Using Cell-Based Coupled Map Lattices](pdf/bevers-flather-1999-habitat-fragmentation-coupled-map-lattices.pdf) | Published article, Theoretical Population Biology 55(1):61-76 (1999), DOI 10.1006/tpbi.1998.1392; publisher PDF hosted by USDA Forest Service Treesearch | 16 | [Source](https://research.fs.usda.gov/download/treesearch/23813.pdf) |
+| [Mathematical analysis of the optimal habitat configurations for species persistence](pdf/roques-hamel-2007-optimal-habitat-configurations.pdf) | Author-hosted manuscript (rh.dvi, created 23 May 2007; HAL hal-00149538); published article Mathematical Biosciences 210(1):34-59 (2007), DOI 10.1016/j.mbs.2007.05.007 | 28 | [Source](https://www.i2m.univ-amu.fr/perso/francois.hamel/rh.pdf) |
+| [The Effect of Dispersal Patterns on Stream Populations](pdf/lutscher-pachepsky-lewis-2005-dispersal-stream-populations.pdf) | Published article, SIAM Review 47(4):749-772 (2005), DOI 10.1137/050636152; publisher PDF deposited in the University of Alberta repository | 24 | [Source](https://ualberta.scholaris.ca/bitstreams/180be11c-7f4d-4c8d-b8c1-2b8530ab3125/download) |
+| [Finite-Size Critical Behavior of the Driven Lattice Gas](pdf/caracciolo-et-al-2001-driven-lattice-gas-finite-size-v1.pdf) | arXiv:cond-mat/0106221v1, 12 June 2001; preprint; a later version appeared as Finite-size scaling in the driven lattice gas, Journal of Statistical Physics 115:281-322 (2004) | 38 | [Source](https://arxiv.org/pdf/cond-mat/0106221v1) |
+| [Evolutionary Dynamics on Graphs](pdf/lieberman-hauert-nowak-2005-evolutionary-dynamics-graphs-manuscript.pdf) | Author manuscript with supplementary sections, 43 PDF pages, hosted in a Harvard course archive (PDF created 12 November 2004); published article Nature 433:312-316 (2005), DOI 10.1038/nature03204 | 43 | [Source](https://legacy-www.math.harvard.edu/archive/153_fall_04/Additional_reading_material/evolutionary%20graph%20theory.pdf) |
+| [Evolutionary Learning in the 2D Artificial Life System "Avida"](pdf/adami-brown-1994-avida-evolutionary-learning-v1.pdf) | arXiv:adap-org/9405003v1, 16 May 1994; preprint of Artificial Life IV, MIT Press, p. 377 onward | 5 | [Source](https://arxiv.org/pdf/adap-org/9405003v1) |
+| [The Stepping Stone Model: New Formulas Expose Old Myths](pdf/cox-durrett-2002-stepping-stone-torus.pdf) | Published article, Annals of Applied Probability 12(4):1348-1377 (2002); author-hosted copy | 30 | [Source](https://sites.math.duke.edu/~rtd/SS/AAP091.pdf) |

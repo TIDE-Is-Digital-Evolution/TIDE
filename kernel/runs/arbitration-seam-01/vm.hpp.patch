@@ -1,0 +1,23 @@
+--- vm.hpp
++++ vm.hpp
+@@ -13,7 +13,10 @@
+ enum class Placement { directed, first_free };
+ enum class Reclamation { retain, empty };
+ enum class Schedule { synchronous_next_tick };
+-enum class Arbitration { coordinate_priority };
++// arbitration-seam-01: direction_rank awards a contested site to the claim whose direction, from
++// claimant to site, comes first in E, N, S, W, mapped through the arbitration frame (N, E, W, S when
++// mirrored). It keeps the coordinate key's interior order and has no seam on a torus.
++enum class Arbitration { coordinate_priority, direction_rank };
+ enum class Mutation { copy_substitution };
+ // directional-rules-01: each directional rule acts in the reference frame or in the mirrored
+ // frame, which exchanges north with east and south with west (the reflection across x = y).
+@@ -38,7 +41,7 @@
+     unsigned max_age = 0, mutation_ppm = 0;
+     Tick seed = 1;
+     // Bearing: the direction J and S use. Placement: the order R tries. Arbitration: the key of
+-    // contested claims. All reference is v1 exactly.
++    // contested claims, or the order of the rank form. All reference is v1 exactly.
+     Frame bearing_frame = Frame::reference, placement_frame = Frame::reference,
+           arbitration_frame = Frame::reference;
+ };

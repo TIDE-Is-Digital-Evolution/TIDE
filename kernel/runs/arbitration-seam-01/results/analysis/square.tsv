@@ -1,0 +1,4 @@
+block	endpoint	seeds	undefined_resamples	Q	Q_lo95	Q_hi95	G	G_lo95	G_hi95	quarter_G	half_G	Q_over_G	unreached_rule	cls
+all	E2	32	0	0.9821	0.9732	0.9904	0.7659	0.7015	0.8125	0.1915	0.383	1.282	0	Large rise
+all	E3	32	0	0.9298	0.8903	0.9624	0.9056	0.8374	0.956	0.2264	0.4528	1.027	0	Large rise
+all	F5	32	0	94.09	93.11	95.07	272.2	248.9	290.9	68.04	136.1	0.3457	0	Rise

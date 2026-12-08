@@ -1,0 +1,7 @@
+command	study --size 96 24 --filter 2304 256 16384 --sensitivity 576,1024,4096 --horizon 4194304 --arm read_fetch --reclamation retain --extend 1024 65536 --seed 32008 --frames MMM
+revision	31ba269199da62a644ec5fa5db996ccab5a79656
+exit	0
+hash_end	5bbb4908dd7e4d61
+seconds	757.1
+max_rss_kb	180156
+stderr	

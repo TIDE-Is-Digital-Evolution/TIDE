@@ -1,0 +1,87 @@
+check	world	passed	detail
+fixtures	-	1	ok
+identity_census	L64-29941	1	
+identity_hash_end	L64-29941	1	
+identity_event_digest	L64-29941	1	
+identity_ledger	L64-29941	1	
+identity_replay	L64-29941	1	
+identity_census	L48-29941	1	
+identity_hash_end	L48-29941	1	
+identity_event_digest	L48-29941	1	
+identity_ledger	L48-29941	1	
+identity_replay	L48-29941	1	
+identity_census	L32-29941	1	
+identity_hash_end	L32-29941	1	
+identity_event_digest	L32-29941	1	
+identity_ledger	L32-29941	1	
+identity_replay	L32-29941	1	
+identity_census	L24-29941	1	
+identity_hash_end	L24-29941	1	
+identity_event_digest	L24-29941	1	
+identity_ledger	L24-29941	1	
+identity_replay	L24-29941	1	
+identity_census	L64-29942	1	
+identity_hash_end	L64-29942	1	
+identity_event_digest	L64-29942	1	
+identity_ledger	L64-29942	1	
+identity_replay	L64-29942	1	
+identity_census	L48-29942	1	
+identity_hash_end	L48-29942	1	
+identity_event_digest	L48-29942	1	
+identity_ledger	L48-29942	1	
+identity_replay	L48-29942	1	
+identity_census	L32-29942	1	
+identity_hash_end	L32-29942	1	
+identity_event_digest	L32-29942	1	
+identity_ledger	L32-29942	1	
+identity_replay	L32-29942	1	
+identity_census	L24-29942	1	
+identity_hash_end	L24-29942	1	
+identity_event_digest	L24-29942	1	
+identity_ledger	L24-29942	1	
+identity_replay	L24-29942	1	
+identity_census	L64-29943	1	
+identity_hash_end	L64-29943	1	
+identity_event_digest	L64-29943	1	
+identity_ledger	L64-29943	1	
+identity_replay	L64-29943	1	
+identity_census	L48-29943	1	
+identity_hash_end	L48-29943	1	
+identity_event_digest	L48-29943	1	
+identity_ledger	L48-29943	1	
+identity_replay	L48-29943	1	
+identity_census	L32-29943	1	
+identity_hash_end	L32-29943	1	
+identity_event_digest	L32-29943	1	
+identity_ledger	L32-29943	1	
+identity_replay	L32-29943	1	
+identity_census	L24-29943	1	
+identity_hash_end	L24-29943	1	
+identity_event_digest	L24-29943	1	
+identity_ledger	L24-29943	1	
+identity_replay	L24-29943	1	
+identity_census	L64-29944	1	
+identity_hash_end	L64-29944	1	
+identity_event_digest	L64-29944	1	
+identity_ledger	L64-29944	1	
+identity_replay	L64-29944	1	
+identity_census	L48-29944	1	
+identity_hash_end	L48-29944	1	
+identity_event_digest	L48-29944	1	
+identity_ledger	L48-29944	1	
+identity_replay	L48-29944	1	
+identity_census	L32-29944	1	
+identity_hash_end	L32-29944	1	
+identity_event_digest	L32-29944	1	
+identity_ledger	L32-29944	1	
+identity_replay	L32-29944	1	
+identity_census	L24-29944	1	
+identity_hash_end	L24-29944	1	
+identity_event_digest	L24-29944	1	
+identity_ledger	L24-29944	1	
+identity_replay	L24-29944	1	
+reverse_O0	L64-29941-reverse	1	all tables, timing columns excluded
+reverse_O0	L48-29941-reverse	1	all tables, timing columns excluded
+reverse_O0	L32-29941-reverse	1	all tables, timing columns excluded
+reverse_O0	L24-29941-reverse	1	all tables, timing columns excluded
+analysis_test	-	1	ok

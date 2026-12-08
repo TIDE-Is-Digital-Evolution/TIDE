@@ -1,0 +1,4 @@
+pattern	met	detail
+renewal	0	mean F1 at 64 = 0.1133; F3 at 64 95% [0.03959, 0.06002]; F1 outcome inconclusive, rho -0.2383
+generic_provision	0	mean handoff share at 64 = 0.6328; F3 at 64 95% [0.03959, 0.06002]
+kin_provision	1	mean F4 at 64 = 0.6887

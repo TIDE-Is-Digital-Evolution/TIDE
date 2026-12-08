@@ -1,0 +1,13 @@
+scorer	pair_only	0	0
+scorer	renewed	1	1
+scorer	renewed_twice	2	2
+scorer	early_fetch	0	0
+scorer	unrelated_provider	0	0
+scorer	unrelated_executor	0	0
+scorer	late	0	0
+scorer	handoff	1	1	0	0.5
+scorer	kin	1
+kernel	pair	5	6	15	1	1	1	0	13	1
+null	two_choices	1	30	30	64
+null	genotype_filter	1	64
+null	null_above	0	34

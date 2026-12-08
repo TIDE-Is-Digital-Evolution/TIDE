@@ -1,0 +1,25 @@
+block	endpoint	term	rule	seeds	undefined_resamples	estimate	lo95	hi95	share_of_delta	delta_ref	delta	half	unreached_rule	cls
+all	E2	M_B	bearing	32	0	0.3689	0.3476	0.3879	0.5004	0.7602	0.1901	0.3801	0	Contributing
+all	E2	M_P	placement	32	0	-0.008291	-0.02599	0.01052	-0.01125	0.7602	0.1901	0.3801	0	Negligible
+all	E2	M_A	arbitration	32	0	0.3913	0.3713	0.4093	0.5307	0.7602	0.1901	0.3801	0	Contributing
+all	E2	I_BP		32	0	-0.01531	-0.03205	0.002073	nan	0.7602	0.1901	0.3801	0	Absent
+all	E2	I_BA		32	0	0.3945	0.3742	0.412	nan	0.7602	0.1901	0.3801	0	Present (+)
+all	E2	I_PA		32	0	-0.008291	-0.02503	0.009566	nan	0.7602	0.1901	0.3801	0	Absent
+all	E2	I_BPA		32	0	-0.01467	-0.033	0.004624	-0.0199	0.7602	0.1901	0.3801	0	Absent
+all	E2	Delta		32	0	0.7372	0.6901	0.78	nan	0.7602	0.1901	0.3801	0	-
+all	E3	M_B	bearing	32	0	-0.04512	-0.08562	-0.006856	-0.05799	0.7946	0.1987	0.3973	0	Negligible
+all	E3	M_P	placement	32	0	-0.007494	-0.05214	0.03699	-0.009631	0.7946	0.1987	0.3973	0	Negligible
+all	E3	M_A	arbitration	32	0	0.8235	0.7851	0.8594	1.058	0.7946	0.1987	0.3973	0	Principal
+all	E3	I_BP		32	0	0.02152	-0.01419	0.05772	nan	0.7946	0.1987	0.3973	0	Absent
+all	E3	I_BA		32	0	0.05596	0.01148	0.1032	nan	0.7946	0.1987	0.3973	0	Absent
+all	E3	I_PA		32	0	-0.02057	-0.0566	0.01451	nan	0.7946	0.1987	0.3973	0	Absent
+all	E3	I_BPA		32	0	0.007175	-0.01945	0.0338	0.009221	0.7946	0.1987	0.3973	0	Absent
+all	E3	Delta		32	0	0.7781	0.6888	0.8622	nan	0.7946	0.1987	0.3973	0	-
+all	F5	M_B	bearing	32	0	94.23	88.11	99.95	0.483	195.4	48.85	97.7	0	Contributing
+all	F5	M_P	placement	32	0	-9.293	-16.18	-2.278	-0.04763	195.4	48.85	97.7	0	Negligible
+all	F5	M_A	arbitration	32	0	118.8	112.9	124.4	0.609	195.4	48.85	97.7	0	Principal
+all	F5	I_BP		32	0	-7.569	-14.17	-0.8359	nan	195.4	48.85	97.7	0	Absent
+all	F5	I_BA		32	0	100.5	93.55	107.2	nan	195.4	48.85	97.7	0	Present (+)
+all	F5	I_PA		32	0	-8.666	-14.74	-2.467	nan	195.4	48.85	97.7	0	Absent
+all	F5	I_BPA		32	0	-8.668	-15.22	-2.064	-0.04443	195.4	48.85	97.7	0	Absent
+all	F5	Delta		32	0	195.1	178	210.5	nan	195.4	48.85	97.7	0	-

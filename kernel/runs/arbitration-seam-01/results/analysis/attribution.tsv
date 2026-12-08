@@ -1,0 +1,3 @@
+block	group	endpoints	attribution	classes
+all	genotype	E2 E3	Carried by the seam	Delta_rank E2: Negligible; Delta_rank E3: Negligible; S E2: Principal; S E3: Principal; S_W E2: Rise; S_W E3: Negligible; S_T E2: Rise; S_T E3: Rise
+all	relationship	F5	Carried by the seam	Delta_rank F5: Negligible; S F5: Principal; S_W F5: Rise; S_T F5: Rise

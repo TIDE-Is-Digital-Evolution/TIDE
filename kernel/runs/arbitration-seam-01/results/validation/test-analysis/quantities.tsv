@@ -1,0 +1,16 @@
+block	endpoint	quantity	seeds	undefined_resamples	estimate	lo95	hi95	share_of_delta_key	delta_ref	delta	half	unreached_rule	cls
+all	E2	Delta_key	4	0	0.5306	0.2143	0.8929	1	0.3469	0.08673	0.1735	0	-
+all	E2	Delta_rank	4	0	0	0	0	0	0.3469	0.08673	0.1735	0	Negligible
+all	E2	S	4	0	0.5306	0.2143	0.8929	1	0.3469	0.08673	0.1735	0	Principal
+all	E2	S_W	4	0	0.02551	0	0.07653	0.04808	0.3469	0.08673	0.1735	0	Negligible
+all	E2	S_T	4	0	0.5561	0.2143	0.9184	1.048	0.3469	0.08673	0.1735	0	Rise
+all	E3	Delta_key	4	0	0.148	0.0102	0.3724	1	0.0102	0.002551	0.005102	0	-
+all	E3	Delta_rank	4	0	0	0	0	0	0.0102	0.002551	0.005102	0	Negligible
+all	E3	S	4	0	0.148	0.0102	0.3724	1	0.0102	0.002551	0.005102	0	Principal
+all	E3	S_W	4	0	0	0	0	0	0.0102	0.002551	0.005102	0	Negligible
+all	E3	S_T	4	0	0.148	0.0102	0.3724	1	0.0102	0.002551	0.005102	0	Rise
+all	F5	Delta_key	4	0	56.41	35.76	72.42	1	76.49	19.12	38.25	0	-
+all	F5	Delta_rank	4	0	-3.904	-63.11	69.77	-0.06921	76.49	19.12	38.25	0	Inconclusive
+all	F5	S	4	0	60.31	-9.679	121.1	1.069	76.49	19.12	38.25	0	Inconclusive
+all	F5	S_W	4	0	157.1	107.2	212.5	2.785	76.49	19.12	38.25	0	Rise
+all	F5	S_T	4	0	217.4	183.9	250.9	3.854	76.49	19.12	38.25	0	Rise

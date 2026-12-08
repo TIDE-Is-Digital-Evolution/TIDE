@@ -1,0 +1,37 @@
+--- vm.hpp
++++ vm.hpp
+@@ -15,6 +15,10 @@
+ enum class Schedule { synchronous_next_tick };
+ enum class Arbitration { coordinate_priority };
+ enum class Mutation { copy_substitution };
++// directional-rules-01: each directional rule acts in the reference frame or in the mirrored
++// frame, which exchanges north with east and south with west (the reflection across x = y).
++enum class Frame { reference, mirrored };
++inline int frame(Frame f, int direction) { return f == Frame::mirrored ? direction ^ 1 : direction; }
+ 
+ struct Access {
+     bool read = false;
+@@ -33,10 +37,14 @@
+     Access access;
+     unsigned max_age = 0, mutation_ppm = 0;
+     Tick seed = 1;
++    // Bearing: the direction J and S use. Placement: the order R tries. Arbitration: the key of
++    // contested claims. All reference is v1 exactly.
++    Frame bearing_frame = Frame::reference, placement_frame = Frame::reference,
++          arbitration_frame = Frame::reference;
+ };
+ 
+ struct Cpu {
+-    int bank = -1, pc = 0, resume = -1, bearing = 1; // N, E, S, W
++    int bank = -1, pc = 0, resume = -1, bearing = 1; // N, E, S, W; the direction J and S use
+     int source = -1, read = 0, target = -1, written = 0;
+ };
+ 
+@@ -82,6 +90,7 @@
+     int index(int x, int y) const;
+     int neighbor(int origin, int direction) const;
+     const Site& at(int site) const { return sites_.at(site); }
++    // bearing is the v1 bearing b; the CPU stores the direction it uses, frame(bearing_frame, b).
+     void seed_site(int site, std::string bytes, int pc = 0, int bearing = 1);
+     void set_access(int site, Access access);
+     // Analysis override for paired knockout assays: same-length bytes for an occupied bank.
