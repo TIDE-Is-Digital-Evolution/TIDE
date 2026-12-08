@@ -163,6 +163,8 @@ These are *assessments* unless marked otherwise.
   3. **Locate the seam's effect.** Separate the major and minor seam lines, or a seam's position from its share, with study-local forks.
   4. **Test the need for a preferred direction.** Compare the rank form with an isotropic arbitration, and run the rank cells with the order turned at a fixed bearing (RRM-rank, MRR-rank).
 
+  On 2026-12-08 the user chose step 2. Its [brief](../../../docs/research/seam-free-lattice-rq.md) is proposed and not yet agreed.
+
 ## Validation
 
 All 1,875 checks passed at revision 133e467 before any study seed ran in a new cell (*executed run*; [checks](results/validation/checks.tsv)). In brief:
