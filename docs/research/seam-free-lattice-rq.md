@@ -1,6 +1,6 @@
 # Do lattice size and shape still matter without the seam?
 
-**Proposed 2026-12-08; not agreed.** The [arbitration-seam-01 report](../../kernel/runs/arbitration-seam-01/README.md#interpretation-and-limits) listed four possible next steps. The user chose the second: repeat the size and shape comparisons under a seam-free arbitration. This brief sets out how. Every choice under [decisions](#decisions) is a recommendation awaiting agreement. Reference values are *derived* from the committed tables of lattice-size-01, fetch-renewal-01, strip-lattice-01 and arbitration-seam-01 unless marked otherwise.
+**Agreed 2026-12-08.** The [arbitration-seam-01 report](../../kernel/runs/arbitration-seam-01/README.md#interpretation-and-limits) listed four possible next steps. The user chose the second: repeat the size and shape comparisons under a seam-free arbitration. This brief sets out how. All ten choices under [decisions](#decisions) were agreed as recommended. Reference values are *derived* from the committed tables of lattice-size-01, fetch-renewal-01, strip-lattice-01 and arbitration-seam-01 unless marked otherwise.
 
 **Question.** Under v1's arbitration key, lattice size and strip shape changed whether `RCCCJD` persisted. arbitration-seam-01 replaced the key with a rank form that keeps its interior order and removes its seam on the torus. Without the seam, the orientation effect at 96 × 24 vanished, and 24 × 24 rose to the 96 × 24 level per site. Under the rank form, do lattice size (squares 24–64) and strip shape (three wide strips against their same-N squares) still change how much `RCCCJD` persists and how much fetch-dependent reproduction there is?
 
@@ -307,9 +307,9 @@ These are *assessments* for planning. None is a decision.
 
 ## Decisions
 
-All are recommendations awaiting agreement.
+All ten were agreed as recommended on 2026-12-08.
 
-| # | Decision | Recommended |
+| # | Decision | Agreed |
 | --- | --- | --- |
 | 1 | Gate status | A diagnostic under the stage 3 gate, like directional-rules-01 and arbitration-seam-01. It tests no prediction of the composition account, and no stage 3 prediction test runs until a revision is agreed. Alternative: first agree a revised account for a seam-free arbitration, then run this design as its stage 3 test. |
 | 2 | Arbitration | arbitration-seam-01's frozen rank form with every frame R. Alternative: an isotropic arbitration, which would need its own agreed rule. |
